@@ -144,10 +144,11 @@ Parked: card rarities (e.g. a legendary "Decapitate").
   startlingly fast (a jab 0.1–0.3 s, a sword cut 0.5–1 s, a real exchange a few seconds), and
   this scale is somewhat slower, roughly a 3–4 second turn. That's a deliberate liberty for
   more back and forth; what has to be right is the *ratios*.
-- **Exact time underneath, quarters on screen.** Phases aren't rounded card by card, because
-  that throws small advantages away (a fighter a tenth quicker per card should be half a unit
-  ahead after five). Time is kept exact and only shown in quarters. In ambiguous moments,
-  **who's slightly ahead, and by how much, tips it** — not "the first hits and the other is
+- **Small advantages must add up, and near-ties need resolving** — some system has to do
+  both; *not settled how*. Rounding each phase to quarters throws small advantages away (a
+  fighter a tenth quicker per card should be half a unit ahead after five). One candidate
+  (Claude's): keep time exact and only show it in quarters. In ambiguous moments, **who's
+  slightly ahead, and by how much, should tip it** — not "the first hits and the other is
   cancelled", but one more input to how the blows modify each other.
 - **Phase boundaries are soft.** Resolution doesn't just ask "windup or strike?", but how
   long the windup was and how near its end the blow arrived. Late in a windup is nearly
@@ -172,8 +173,8 @@ Parked: card rarities (e.g. a legendary "Decapitate").
   reaction opportunities (it probably locks in earlier).
 - **Getting hit shoves the timeline.** Stagger delays the rest of your sequence.
 - **Base pattern, computed length.** A card holds a base phase pattern. Smooth
-  computation underneath bends it. *(Superseded 23 Oct: phases no longer snap to quarters;
-  time stays exact and is only displayed in quarters.)*
+  computation underneath bends it. *(23 Oct: snapping every phase to quarters is in doubt,
+  since it throws small advantages away; see the scale notes above.)*
 - **Modifiers are asymmetric** — different causes stretch different phases:
   - heavy weapon for you: longer windup (getting it moving) *and* recovery (stopping it)
   - high celerity: shorter windup
