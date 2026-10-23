@@ -201,6 +201,9 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
   would rather keep the anatomy. Note: a five-sided wheel has no true opposites; each group
   faces the *gap between* two others. With the order Muscle, Sinew, Nerve, Brain, fifth,
   the fifth faces the Sinew–Nerve pair and Brain faces Muscle–Sinew.
+- **Celerity reborn as finesse?** (Dan, 23 Oct): celerity makes little sense for timing,
+  where strength fits better. But as **finesse** it could cover adjustability in swordplay
+  and being good at feinting.
 - **Decisiveness feels weak** (Dan): cards already have commitment for that domain.
   Claude: its remaining job (how tightly the hand concentrates on the chosen stance) could
   fold into willpower, freeing a Nerve slot for reflexes.

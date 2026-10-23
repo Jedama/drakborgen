@@ -128,7 +128,31 @@ Parked: card rarities (e.g. a legendary "Decapitate").
 
 - A turn is **10 time units**, divided into **quarters** (40 slots). Coarse enough to
   see and count; not a millisecond timeline.
-- Cards cost time. Mallet swing ~3, sword hit ~2, parry ~2.
+- **The scale** (23 Oct): **an average card fills about a fifth of a turn**, so about 2
+  units, 8 quarters. "Average" means a plain sword cut with no flow bonus: not fast, not
+  slow. So an average fighter plays about **5 cards** a turn; a dagger fighter or a heavy
+  feinter might sneak in about 10; a mallet wielder gets 2–3; a troll about 2.
+
+  | card | units | per turn |
+  |---|---|---|
+  | dagger jab | ~1 | ~10 |
+  | plain sword cut (the average) | ~2 | ~5 |
+  | mallet swing | ~3.5–5 | 2–3 |
+  | troll's club | ~5 | ~2 |
+
+  **Real seconds are only a sanity check**, handwaved and never locked: real fighting is
+  startlingly fast (a jab 0.1–0.3 s, a sword cut 0.5–1 s, a real exchange a few seconds), and
+  this scale is somewhat slower, roughly a 3–4 second turn. That's a deliberate liberty for
+  more back and forth; what has to be right is the *ratios*.
+- **Exact time underneath, quarters on screen.** Phases aren't rounded card by card, because
+  that throws small advantages away (a fighter a tenth quicker per card should be half a unit
+  ahead after five). Time is kept exact and only shown in quarters. In ambiguous moments,
+  **who's slightly ahead, and by how much, tips it** — not "the first hits and the other is
+  cancelled", but one more input to how the blows modify each other.
+- **Phase boundaries are soft.** Resolution doesn't just ask "windup or strike?", but how
+  long the windup was and how near its end the blow arrived. Late in a windup is nearly
+  committed; early is still adjustable.
+- Old example costs, before the scale was set: mallet swing ~3, sword hit ~2, parry ~2.
 - **Flow:** a card can get cheaper when it follows a card that sets it up
   (parry → sword hit, sidestep → rapier thrust). Same hand twice in a row is slower than
   alternating. Flow comes from **posture** (below), not from authored pairs.
@@ -148,9 +172,8 @@ Parked: card rarities (e.g. a legendary "Decapitate").
   reaction opportunities (it probably locks in earlier).
 - **Getting hit shoves the timeline.** Stagger delays the rest of your sequence.
 - **Base pattern, computed length.** A card holds a base phase pattern. Smooth
-  computation underneath bends it, and phases snap to quarters (maybe card totals to
-  halves, but two rounding steps can disagree; leaning towards phases driving it).
-  With this many inputs, breakpoints get smeared and nobody chases one stat value.
+  computation underneath bends it. *(Superseded 23 Oct: phases no longer snap to quarters;
+  time stays exact and is only displayed in quarters.)*
 - **Modifiers are asymmetric** — different causes stretch different phases:
   - heavy weapon for you: longer windup (getting it moving) *and* recovery (stopping it)
   - high celerity: shorter windup
