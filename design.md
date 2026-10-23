@@ -171,6 +171,28 @@ Parked: card rarities (e.g. a legendary "Decapitate").
   mostly committed. One value per phase slot, so there's a gradient without curves.
 - **Commitment** makes a card a bit quicker and hit harder, but you lose flexibility and
   reaction opportunities (it probably locks in earlier).
+- **Bailing out** (23 Oct): to bail you have to stop what's moving, so **bail difficulty ≈ the
+  momentum built up so far ÷ your stopping power** (strength). What's moving counts: the
+  weapon's part (more so far out on a long weapon), the body share, and run-up (you can't
+  stop a sprint). So the **commitment ramp through the windup isn't authored; it falls out**
+  of momentum building up. A card can also be flagged **fully committed**: past a point it
+  can't be bailed at all (and so it can't be a feint). Flexible parts (a ball and chain's
+  head) can't be bailed. Force and bail difficulty share inputs but come apart: a fast, light
+  cut hits decently and is easy to bail (a good feint); a body-weight shove is modest but
+  hard to bail; a thrust pulls back more easily than a swing of the same force. The last way
+  out is letting go of the weapon (an idea, see `ideas.md`).
+- **Disruption is the mirror** (23 Oct): what's hard to stop yourself is hard for someone
+  else to stop. Two ways to interrupt a strike, at different moments:
+  - **early in the windup, the mind:** little is moving and they're still deciding, so a cut,
+    a sharp pain or a flinch makes them pull up or delay. Resisted by pain tolerance and
+    composure; adrenaline helps push through.
+  - **late in the windup, the body:** the momentum is there, so even a flinch carries
+    through. Only shock and mass overpower it, against their momentum plus their **footing**
+    (footing resists disruption but doesn't help you stop your own swing).
+
+  So a quick cut into an early windup stops a slow fighter before the blow develops; the
+  troll's momentum builds so fast that you need to be very early or hit very hard; a
+  skeleton or a berserker feels no pain, so only force interrupts them, at any point.
 - **Getting hit shoves the timeline.** Stagger delays the rest of your sequence.
 - **Base pattern, computed length.** A card holds a base phase pattern. Smooth
   computation underneath bends it. *(23 Oct: snapping every phase to quarters is in doubt,
@@ -1202,7 +1224,15 @@ forehead.
 | helm | scalp, forehead, temples |
 | visor | the orbit, with a slit |
 
-Plate is hard: it stops penetration and passes shock. Padding soaks shock. (An earlier
+Plate is hard: it stops penetration and passes shock. Padding soaks shock. **Armour is
+worn in layers** (23 Oct): plate over a gambeson is two outer elements, plate outermost and
+padding beneath, so together they stop the edge *and* soften the blow. Brute force still
+works on a knight, just less.
+
+**Helms narrow your view** (23 Oct): a full helm costs awareness and instinct (flanks, a
+second enemy, traps). Realistic, and it lands right on Nerve.
+
+(An earlier
 version of this table had the greave as front-only, leaving the Achilles open. That needs
 attacks to have a direction, which is shelved — see `ideas.md`.)
 

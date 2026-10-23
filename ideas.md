@@ -133,6 +133,9 @@ review is in `force-model-review.md`.
 - **The penetration/shock split function** is still unwritten; the examples use fixed
   shares per contact type.
 - **How the two channels combine** into one damage label for an element is undefined.
+- **Let go of your weapon** (Dan, 23 Oct): a reaction card as the last way to bail out of a
+  swing you can't stop. You're free, but unarmed, and the weapon's cards leave your deck.
+  Ties to the ball and chain's "only bail is letting go".
 - **Throwing and mechanisms**: speed lives on the card (a throw from the arm, a crossbow's
   mechanism at a fixed speed regardless of strength). Not worked through.
 - **Improvised objects** (a chair, a candlestick, a rock) as the generality test: should be
@@ -238,6 +241,48 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
     Dan: we can always change how luck is used.
 - **Symmetry matters to Dan.** Four stats in each of five groups would be nice, but not if
   it means shoehorning stats in. He wants to see more before deciding.
+
+---
+
+## Exhaustion cost per card (23 Oct), open
+
+Claude's list of where effort goes, not yet discussed in detail:
+
+- **getting things moving**: the same momentum as force and bailing, against strength (a
+  committed mallet swing costs a lot, a sword flick almost nothing)
+- **stopping things**: bailing out, and pulling up a missed heavy blow (missing is tiring)
+- **holding things**: a raised shield or a heavy weapon held in guard costs over time, even
+  without a card, so a turtle tires
+- **moving your body**: footwork, closing distance, run-up; pace × total mass
+- **taking hits**: absorbing shock, blocking a heavy blow on your shield
+- **carrying weight**: total mass raises everything a little
+- **being afraid**: a racing heart burns you out faster
+
+Brought down by: catching your breath, empty time, low-effort cards, rest between fights, the
+forced *gasp* cards. Modified by stamina (rate), fatigue (lowers stamina), and strength
+(effort is relative to it — where the death spiral lives). Open: derive most of it from the
+momentum already computed, with authored exceptions; per card, per unit of time, or both.
+Heavy weapons being slow *and* tiring should be deliberate.
+
+## The armoured tank (23 Oct), Dan's worry
+
+A max-endurance, fully armoured build: endurance spills onto stamina and pace, which offset
+armour's costs. What counters it, beyond the clock:
+
+- **the wheel** (Dan): all in on endurance leaves strength around 2 and composure and reflexes
+  near 0, so maybe it's simply a poor build. Claude: and Brain at its weakest — a thin hand,
+  crude aim, poor improvisation — while timing reads strength against total mass, so its
+  swings are slow
+- **armour in combat** (Claude): dodging nearly gone (Dan: less important in armour), slow
+  to stand when prone, shock passing plate (softened by a gambeson), precision finding gaps,
+  heat raising exhaustion, the helm narrowing awareness (Dan: great call; now in `design.md`)
+- **things that ignore armour** (grapplers, fire, gas, drowning): Dan says there won't be many
+- **loot**: Claude suggested total mass makes the tank unable to haul much out; Dan doesn't
+  want carrying loot to be very debilitating for anyone, so it's a weak counter
+- **traps**, the main one in Dan's view: falling down a trapdoor in full armour; debris,
+  holes and coordination challenges in rooms
+
+Might be fine; needs much more of the game to judge.
 
 ---
 
