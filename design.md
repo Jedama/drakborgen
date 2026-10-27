@@ -89,6 +89,39 @@ player read **hints**, never card names or times. For example "indicating attack
 leaning left." Putting everything into analysis means you see it coming but may lack
 the stats to answer it.
 
+### Openers: one card before the plan (27 Oct, the current idea)
+
+Monsters lock their whole sequence the moment you pick your stance. A few cards are tagged
+**"if played first, can be played before locking in your sequence"**: very few, and only
+cards that change your hand or your timeline (*take a breath*, *read the future*, maybe
+*grit teeth* clearing pain cards that played themselves).
+
+1. You play the opener. It takes its real time, and the monster's plan starts running.
+2. If it finishes cleanly, you then write the rest of your sequence, knowing its effect
+   and having seen whatever the monster did meanwhile. Nothing is known before it's done.
+3. If something you didn't plan for happens during it (they rush you mid-breath), you get a
+   reaction window as usual, and **no planned sequence**: the rest of the turn runs on
+   reactions alone.
+
+**It balances on the stance reveal.** You see their stance before you choose. If they
+picked charge, you don't take a breath, and it's a dead card in your hand; if you do it
+anyway, you get charged. Against await or defend it's safe, but there's less to see. A long
+opener (*read the future*) is more exposed than a short one.
+
+Played anywhere else in a sequence, the same cards just set up next turn (shield up, then
+take a breath: calmer next turn, no planning bonus now). That's fine too.
+
+The touchstone: a mage tries *read the future*, gets charged, gets a reaction window,
+draws *turn invisible* and plays it. Out alive, at two spells' worth of fatigue.
+
+Considered and dropped: the opener's time paid at the start but its effect reaching back
+into planning (you'd benefit from a breath before taking it, or see the future before
+reading it); openers taking no time (reading the future surely takes some, and charging is
+meant to counter a breath); everything only paying off next turn (asks a weak mage to stall
+a whole turn against every monster); leaving the rest of the turn blank to play on
+reactions (worse); and making cards after *read the future* automatically foresighted
+(plays the turn for you, boring).
+
 ---
 
 ## Decks
@@ -131,7 +164,18 @@ fewer cards.
 never has a backflip in his deck. What's in it depends on gear, **background and stats**.
 So "everything is always playable" means everything *in your deck*. Some cards are gated
 behind stats (a backflip behind footwork), but **never as simply as "10 footwork unlocks
-this strong card"**: there must be more to it. How, isn't decided.
+this strong card"**: there must be more to it.
+
+**Gates are scores that become draw weights.** Build a score from several **effective**
+stats and gear (a backflip: footwork, coordination, the weapon's felt weight), compare it to
+the card's threshold, and the result sets how likely the card is to be drawn: zero below,
+easing in just above, common far above. A barely nimble fighter sees a backflip now and
+then; a very nimble one draws a hand of flips and rolls. Some scores are shared (all the
+flips read one compiled **acrobat** score), some cards have unique gates (*psychic
+supremacy*: intimidation, Brain or knowledge, and a mystic or occultist background).
+Because effective stats are read, a broken shin drops the backflips out of your next draw.
+Sheathing your weapon could open them up, for next turn's draw. A card already locked into
+a sequence isn't re-gated; disruption and the injury's penalties decide how it goes.
 
 ### What a card looks like (27 Oct)
 
@@ -949,8 +993,10 @@ back into one stuns you.
 
 ## Reaction opportunities
 
-A reaction opportunity is **any moment where the written plan runs out of script**.
-You get a small special hand drawn for that kind of moment.
+A reaction opportunity is **any moment where the written plan runs out of script**, or
+(Dan, 27 Oct) **whenever something you didn't plan for is happening**, gated by
+improvisation and reflexes. You get a small special hand drawn for that kind of moment.
+**"Let things play out"** is always offered, so you can choose to do nothing.
 
 - **Danger** ("you're about to get hit"): duck, backstep, parry.
   Reaction cards are in the normal deck but carry no stance tag, so you rarely hold them.

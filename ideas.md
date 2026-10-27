@@ -250,6 +250,31 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
     Dan: we can always change how luck is used.
 - **Symmetry matters to Dan.** Four stats in each of five groups would be nice, but not if
   it means shoehorning stats in. He wants to see more before deciding.
+- **A ring order with Bone** (Dan, 27 Oct): Muscle, Bone, Brain, Nerve, Sinew, back to
+  Muscle. Sinew then sits between Nerve and Muscle again, which the 27 Oct reshuffle
+  strained. (Differs from the earlier order above, which put Bone between Muscle and
+  Brain *and* Sinew next to Muscle.)
+- **Cognitive speed** (Dan, 27 Oct): had an idea for it before sleeping and lost it. Hard
+  to place beside reflexes, analysis and improvisation unless it finds a job none of them
+  does.
+
+## Magic (27 Oct)
+
+- **The lever is cost:** magic costs a lot of exhaustion *and* fatigue, and is generally
+  better than everything else. Mrishnahk is balanced by being terrible physically (around
+  −10 in strength, footwork and the rest), which makes him the test case for stats that
+  scale sensibly below zero.
+- **Not a switch.** One trait unlocking all of magic feels off to Dan because it's binary.
+  Instead, **magic potential** as an amount: a *mage* background has a lot of it for big
+  drawbacks elsewhere; an *occultist* (tarot, predicting the future) a little, for little
+  or no drawback. Claude: it could live in Bone beside luck one day.
+- **Spells gated by what you're good at:** high instinct + magic gives *read the future*;
+  high pace + magic gives *walk through walls*. Two mages are never the same mage. Same
+  structure as the other gates (`design.md` §Decks).
+- **Psychic supremacy** (two board-game heroes have it): scares monsters off. Needs no new
+  mechanic, just a big push to their fear; mindless things ignore it for free.
+- ***Read the future*** shows the monster's whole locked timeline. It's the far end of
+  analysis's hints. Played as an opener (`design.md` §Openers).
 
 ---
 
