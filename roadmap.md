@@ -34,9 +34,8 @@ Last reshuffled: 17 Oct 2026.
    reach; precision sets drift, a roll its direction; cards trade force for control; the
    fighter chooses by sampling candidates and scoring how much worse off each leaves the
    defender). Open: the defender's part (moving into a blow), the scoring weights (long
-   term), and numbers. Still needed: vital value and
-   obviousness for the head's elements, how precision turns into drift, and natural
-   landing spots for the cards the fight uses. (`design.md` §Where a blow lands)
+   term), obviousness for the head's elements, and how precision turns into drift.
+   (`design.md` §Where a blow lands)
 4. **Author the skeleton** as a graph, and the quarterstaff in the same terms.
 5. **Run the fight**: the opening → one full turn → one meeting resolved completely → carry
    state into turn two → end it and write down what broke. (`ideas.md` §Open threads)
