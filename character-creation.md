@@ -173,7 +173,11 @@ built the same way. It means nothing on its own, and `UNIT` can be rescaled free
   near-absolute mastery of that one thing: imagination drawing something like twenty cards
   instead of ten, precision that always lands where it's aimed, endurance that never tires.
 - **Stats can go negative.** Injuries, traits, exhaustion and the like push values below
-  zero.
+  zero. **No stat's scaling may break there** (27 Oct): strength −2 is just weaker than
+  strength 0, imagination −5 might draw 2 + 3 cards, just enough to fill the timeline if
+  you use every one. Every mechanic that reads a stat has to give a sensible answer all
+  the way down. (The current strength multiplier, `1 + strength / 10`, fails this: ×0 at
+  −10, backwards below. See `ideas.md` §Shaping stats.)
 
 This is the framing the combat maths gets written against. With the wheel's total of 58.4
 over sixteen stats (3.65 each on average), a typical character is below average at most

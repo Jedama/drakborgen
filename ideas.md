@@ -295,6 +295,12 @@ raw 0–20 value onto a curve first, then let the mechanic read the mapped value
 like the top half of an S-curve, or a sigmoid, so high values give diminishing returns.
 Dan is happy to apply transforms like this per stat, to give each one the shape we want.
 
+**The bottom end too** (27 Oct): stats go negative and the scaling must never break
+(`character-creation.md`). Linear multipliers like `1 + strength / 10` hit zero at −10.
+The same transform step could fix both ends, with a curve that flattens towards a small
+positive value going down and diminishing returns going up. Claude's observation, not
+discussed.
+
 ---
 
 ## Doubts about the distance system (20 Oct)
@@ -468,9 +474,12 @@ monsters or for presentation.
 - **Open from the deck talk (27 Oct):**
   - **An off-stance penalty**: Dan is toying with a very small one, could go either way.
     Bluffing and "what they probably hold" work with or without it.
-  - **Dives and rolls as rare cards?** `design.md` §Dodges says the flashy dodges should be
-    rare or hero signatures, so they feel earned. Dan's general pool has *roll left/right*
-    and *dive* as ordinary cards. Not discussed.
+  - **How rare are dives and rolls?** `design.md` §Dodges says the flashy dodges should be
+    rare or hero signatures, so they feel earned. No contradiction with the general pool
+    (Dan: it can hold rare cards too). Whether rolling should be rare is open; maybe the
+    second tier.
+  - **The rarity tiers want their own names.** Dan doesn't like common / uncommon / rare /
+    legendary.
   - **Left and right against an arc.** Dan: stepping away from an arc is generally better.
     The dodge lineup says a sidestep fails against wide arcs "where you move along the
     sweep". Which way is "away", and whether the two agree, isn't pinned down.
