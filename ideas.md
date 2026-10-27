@@ -436,6 +436,21 @@ available:
   For the category, also creeds and vows.
 - **The quaternary notch as currency:** unlocked during a run, or traded away for a trait,
   luck, or another auxiliary system.
+- **Backgrounds, drafted before the notches** (Dan, 27 Oct). Background and trait are the
+  same thing for now; maybe later you draft two backgrounds and three traits, or similar.
+  Examples: *religious* (luck and more), *slave* (huge endurance, at some cost), one that
+  gains composure but loses intimidation directly. Possible costs: a single stat, a notch
+  (a special weapon for your tertiary notch), every stat down two steps so what you don't
+  invest in goes negative, or narrowing (a trained swordsman useless with other weapons).
+  - **Drafted from a random subset of offers.** You should never be able to make the same
+    character twice in a row. Claude: this also pushes against the parked worry that
+    players converge on a best build and the game gets easier (`vision.md` §Heroes).
+  - **Where weapon variety comes from.** Dan wants many weapons, but character creation
+    alone can't carry them ("who would choose a bad weapon?"), and finding weapons in the
+    dungeon will be rarer than in an RPG. Claude: a weapon bundled with a background, or
+    offered by the draft, gets taken for the package; and "bad" is contextual anyway (the
+    staff in the crypt). Not discussed further.
+  - **The default heroes** should be part of this somehow. Dan isn't solving it yet.
 
 ---
 
