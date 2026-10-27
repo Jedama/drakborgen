@@ -18,26 +18,7 @@ a context compression lost the live conversation.
 
 These were agreed at the time but didn't make it into the docs. Candidates to promote.
 
-**How draws are weighted.** One deck, every card always in it; weights decide what you're
-likely to draw.
-- Every card carries tags. The stance tag is the obvious one and gets **colour-coded**. A
-  card can carry several (a *loose bolt* is both await and defend).
-- Instinct is drawn at random. You look at the colours of that hand, pick a stance, then
-  draw the rest **mostly from that stance's pool, a bit more from the adjacent pools, and a
-  little at random**. Of six stance cards, about four from the chosen stance on average.
-- Stances sit on an axis, which is what "adjacent" means: **flee — defend — await — attack
-  — charge**. Sneak, blindsided and other situational stances sit off the axis.
-- **Situational tags raise relevant cards.** Opponent prone → finishers. Closer than you'd
-  like → disengages. Frightened → flee, run away, stand paralysed, falter. The point is
-  *relevance, not correctness*: nobody should hold a hand of sidesteps while something lies
-  helpless in front of them, but whether finishing it beats checking your bleeding is still
-  your call. Risk noted: if weights get strong, the game plays itself. Nudges, not
-  guarantees.
-- Reaction windows draw almost entirely from a reaction / very-quick pool.
-- **Decisiveness** sets how tightly the hand concentrates on the chosen stance. *(27 Oct:
-  decisiveness is off the wheel for now, so this job has no stat.)*
-- The deck is always inspectable. In development, the weights should be too ("why was
-  *falter* three times as likely as *lunge*?").
+**How draws are weighted** — moved to `design.md` §Drawing a hand on 27 Oct.
 
 **Auto-drawn cards.** Cards that arrive because of circumstance rather than the shuffle. The
 first case: rare gear gets lost in a big deck, so **await with a loaded crossbow always

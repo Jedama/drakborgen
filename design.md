@@ -177,6 +177,54 @@ Because effective stats are read, a broken shin drops the backflips out of your 
 Sheathing your weapon could open them up, for next turn's draw. A card already locked into
 a sequence isn't re-gated; disruption and the injury's penalties decide how it goes.
 
+### Drawing a hand
+
+Moved here from `ideas.md` on 27 Oct, where it had sat as agreed but unwritten, and
+extended the same day. Getting draws to feel good is expected to be one of the big tuning
+jobs once the game exists.
+
+**It's a deck.** No duplicates, reshuffled every turn. Cards carry **many tags**, and any
+of them can feed the weights.
+
+- **Instinct** is drawn at random. You look at its colours, pick a stance, then draw the
+  rest **mostly from that stance's pool, a bit more from the adjacent pools, and a little
+  at random**. Of six stance cards, about four from the chosen stance on average.
+- Stances sit on an axis, which is what "adjacent" means: **flee — defend — await — attack
+  — charge**. Sneak, blindsided and other situational stances sit off the axis.
+- **Making your instinct useful is part of the game.** Every card is useful somewhere, and
+  a good player recognises where. Draw a grapple, and whatever you pick the enemy will
+  likely close in; so pick defend, get a shield bash, daze him, then grapple. An awkward
+  instinct hand is the puzzle, not a failure of the draw.
+- **Situational tags raise relevant cards.** Opponent prone → finishers. Closer than you'd
+  like → disengages. Frightened → flee, run away, stand paralysed, falter. The point is
+  *relevance, not correctness*. Nudges, not guarantees, or the game plays itself.
+- **And lower irrelevant ones** (27 Oct): a punch is dead weight with a staff in both
+  hands at normal distance, and exactly right when disarmed or in a clinch. Dan's worry is
+  cards that bloat the hand without being worth playing; the draw should mostly bring a
+  card where it can matter.
+- **Correcting bad luck, relative to your own deck** (27 Oct): if a hand is missing
+  something compared to what the deck's weights would expect, that kind becomes likelier
+  for the rest of the hand. Only past a threshold (a hand that's 60–80% attacks is often
+  fine) and gently, so hands don't all go stale. Because it compares against **your own
+  deck**, one rule covers everyone: a berserk Chārāk-Hai's deck is all attack, so a hand of
+  100% attacks is expected; a dancer's deck is full of dodges, so 70% attacks is far off her
+  norm and gets pulled back. The deck's makeup decides who you are; the correction only
+  fights bad luck against that. "Kind" is whatever tags matter.
+- **Some memory between turns** is liked but not decided: cards drawn recently are a little
+  less likely for a turn or two, between reshuffling every turn and every combat.
+- "Solved" hands that are too good aren't a worry.
+- Reaction windows draw almost entirely from a reaction / very-quick pool.
+- **How tightly the hand concentrates on your stance** was decisiveness's job. Decisiveness
+  is off the wheel (too weak alone) but open to coming back if it gains more to do. Berserk
+  is the same dial turned all the way up.
+- The deck is always inspectable. In development, the weights should be too ("why was
+  *falter* three times as likely as *lunge*?").
+
+Not yet answered (Claude's suggestions): whether the instinct draw should be left
+uncorrected, so the puzzle stays raw and only the stance draw gets nudged; and testing draw
+rules by simulation before the game exists ("how often does a hand have no way to move?",
+"how many fights before you see *Decapitate*?").
+
 ### What a card looks like (27 Oct)
 
 - **Black and white.** The only colour is the **stance strip** along the bottom, so a
