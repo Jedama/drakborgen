@@ -463,8 +463,29 @@ monsters or for presentation.
 
 ## Cards and card ideas
 
-- **Rarities.** A legendary *Decapitate* you're thrilled to draw. Parked since day one. The
-  neck row being a twentieth of the body is already its gate.
+- **Rarities** — settled 27 Oct, moved to `design.md` §Card names. Still true: the neck
+  row being a twentieth of the body is already *Decapitate*'s gate.
+- **Open from the deck talk (27 Oct):**
+  - **An off-stance penalty**: Dan is toying with a very small one, could go either way.
+    Bluffing and "what they probably hold" work with or without it.
+  - **Dives and rolls as rare cards?** `design.md` §Dodges says the flashy dodges should be
+    rare or hero signatures, so they feel earned. Dan's general pool has *roll left/right*
+    and *dive* as ordinary cards. Not discussed.
+  - **Left and right against an arc.** Dan: stepping away from an arc is generally better.
+    The dodge lineup says a sidestep fails against wide arcs "where you move along the
+    sweep". Which way is "away", and whether the two agree, isn't pinned down.
+  - **Same act, different stance** (Claude): a way to author, by taking one act and asking
+    what it looks like from each stance (scan surroundings in await, scan for exits in
+    flee). Not answered.
+  - **Claude's first quarterstaff batch didn't land** (staff sweep, overhead strike, end
+    jab, rising end, set the end, shaft block…). Dan couldn't say why. Claude's guess: they
+    were plain motions with no choice or personality in them, unlike the goalkeeper
+    dodges or *grit teeth*. Also out: authored feint cards (feints are their own system)
+    and a staff "hook" (a staff has nothing to hook with).
+  - **Drawing a rare card in your instinct hand** pulls you toward the stance that brings
+    the cards to set it up. Mentioned, nothing to decide.
+  - Fields aren't locked before authoring; Dan chose to name and describe cards first and
+    fill fields as they're needed, accepting some rewriting.
 - **Ball and chain:** your one bail option is letting go of it to dodge. Generalises to
   dropping or throwing any weapon (if you draw such a card), which swaps your weapon cards
   out of the deck.

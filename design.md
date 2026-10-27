@@ -107,8 +107,10 @@ block, footwork) written once in code. They only care what *kind* of thing is in
 hand (long, bladed, pointed, two-handed); the weapon's stats make them behave
 differently. A card is **dressed per weapon** ("Staff sweep" vs "Mallet sweep", weapon on
 the art) so the player sees what will happen. **Signature cards** are what only one
-weapon can do: hilt strike, axe hook, quarterstaff "switch ends". A weapon's deck is its
-eligible archetypes plus its signatures.
+weapon can do: hilt strike, axe hook. A weapon's deck is its eligible archetypes plus its
+signatures. (The quarterstaff's "switch ends" is *not* a card: the staff has two parts, so
+striking from the other side straight after a swing is cheap on its own. See the worked
+meetings.)
 
 Card faces show **computed** values: this card, with your weapon, in your posture, costs
 2.25. Pick up the mallet and it says 3.
@@ -120,7 +122,94 @@ that make no sense are simply never written: there is no wrist flick for a spear
 maths doesn't need a rule to stop one. You can look through a weapon's cards and they make
 sense.
 
-Parked: card rarities (e.g. a legendary "Decapitate").
+**Mostly weapon cards** (27 Oct). The hand is mostly weapon cards, and there should be as
+many weapon cards as possible, so fights are usually unique. If general cards crowd them
+out, the draw weights fix it. Deck balance is a weighting problem, not a reason to author
+fewer cards.
+
+### What a card looks like (27 Oct)
+
+- **Black and white.** The only colour is the **stance strip** along the bottom, so a
+  glance at a hand shows its lean. Cards can carry several stance colours: mostly
+  neighbours on the axis (attack/charge), rarely a pair that isn't (*bellow* is
+  charge/await), maybe three.
+- **The picture is an outline render** of the weapon and the hands in the card's pose
+  (modelled once, rendered with an outline effect). The pose shows grip and handedness
+  without text; a motion trail can show the arc.
+- **What a player planning carefully wants from a card:** the arc (where the hands start
+  and end), which hands it uses (will I have to put my off-hand weapon away?), and speed.
+  Also useful: where it leaves you, drive, footwork, recovery, reach.
+- **Hold Ctrl for more info.** The full detail is always one key away; players learn
+  from it and then read cards on sight.
+- **Playing off-stance is allowed.** Stance shapes the draw, it doesn't gate play. A small
+  penalty for off-stance cards is still being considered (`ideas.md`).
+
+### Card names: a glossary, then rarity
+
+**Ordinary cards are named from a glossary**: a set of plain words that each mean one
+thing, combined (*low sweep*, *high strike*, *shaft block*). Players learn a few words, not
+hundreds of names. The words don't have to be unique (*chop* and *cut* can mean nearly the
+same) and the glossary is something to pull from, not a rule. First words:
+
+- **strike**: meant to hurt. **sweep**: meant to shove or trip.
+- **swing**: a high-arc card. Momentum: it goes through or stops inside, and a miss costs
+  recovery. **cut**: a low-arc card, controlled, just enough force to get there.
+- heights (*low*, *high*, *rising*, *overhead*) and modifiers (*quick*, *heavy*…) as
+  needed. More than one or two modifiers belongs in the Ctrl detail, not the name.
+
+The same name can appear on different weapons; the picture and the numbers differ.
+
+The voice is plain and physical, the words a tired person in a dungeon would use: *wince*,
+*grit teeth*, *slip away*. No poetic move names, except at the top of the rarity scale.
+
+**Rarity** (replaces the parked idea): rare cards are better than an average card in most
+ways, not overwhelming, and exist to be cool and memorable, so a fight isn't only low
+sweep, high strike, shaft block. Shown by the **font** of the name.
+
+| rarity | name style | example |
+|---|---|---|
+| common | glossary words | *Low sweep* |
+| uncommon | a blunt nickname | *Shin-cracker* |
+| rare | says what it does | *Decapitate* |
+| legendary / signature | a proper name; poetry allowed | *Howling end* |
+
+**Weapons have rarity too.** A fine or legendary weapon brings its own signature cards or
+alters the deck in other ways. Finding weapons in the dungeon is possible but rarer than
+in an RPG; this isn't a game of constantly upgrading gear.
+
+### The general pool (27 Oct)
+
+Body, footwork and mind cards that come with every character. Dan's list so far:
+
+- **Footwork:** step in, step back, sidestep left, sidestep right, roll left, roll right,
+  dive out of the way, reactive sidestep, reactive dodge, disengages (in variants), get up
+  (auto-drawn when prone), slip away, hide.
+- **Body:** punches and kicks (in many variants), brace.
+- **Mind:** take a breath, calm, analyse, assess damage, apply pressure, scan
+  surroundings, bellow, grit teeth, pray (idea).
+- **Arriving on their own:** falter, back off, run away, stand paralysed (fear); wince
+  (pain).
+
+**Guessed and reactive dodges.** *Sidestep left* is a guess made in advance, like a
+goalkeeper diving the moment the ball is kicked: fast, and right or wrong. *Reactive
+sidestep* and *reactive dodge* wait a beat, see what's coming, and do the best step, which
+can be stepping **in**. Guessing beats a fast attack if you guessed right; reacting is
+safer but can be too slow for a quick jab. Reactive cards are pure await; guessed ones lean
+defend. This is the "how long you're willing to not know" sorting in §Dodges, as cards.
+
+- **Stepping away from an arc** generally beats it. **Stepping in** beats long weapons
+  (polearms, ball and chain): even meeting the hands or the pommel is better than the edge.
+- **Dive** is the panicked one and leaves you worse off; a **roll** brings you back up.
+- **Bellow** (charge/await): intimidation, and raises your own adrenaline.
+- **Grit teeth**: raises brace, lowers pain, maybe adrenaline, and can clear pain cards
+  that played themselves onto your timeline. Possibly an attack card that becomes much
+  likelier when you're hurt. Small cards that are "just your character doing something"
+  are worth having for their own sake, even with small effects.
+- **Slip away** is easier the further away they are, so *run away → slip away* works
+  without being authored as a combo. **Hide** is the stationary version.
+- **Scan surroundings** (await, maybe await/defend): looking for opportunities, and for a
+  second enemy if there ever are several. Flee could have its own **scan for exits**. Flee
+  covers both panicked and orderly retreat.
 
 ---
 
@@ -2289,7 +2378,6 @@ less than the real weight).
 - **hands:** roles, never named hands: weapon hand, other hand, both on one weapon,
   the arm (a strapped buckler with a free hand). Loadout fills the roles; dual-wielding
   mirrors cards; dominant hand decides which side is better.
-- **damage type:** override when different from the weapon
 - **requirements:** what kind of weapon it needs (long, bladed, pointed...)
 - **start/end posture:** mostly implied by the path, plus feet and weight
 
