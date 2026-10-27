@@ -34,7 +34,8 @@ likely to draw.
   your call. Risk noted: if weights get strong, the game plays itself. Nudges, not
   guarantees.
 - Reaction windows draw almost entirely from a reaction / very-quick pool.
-- **Decisiveness** sets how tightly the hand concentrates on the chosen stance.
+- **Decisiveness** sets how tightly the hand concentrates on the chosen stance. *(27 Oct:
+  decisiveness is off the wheel for now, so this job has no stat.)*
 - The deck is always inspectable. In development, the weights should be too ("why was
   *falter* three times as likely as *lunge*?").
 
@@ -199,6 +200,10 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
 
 - **Reaction speed belongs in Nerve** (Dan), maybe renamed **reflexes**. Reflexes really are
   nerves. It breaks the current grouping a little, since speed and movement live in Sinew.
+  *Done 27 Oct, as the current shape: reflexes in Nerve, coordination in Sinew,
+  decisiveness off the wheel (`character-creation.md` §2).* Open: the new opposite pairs
+  (Pace ↔ Reflexes, Coordination ↔ Composure) haven't been looked at, and the adjacency
+  link from Strategy into Reflexes is weak.
 - **A fifth group** (Dan): Brain roughly opposite Muscle, Sinew and Nerve next to each other,
   the fifth opposite them. Home for willpower and luck. "Soul" is the placeholder, but Dan
   would rather keep the anatomy. Note: a five-sided wheel has no true opposites; each group
@@ -209,7 +214,11 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
   and being good at feinting.
 - **Decisiveness feels weak** (Dan): cards already have commitment for that domain.
   Claude: its remaining job (how tightly the hand concentrates on the chosen stance) could
-  fold into willpower, freeing a Nerve slot for reflexes.
+  fold into willpower, freeing a Nerve slot for reflexes. *27 Oct: taken off the wheel;
+  maybe to Bone if that group happens.*
+- **Coordination vs celerity / finesse.** Dan, 27 Oct: "maybe this is just celerity? I never
+  liked that name." Coordination covers chaining; finesse (adjustability, feinting) is
+  still a separate idea.
 - **What the fifth group is.** Dan wants it anatomical, so not "soul". Dan: organs are still
   unused, "but... eh"; bone feels better; luck could live in bones; breath and a guardian
   spirit are both worse than soul. Claude's candidates, with roots: **heart** (the Egyptian
@@ -510,6 +519,27 @@ monsters or for presentation.
     the cards to set it up. Mentioned, nothing to decide.
   - Fields aren't locked before authoring; Dan chose to name and describe cards first and
     fill fields as they're needed, accepting some rewriting.
+- **Spinning the staff** (Dan, 27 Oct): unrealistic, belongs in martial arts shows, and
+  wanted anyway for excitement. "Realism vs cool resolves through scarcity" (§Dodges).
+  Dan liked all three of Claude's readings, likely as separate cards at different
+  rarities: **showing off** (intimidation, some adrenaline, hurts nobody), a **spinning
+  wall** (whatever steps in gets hit; tiring), and **winding up** (a spin is a huge amount
+  of arc: slow, obvious, devastating, big recovery on a miss; maybe where a poetic name
+  earns its place).
+- **Acrobatics** (Dan, 27 Oct): spin, strike, backflip, spin, bring it down. Not
+  Aelfric's style, but a fighter Dan wants: exhausting and risky.
+  - Claude: the flow can come from **chaining**, cards that each end where the next
+    begins, so the player builds the routine rather than drawing an "acrobatic combo".
+    *Jump* in the dodge lineup already says airborne means no steering, no bail, easy
+    knockdown.
+  - **Why the staff suits it:** held in the middle, its weight is centred (felt weight
+    already grows with distance from the hands), so it spins easily. Same for a polearm
+    held mid-shaft. Any weapon held at one end makes acrobatics near impossible.
+  - Either way to tie acrobatic cards to the staff: through positions (a backflip ends
+    where a staff spin starts) or through draw weights. Not decided.
+  - Gated by footwork and **coordination**, and brought in by a background: **dancer**
+    (court dancer, troupe member). Tumbler and jongleur were rejected as too niche: ten
+    jongleurs turned adventurer would be silly.
 - **Ball and chain:** your one bail option is letting go of it to dodge. Generalises to
   dropping or throwing any weapon (if you draw such a card), which swaps your weapon cards
   out of the deck.

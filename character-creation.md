@@ -44,13 +44,13 @@ everyday meaning of courage.
 | 4 | Endurance | Muscle | Resist fatigue across a whole day | Going deeper into the dungeon |
 | 5 | Pace | Sinew | Crossing ground | Moving well, at speed and up close |
 | 6 | Footwork | Sinew | Moving, dodging, adjusting mid-commitment | Dodging needs fast reactions |
-| 7 | Reaction speed | Sinew | How fast you react to incoming things | Timing the strike |
+| 7 | Coordination | Sinew | Chaining moves: how soon the next card comes, windups overlapping between hands, carrying a dodge into a counter | Control of the body, then of the point |
 | 8 | Precision | Sinew | Finding gaps, slits, tendons | Finding the gap means reading the opponent |
 | 9 | Analysis | Brain | Reading the opponent | Read, then react |
 | 10 | Improvisation | Brain | Options when reacting (cards drawn) | Reactive and proactive option-making |
 | 11 | Imagination | Brain | Options generated (cards drawn) | Options feed the plan |
 | 12 | Strategy | Brain | Deck shaping at creation, planning before embarking | Make the plan, then commit |
-| 13 | Decisiveness | Nerve | How tightly the hand concentrates on the chosen stance | Trusting your gut to commit |
+| 13 | Reflexes | Nerve | How fast you react to incoming things | Reacting to danger, then sensing it before it comes |
 | 14 | Instinct | Nerve | Noticing wide: traps, flanks, second enemies | Sensing danger, then keeping your head |
 | 15 | Composure | Nerve | Handling fear and dire situations | The unflinching are frightening |
 | 16 | Intimidation | Nerve | Whether things flee from you | Frightening because you could hurt them (wraps to Strength) |
@@ -58,6 +58,16 @@ everyday meaning of courage.
 **Changes from the first stat list:** balance is cut (it overlapped mass and footwork),
 awareness is renamed **instinct** and moved from Brain to Nerve, luck moves off the wheel
 into the hub, and celerity is folded away.
+
+**Current shape, very much up for debate (27 Oct).** Reaction speed is renamed
+**reflexes** and moved to Nerve (reflexes really are nerves), taking decisiveness's slot.
+**Coordination** is new, in Sinew where reaction speed was. **Decisiveness** is off the
+wheel for now: it felt weak beside cards' own commitment, and it may come back in a fifth
+group (Bone) if that exists (`ideas.md` §The wheel's groups). The wheel is malleable; Dan
+suspects it may end at around 20 stats. Every stat sits in the same position as before, so
+the notch maths and Aelfric's numbers are unchanged; only two labels moved. Footwork is how
+quick you are; coordination is how quick your *next* move is. Coordination may also take
+over part of celerity's missing job (§9).
 
 ### The order has two surfaces
 
@@ -73,9 +83,9 @@ eight pairs are:
 | Pain tolerance ↔ Improvisation | |
 | Stamina ↔ Imagination | |
 | Endurance ↔ Strategy | |
-| Pace ↔ Decisiveness | |
+| Pace ↔ Reflexes | |
 | Footwork ↔ Instinct | the nimble duelist who gets flanked |
-| Reaction speed ↔ Composure | fast hands against a steady head |
+| Coordination ↔ Composure | |
 | Precision ↔ Intimidation | surgical and unfrightening |
 
 This puts **Muscle opposite Brain** and **Sinew opposite Nerve**. Muscle↔Brain is the
@@ -218,11 +228,11 @@ meditating monk before he is a walker.
 |---|---|---|---|---|
 | Composure | 8.9 | | Intimidation | 2.6 |
 | Precision | 8.0 | | Strategy | 1.9 |
-| Reaction speed | 6.2 | | Stamina | 1.6 |
+| Coordination | 6.2 | | Stamina | 1.6 |
 | Instinct | 5.6 | | Improvisation | 1.1 |
 | Footwork | 5.3 | | Strength | 0.8 |
 | Pace | 4.4 | | Pain tolerance | 0.8 |
-| Decisiveness | 3.9 | | Imagination | 0.8 |
+| Reflexes | 3.9 | | Imagination | 0.8 |
 | Analysis | 3.4 | | | |
 | Endurance | 3.0 | | | |
 
@@ -326,7 +336,9 @@ are made of. It holds traits rather than notch-driven stats.
       a numbed limb costs, and the "precision decides where it lands, celerity decides
       time" split. Either reaction speed absorbs it, weapon weight against strength
       carries it, or it comes back onto the wheel. This is the one gap that blocks wiring
-      stats into combat.
+      stats into combat. *27 Oct:* **coordination** is now on the wheel and may cover part
+      of it (how soon the next card comes), though not how fast a single card is. Dan
+      never liked the name celerity.
 - [ ] Peak values and the constants generally — all placeholders until a fight runs.
 - [ ] Should a wheel stat be allowed to fall to effectively zero? At `BELL_K` 3.5 the
       weakest stat is 0.32 and at 4.2 it is 0.07, which is *no* imagination rather than
@@ -372,10 +384,12 @@ for Muscle, ochre for Nerve, purple for Brain, as in the prototype). First draft
 
 Suggestions for the rest (Claude), each a distinct body part so no two icons look alike at
 small sizes: **stamina** the lungs; **pace** the legs mid-stride; **footwork** the foot and
-ankle tendons; **reaction speed** the spine and neck (reflexes run through the spinal
-cord); **precision** the tendons of the hand; **analysis** the optic paths into the brain;
+ankle tendons; **reflexes** the spine and neck (reflexes run through the spinal cord);
+**coordination** the joints of the arm in motion, elbow and wrist (not yet discussed);
+**precision** the tendons of the hand; **analysis** the optic paths into the brain;
 **improvisation** firing neurons; **strategy** the cortex folds as a maze or map;
-**decisiveness** the gut ("trusting your gut to commit"); **composure** a slow, steady heart;
+**decisiveness** (off the wheel for now) the gut ("trusting your gut to commit");
+**composure** a slow, steady heart;
 **intimidation** the chest and brow; candidates **awareness** the ears, **knowledge** the
 inside of the skull carved with marks. Brain and Nerve are the harder categories, with less
 room to vary.

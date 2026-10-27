@@ -127,6 +127,12 @@ many weapon cards as possible, so fights are usually unique. If general cards cr
 out, the draw weights fix it. Deck balance is a weighting problem, not a reason to author
 fewer cards.
 
+**Your deck holds only what you could come up with** (27 Oct). A fully armoured titan
+never has a backflip in his deck. What's in it depends on gear, **background and stats**.
+So "everything is always playable" means everything *in your deck*. Some cards are gated
+behind stats (a backflip behind footwork), but **never as simply as "10 footwork unlocks
+this strong card"**: there must be more to it. How, isn't decided.
+
 ### What a card looks like (27 Oct)
 
 - **Black and white.** The only colour is the **stance strip** along the bottom, so a
@@ -211,6 +217,40 @@ defend. This is the "how long you're willing to not know" sorting in §Dodges, a
   second enemy if there ever are several. Flee could have its own **scan for exits**. Flee
   covers both panicked and orderly retreat.
 
+### Quarterstaff cards, first draft (27 Oct)
+
+The second batch, which Dan liked. The first (plain motions with no choice in them) didn't
+land; these each carry a trade-off. Lengths are rough.
+
+| card | stance | length | what it is | the choice in it |
+|---|---|---|---|---|
+| Quick high strike | attack | short | middle grip, one end snaps out at the head; little force | speed over hurt; the other end stays ready |
+| Heavy overhead swing | attack / charge | long | hands at the end, full arc; breaks shins and skulls | everything in; a miss twists you round |
+| Low sweep | attack / await | medium | at the ankles, to trip | floors them without wounding |
+| Rising strike | attack | medium | the lower end comes up from below | flows naturally after anything high |
+| Thrust | await / attack | short | end straight out, feet planted | doesn't pursue; holds them off |
+| Level the staff | await / defend | medium | point at their face; closing means walking into it | gives up initiative to own the distance |
+| Shove | charge / attack | short | both hands push with the shaft | distance and balance, not damage |
+| Shaft block | defend | short | staff across the body | the plain reliable answer |
+| Back off behind the staff | flee / defend | medium | give ground with the end levelled | an orderly exit that's hard to chase |
+| *Shin-cracker* (uncommon) | attack | medium | low heavy strike, hands at the end; a targeting card | |
+| *Knuckle-rapper* (uncommon) | attack | short | quick strike at their weapon hands; loosens grip, may disarm; a targeting card | |
+| *Two ends* (uncommon) | attack | short | one end, then the other: two blows in one card | a single dodge only escapes the first |
+| *Pinned* (rare) | attack | medium | sweep them down, plant the end on their chest | |
+
+**Glue cards.** The player doesn't manage grip as state. Instead, **shift grip** (name not
+final) is a glue card: it takes **one quarter** itself and takes **2 quarters, or 3 before a
+very long windup,** off the next card if that card uses the new grip. Played before a card
+that already matched your grip, it just loses the quarter. It trades a card from your hand
+for time on your timeline, and it's only worth playing when you've planned the next card.
+It fits the existing posture rules (a card's start position is where the hands must be;
+flow when one card ends where the next begins), so it's a quick, deliberate fix of your
+position rather than a new system. Other weapons could have their own (half-swording on a
+sword).
+
+**No cuts on a blunt weapon.** "Cut" signals an edge. A controlled blunt card is a
+*strike* (maybe *rap*).
+
 ---
 
 ## Timing
@@ -289,7 +329,7 @@ defend. This is the "how long you're willing to not know" sorting in §Dodges, a
 - **Modifiers are asymmetric** — different causes stretch different phases:
   - heavy weapon for you: longer windup (getting it moving) *and* recovery (stopping it)
   - high celerity: shorter windup
-  - good flow from the previous card: shorter windup
+  - good flow from the previous card: shorter windup, more so with high **coordination**
   - commitment: shorter windup, longer recovery on a miss
   - pain in that arm: everything a bit slower
   - the strike itself rarely stretches
@@ -790,7 +830,7 @@ applied nearly everywhere, its numbers must be **small**. Placeholder shape, to 
 | pace | heavy | from the start |
 | footwork | moderate | from the start |
 | precision | moderate (shaky arms) | from the start |
-| reaction speed | light, then heavy | heavy once badly exhausted |
+| reflexes | light, then heavy | heavy once badly exhausted |
 | analysis, imagination, improvisation | none, then moderate | only when badly exhausted |
 | composure | light | when badly exhausted |
 
@@ -921,7 +961,7 @@ You get a small special hand drawn for that kind of moment.
   cut air. Draws things like redirect, pull into a feint, push through, abort.
 - More kinds later (they fled, you lost your footing...).
 
-**Prompt frequency is a build identity.** High reaction speed, improvisation and
+**Prompt frequency is a build identity.** High reflexes, improvisation and
 imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set
 those low and you get almost none; that character plays the fight *on paper*. What
 denies prompts (being locked in) also makes a plan hard to disrupt, so it happens as
@@ -1774,12 +1814,12 @@ counteracting some of the pain part.
 
 **Blood loss** by stage: a little (anxiety, fast heartbeat → fear); moderate (weakness,
 cold, tiring fast → endurance, strength); a lot (dizziness, confusion, clumsiness → balance,
-reaction speed, analysis), then passing out.
+reflexes, analysis), then passing out.
 
 Other results a hit can produce:
 - **winded** (chest or stomach, even through armor): short-lived, hits endurance and
   celerity hard for a turn or two
-- **dazed** (head): reaction speed, analysis, balance; fades fairly fast; breaks mind
+- **dazed** (head): reflexes, analysis, balance; fades fairly fast; breaks mind
   states like berserk
 - **numbed or lamed limb**: loosened grip, maybe a dropped weapon at high severity
 - **blinded** (one eye or both): precision, instinct, maybe analysis; possibly lasting
@@ -1799,7 +1839,7 @@ Mid-fight you know **what** is wrong but not exactly **how much**: "Broken shin 
 - reveals the exact numbers
 - lets you **adapt**: you learn to lean on the other leg, so *Run away* drops to maybe 3.
   Assess + run is roughly as fast as just running.
-- **lowers fear**, and fear lowers reaction speed and improvisation, so it pays off if the
+- **lowers fear**, and fear lowers reflexes and improvisation, so it pays off if the
   thing chases you
 
 Everything is deterministic: the injury follows from the stats of the exchange, and the
@@ -1832,7 +1872,7 @@ Persistent states that sit alongside other cards. They use no body parts. (Body 
 are posture: shield held, pressure on a wound.)
 
 - **Berserk** (like Charak Hai in the board game): a **temporary skew**. Pain tolerance
-  and strength way up; reaction speed, analysis, improvisation down to nothing. Lasts
+  and strength way up; reflexes, analysis, improvisation down to nothing. Lasts
   until the fight is over, **no voluntary exit**, and locks stance to charge/attack (no
   flee, no await). Can be broken by a **daze**.
 - Others: focused, calm, and so on.
@@ -2246,7 +2286,10 @@ back.
 **Sinew:**
 - **pace:** speed in a charge, and moving through the dungeon
 - **footwork:** moving well, dodging, adjusting mid-commitment
-- **reaction speed:** does a reaction window open at all
+- **coordination** (new, 27 Oct): chaining moves. How soon the next card comes:
+  overlapping one hand's windup with the other's, carrying a dodge's motion into the
+  counter. It strengthens **flow** (§Timing). Footwork is how quick you are; coordination is
+  how quick your next move is.
 - **precision:** finding gaps and weak points
 
 **Brain:**
@@ -2256,7 +2299,8 @@ back.
 - **strategy:** deck shaping at creation, and planning before embarking
 
 **Nerve:**
-- **decisiveness:** how tightly the hand concentrates on the chosen stance
+- **reflexes** (was reaction speed, moved from Sinew 27 Oct): does a reaction window open
+  at all
 - **instinct:** noticing wide (flanks, a second enemy, traps; mostly out of combat,
   sometimes grants reaction opportunities)
 - **composure:** handles fear, and how long you can hold a wait
@@ -2270,6 +2314,12 @@ back.
 awareness renamed **instinct** and moved to Nerve; **luck** left the stat list for the
 soul hub. **Promoted:** strategy and decisiveness are now stats rather than candidates.
 Traits remain discrete flags, not stats, and live in the hub beside luck.
+
+**27 Oct, the current shape and very much up for debate:** reaction speed renamed
+**reflexes** and moved to Nerve; **coordination** added to Sinew; **decisiveness** off the
+wheel for now (maybe to a Bone group later). Its job, how tightly the hand concentrates on
+the chosen stance, has no stat at the moment. The wheel is malleable and may grow to
+around 20 stats. See `character-creation.md` §2.
 
 ### Weapon
 
@@ -2419,8 +2469,10 @@ less than the real weight).
   it in five places: windup length (§Timing), aim error (§Dodges), what exhaustion costs
   (§Exhaustion), what a numbed limb costs (§What a hit leaves behind), and the split
   "precision decides where it lands, celerity decides time" (§Making the force). Either
-  reaction speed absorbs hand speed, or weapon weight against strength carries it, or
+  reflexes absorbs hand speed, or weapon weight against strength carries it, or
   celerity returns to the wheel. Nothing should be rewritten until this is decided.
+  *27 Oct:* **coordination** joined the wheel and may take over the part about how soon
+  the next card comes.
 - Card totals snapping to halves vs quarters.
 - How the player sees the 40-slot timeline, shifts, and the opponent's hints.
 - Fear: how much contamination per fear level; whether it lands in instinct or stance draws.
