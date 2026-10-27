@@ -40,6 +40,20 @@ Last reshuffled: 17 Oct 2026.
 5. **Run the fight**: the opening → one full turn → one meeting resolved completely → carry
    state into turn two → end it and write down what broke. (`ideas.md` §Open threads)
 
+## A second track: cards and the hand (opened 27 Oct)
+
+Separate from the hit simulation above, and not yet ranked against it. It answers a
+different question: **does the draw make sense, and can you build a coherent plan from a
+hand?** It needs names, stance colours and rough lengths, not force numbers.
+
+- **Deal hands on paper** from the staff draft and the general pool, and try to plan with
+  them. (`design.md` §Quarterstaff cards, §The general pool)
+- A first draft of the **name glossary**. (`design.md` §Card names)
+- More decks: Aelfric's morningstar, a monster's cards (the skeleton).
+- The **stat curve** that keeps negative stats sensible (strength breaks at −10).
+  (`ideas.md` §Shaping stats)
+- Openers, gates as draw weights, magic potential: written up, details open.
+
 ## Next: to make the proof of concept complete
 
 - The rest of the humanoid graph, starting with the neck (windpipe, carotids, spine; where
