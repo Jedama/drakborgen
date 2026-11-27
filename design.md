@@ -220,9 +220,10 @@ of them can feed the weights.
 - The deck is always inspectable. In development, the weights should be too ("why was
   *falter* three times as likely as *lunge*?").
 
-Not yet answered (Claude's suggestions): whether the instinct draw should be left
-uncorrected, so the puzzle stays raw and only the stance draw gets nudged; and testing draw
-rules by simulation before the game exists ("how often does a hand have no way to move?",
+**The instinct draw is left uncorrected** (29 Oct): it's meant to be more random than the
+rest, so the puzzle stays raw and only the stance draw gets nudged.
+
+Not yet answered (Claude's suggestion): testing draw rules by simulation before the game exists ("how often does a hand have no way to move?",
 "how many fights before you see *Decapitate*?").
 
 ### What a card looks like (27 Oct)
@@ -256,6 +257,42 @@ same) and the glossary is something to pull from, not a rule. First words:
   needed. More than one or two modifiers belongs in the Ctrl detail, not the name.
 
 The same name can appear on different weapons; the picture and the numbers differ.
+
+**A word bank, not a grammar** (29 Oct). The glossary is a tool for coming up with cards,
+not a ruleset: a name is good if it reads naturally and says what the card does (*Ram*
+needs no modifier and nothing else). A name is a verb with **0–2 modifiers**; a bare verb
+(*Rap*, *Slam*) is a fine common card on its own, and in a test batch one modifier was
+almost always enough. Words gathered so far, sorted by what they carry:
+
+- **Heavy:** blow (the weighty default), smash, slam (flat, more push), hammer (downward,
+  repeatable), batter (several), club (brutal, monster-ish).
+- **Light and controlled:** rap, tap (a probe), flick (wrists only, fast tip), snap (out and
+  back), clip (glancing), cuff (insulting more than injuring).
+- **Point first:** jab (quick, little body), thrust (committed), drive, **ram** (end first,
+  weight behind it, pushes them back), prod / poke (testing, holding distance).
+- **Path:** swing, chop (short and steep, fine on blunt weapons), hook (curves round a
+  guard), backhand, straight, wide, tight, looping, spinning.
+- **Height:** high, low, level, rising, plunging (near vertical), and two that differ:
+  **overhead** starts fully behind the head, kendo-style, straight down, big and slow;
+  **falling** starts above the shoulder, slightly diagonal, quicker and less committed.
+- **Goal:** tripping, staggering, disarming, felling, opening. Naming the goal often beats
+  naming the path (*Tripping blow*, *Sweeping blow*).
+- **Grip and part:** two-handed, long, short / choked, half-staff; lead end, **back end**
+  (kept; no better word found), shaft. Grip and handedness are mostly in the picture, so
+  rarely need saying.
+- **Body and commitment:** stepping, lunging, leaping, braced, turning, retreating; quick,
+  full, checked, measured.
+- **Against their weapon:** beat, bind, press, catch, turn; plain phrases like *knock
+  aside* when they read better.
+- **Sound words** (crack, whack, thwack, wallop) are vivid but loose: nickname-tier
+  material, like *Shin-cracker*.
+
+**Forehand and backhand are rarely the point** (29 Oct, current leaning). With both hands
+on a staff or sword, either side is about equally easy for the attacker; it matters to the
+**defender** (their shield, their guard). So the side is shown in the picture's arc rather
+than the name, and when it *is* the point, the name says it relative to the enemy:
+*shield-side*, *open-side*. A mirrored pair (*Forehand rap*, *Backhand rap*) is where the
+words would still appear.
 
 The voice is plain and physical, the words a tired person in a dungeon would use: *wince*,
 *grit teeth*, *slip away*. No poetic move names, except at the top of the rarity scale.

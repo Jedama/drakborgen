@@ -48,7 +48,8 @@ hand?** It needs names, stance colours and rough lengths, not force numbers.
 
 - **Deal hands on paper** from the staff draft and the general pool, and try to plan with
   them. (`design.md` §Quarterstaff cards, §The general pool)
-- A first draft of the **name glossary**. (`design.md` §Card names)
+- The **name glossary**: a word bank and a test batch exist (29 Oct). (`design.md` §Card names)
+- **Signature cards** break one rule each; parked until the ordinary rules work. (`ideas.md` §Cards)
 - More decks: Aelfric's morningstar, a monster's cards (the skeleton).
 - The **stat curve** that keeps negative stats sensible (strength breaks at −10).
   (`ideas.md` §Shaping stats)

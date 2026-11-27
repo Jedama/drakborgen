@@ -546,6 +546,39 @@ monsters or for presentation.
   - Gated by footwork and **coordination**, and brought in by a background: **dancer**
     (court dancer, troupe member). Tumbler and jongleur were rejected as too niche: ten
     jongleurs turned adventurer would be silly.
+- **Signature cards break one rule** (Claude's idea, 29 Oct; Dan: "a great idea", and
+  not to be designed yet). Cards that do crazy things get proper names, and each is the
+  only card allowed to break some rule everything else obeys. Dan: "something that changes
+  things completely". **We need the ordinary rules working first**, then find cool ways to
+  break them. Baseline examples, not final:
+  - **Unbroken circle** (Dan's favourite): a spinning, (mostly) impenetrable perimeter for
+    a whole turn. Wastes the enemy's stamina, maybe hits back, maybe makes them burn their
+    best cards on it.
+  - **The mill:** hits every few quarters for as long as your stamina lasts.
+  - **Ferryman's pole:** ignores distance and holds the enemy where it is.
+  - Unanswered: what a signature is tied to (a weapon, a character, a background, e.g.
+    *Pilgrim's road* for a pilgrim).
+- **More staff card ideas** (Claude, 29 Oct, not reviewed one by one):
+  - **Slip thrust:** the back hand slides up the shaft, reach suddenly grows; fools the
+    distance read.
+  - **Set the staff:** butt grounded, tip at the enemy, boar-spear style. Await; punishes a
+    charge, little else.
+  - **Pry:** an end behind their knee, levered. (A *reap* makes no sense on a straight
+    pole, Dan; keep reap for weapons that hook.)
+  - **Pass behind the back:** a flashier glue card that changes sides.
+  - **Throw the staff:** desperate, leaves you empty-handed.
+  - Acrobatic, using the staff to push off: **pole vault** (over or past them; later maybe
+    their back), **vaulting kick** (hang on the planted staff, kick with both feet),
+    **hop the sweep** (a guessed jump over a low attack), **leaping overhead** (spin into a
+    jumping overhead; nearly impossible to bail).
+  - Claude asked whether **being airborne means no reactions** should be acrobatics'
+    price everywhere, or too punishing for a dancer. Not answered.
+- **A test batch of glossary names** (29 Oct), with Dan's verdicts: *Rap*, *Falling blow*,
+  *Overhead blow*, *Rising backhand*, *Quick jab*, *Half-staff slam*, *Back-end rap*,
+  *Lunging thrust* passed without comment; *Slam* alone works too. *Skimming sweep*: no
+  ("skimming sounds off"; name the goal, *Tripping blow*). *Low reap*: no. *Driving thrust*:
+  works, but a more natural name exists (*Ram*). *Outside beat*: strange (*Knock aside*?).
+  *Return rap* and *Other-end rap*: worse than *back-end*.
 - **Ball and chain:** your one bail option is letting go of it to dodge. Generalises to
   dropping or throwing any weapon (if you draw such a card), which swaps your weapon cards
   out of the deck.
