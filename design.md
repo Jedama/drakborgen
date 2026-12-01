@@ -299,13 +299,13 @@ the deck and make situations more unique.
 |---|---|---|
 | Duck * | drops your head under a high attack | chops and stomps come down on you |
 | Scramble to the side | gets you out of the way | your feet are a mess, so your next card is slower |
-| Scramble back * | gives ground in a hurry | same bad footing; an attack that follows you may still hit |
+| Scramble back * | gets you back in a hurry | same bad footing; an attack that follows you may still hit |
 | Scramble inside | a desperate stumble in past a long weapon | same bad footing; very bad against a short weapon |
 | Drop flat | anything high goes over you | you're prone |
 | Swat away | knocks a light attack aside with whatever you're holding | hopeless against anything heavy |
 | Throw up your guard * | gets your shield or weapon in the way | a poor block, because it's improvised |
 | Forearm block | takes the blow on your arm instead of somewhere worse | your arm pays for it |
-| Roll with it | moves with a blunt blow to soften it | edges still cut; you lose ground |
+| Roll with it | moves with a blunt blow to soften it | edges still cut; your feet end up where you hadn't intended |
 | Brace up | gets you ready to take it, and you hope for the best | it may still maim or kill you |
 | Grab their weapon | could work on a staff or polearm, harder on an axe, bad on a blade | needs a free hand |
 | Grab their wrist | goes for the weapon arm instead, such as against a sword | needs a free hand and to be close; likely a bad idea against a polearm |
@@ -324,9 +324,33 @@ these only fit one of the two.
 | Redirect * | either | changes where the attack is going | early only; weaker |
 | Let go of weapon | either | frees you from the swing | you're unarmed |
 | Follow it round | miss | lets the miss spin you into your next swing; maybe rarer | your back is turned for a moment |
+| Find your feet (name open) | miss | shifts your footing to catch yourself, so missing with a heavy weapon costs slightly less recovery (Dan) | only slightly |
 | Ease off | shield | lets it land softly, so you recover faster | little force |
 | Put your back into it | shield | tries to force the attack through | longer recovery if it fails |
 | Shoulder in | shield | your weapon stops, but the rest of you doesn't | you end up very close |
+
+**Your block (or parry) is about to go wrong**
+
+When this comes up is in §Reaction opportunities. Dan has been through these ideas, but
+didn't comment on every card. "Any" in the second column means any of the problems here.
+
+| card | when | what it does | the catch |
+|---|---|---|---|
+| Dig in | too heavy | plants your feet and puts everything into holding | you're stuck there if it doesn't hold |
+| Give a little | too heavy | lets the blow move you, using up some of its force | your feet end up where you hadn't intended |
+| Angle it off | too heavy | tilts your guard so the blow slides away; maybe needs finesse | worse than before if you get it wrong |
+| Commit to the block (name open) | maybe a feint | treats the maybe-feint as real and blocks it (Dan) | the real attack finds you committed |
+| Don't bite | maybe a feint | holds your guard for the real attack (Dan) | if this one was real, you've let it through |
+| Call their bluff (name open) | maybe a feint | counterattacks while they're adjusting, because you think they won't go through with it (Dan) | if it was real, you've swung instead of blocking |
+| Snap back | you went for a feint | pulls your guard back to meet the real attack; maybe needs finesse | a poor block |
+| Hang on | losing your weapon or shield | refuses to let go | can drag you off balance |
+| Both hands | losing your weapon | adds your free hand, for a wider grip and a better hold | uses your free hand |
+| Catch it close | losing your weapon | takes the blow nearer your hands, so it twists the weapon less | it lands nearer your fingers |
+| Mind your fingers | it's heading for your fingers | takes a hand off a long shaft | a weaker grip, and you're more likely to be disarmed |
+| Bail out | any | not one card: *Duck*, the scrambles and other dodges can come up here too (Dan) | too slow, and you have neither a block nor a dodge |
+
+*Put your shoulder behind it* was dropped: the shoulder would already be behind a shield
+block (Dan).
 
 **Nothing is happening**
 
@@ -350,11 +374,11 @@ these only fit one of the two.
   only the next card or the rest of the plan. Commitment is the rule it could build on:
   quicker and harder, but less flexible.
 
-**Gating *Turn it into a feint*:** Dan suggested it could sit behind celerity, or whatever
-it's called now. Celerity isn't on the wheel. The closest match is Dan's earlier idea of
-**finesse**, which would cover adjustability and feinting; it isn't a stat yet either
-(`ideas.md` §The wheel's groups, revisited). **Coordination** is about chaining moves. Which
-stats feed the gate is open.
+**Finesse:** Dan prefers this name to celerity, and thinks finesse will exist in some form,
+though what to do with it is open. It isn't on the wheel yet. His earlier idea was that it
+would cover adjustability and feinting (`ideas.md` §The wheel's groups, revisited).
+*Turn it into a feint* would depend on it, and so would *Redirect* when the attack is about
+to hit a shield. Other stats could still feed the gate too.
 
 ### What a card looks like (27 Oct)
 
@@ -1227,6 +1251,23 @@ is decided:
   cut air. Draws things like redirect, pull into a feint, push through, abort.
 - Others might be: they fled, you lost your footing...
 
+**Reacting while you're already blocking** (Dan, 1 Dec). Mostly, you don't: if you're
+blocking and a weapon is headed for your block, there's no reason for a reaction. **Unless
+it isn't, and your instinct is high enough to notice.** The more obvious the problem, the
+less instinct it takes, so a middling fighter can notice too. Feints still typically beat
+guarding, though it depends on what you're guarding with. Some other ways it can go wrong:
+
+- there's far more force than you expected
+- they're aiming at your shield or whatever you're blocking with, to hit your hands,
+  disarm you of it or rattle your arm
+- you're about to parry, but misjudged the force, timing or intent
+
+Any of these **could** open a reaction window; none has to.
+
+**You can't always trust the feeling.** Sometimes you'd get the feeling that an attack is a
+feint when it's real, so a suspected feint isn't always clear. What decides that is open;
+Dan thinks fear might play in (`ideas.md` §Cards and card ideas).
+
 **Prompt frequency is a build identity.** High reflexes, improvisation and
 imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set
 those low and you get almost none; that character plays the fight *on paper*. What
@@ -1261,7 +1302,7 @@ reactions:**
 
 Feints also trip an opponent's **await** trigger early.
 
-Against a defender who is *already* defending (no reaction prompt), a feint spends their
+Against a defender who is *already* defending (mostly no reaction prompt), a feint spends their
 **one interception**: a chain that continues the same motion with no new windup arrives
 somewhere the guard has already committed to (see Blocks). Whether they are caught also
 depends on what their *next* card assumed — a wary follow-up is still watching, a greedy
@@ -2727,7 +2768,8 @@ less than the real weight).
   a real-unit footprint, positioned by height).
 - Authoring the rest of the humanoid graph, starting with the neck (windpipe, carotids,
   spine), where the mouth → throat link lands.
-- How the knight-style "defending already" case skips a reaction cleanly.
+- How the knight-style "defending already" case skips a reaction cleanly. *1 Dec:* the
+  principle is in §Reaction opportunities; how noticing a problem works is open.
 - How stat values feed the combat maths at all — the wheel's numbers exist, nothing reads
   them yet. (Skewed builds are answered: the wheel's notch curves produce them
   structurally. See `character-creation.md`.)

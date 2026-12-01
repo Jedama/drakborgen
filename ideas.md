@@ -199,8 +199,9 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
   maybe to Bone if that group happens.*
 - **Coordination vs celerity / finesse.** Dan, 27 Oct: "maybe this is just celerity? I never
   liked that name." Coordination covers chaining; finesse (adjustability, feinting) is
-  still a separate idea. *1 Dec:* Dan suggested turning a failing attack into
-  a feint could be stat-gated; this is the closest match (`design.md` §Reaction cards).
+  still a separate idea. *1 Dec:* Dan prefers the name finesse and thinks it will
+  exist in some form; what to do with it is open. Turning a failing attack into a feint, or
+  redirecting one about to hit a shield, would depend on it (`design.md` §Reaction cards).
 - **What the fifth group is.** Dan wants it anatomical, so not "soul". Dan: organs are still
   unused, "but... eh"; bone feels better; luck could live in bones; breath and a guardian
   spirit are both worse than soul. Claude's candidates, with roots: **heart** (the Egyptian
@@ -596,7 +597,9 @@ monsters or for presentation.
     - When does it come up? Dan wondered about **"you're about to block an enemy attack"**.
       Claude: a block going to plan may not open a reaction window, but one that's **about
       to go wrong** could (it's heading for your fingers, it's too heavy, or it's a feint).
-      That would be the defensive twin of "your attack is about to go wrong". Open.
+      That would be the defensive twin of "your attack is about to go wrong". *Later on
+      1 Dec:* Dan agreed there are such moments, including an attack aimed at your hands.
+      The card is now in the base set draft (`design.md` §Reaction cards).
   - **About to be hit:** *jam it between you* (a panicked *Shaft block*; fingers at risk);
     *slope the staff* (a blow from above slides off; little help from the side); *brush it
     aside* (sweep the shaft across a thrust; might need less accuracy than meeting the
@@ -614,6 +617,35 @@ monsters or for presentation.
     - *Twirl the staff*: showing off; you're in trouble if they attack mid-twirl.
     - *Tap their weapon*: knock it to see what they do. Makes sense if you're in range (Dan).
     - *Shift grip*: gets your hands ready for the next card. Could be fun (Dan).
+- **Losing ground doesn't mean anything yet** (Dan, 1 Dec: "we're circling something").
+  Several cards cost you ground, but nothing really cares about it. What could matter is
+  **your feet ending up somewhere you hadn't fully intended**. Dan's ideas:
+  - you might trip
+  - your back might hit something
+  - you're less flexible, so your next attack loses some force because your feet aren't
+    planted how you wanted
+
+  Existing pieces that could fit: posture has a **feet** field, planted feet suit heavy
+  swings, and bad posture makes a card slower and/or weaker. **Position in the room** (walls
+  and obstacles) is parked. A reaction dodge can already cost you your preferred distance
+  (`design.md` §Measure), but Dan has doubts about that system. *Find your feet* could be
+  the fix for unsettled feet after a miss. All open.
+- **What makes you suspect a feint?** (1 Dec, open.) Dan now has **instinct** noticing that a
+  block is going wrong, and thinks **fear** might affect false suspicions. How that fits the
+  older notes isn't settled: reflexes decide whether a window opens at all, instinct is
+  mostly for noticing wide and only sometimes gives reactions, and analysis reads whether
+  an attack is committed or a feint.
+  - One possible split (Claude, not discussed): **instinct** senses that something is off,
+    **analysis** decides how far you can trust that, **reflexes** whether you can act in
+    time, and **improvisation** how many cards you get.
+  - **Fear** (Claude, not discussed): it could make you jumpy, with more suspicions and more
+    of them false. That's close to Dan's **alertness** idea (§Mind states and new stat
+    candidates), where fear sharpens reaction speed and instinct. But `design.md` has fear
+    **lowering** reflexes, so the two would need reconciling. Composure could steady it,
+    since it's meant to damp swings like these.
+- **"Your guard can't stop this" reactions, shelved** (drafted by Claude, 1 Dec; Dan: "a bit
+  too specific"): *lift your leg* (save it from a low kick or sweep; on one foot for a
+  moment) and *shove them off* (push back against a grab; may give them an arm to grab).
 - **Signature cards break one rule** (Claude's idea, 29 Oct; Dan: "a great idea", and
   not to be designed yet). Cards that do crazy things get proper names, and each is the
   only card allowed to break some rule everything else obeys. Dan: "something that changes
