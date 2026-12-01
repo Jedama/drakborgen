@@ -1244,8 +1244,8 @@ is decided:
 - **Danger** ("you're about to get hit"): duck, backstep, parry.
   Reaction cards are in the normal deck but carry no stance tag, so you rarely hold them.
 - **Stall** ("opponent isn't doing anything"): stand your ground, disengage, flee,
-  approach, proceed with next card. How many you draw depends on stats
-  (imagination / flexibility).
+  approach, proceed with next card. How many you draw depends on
+  **improvisation**.
 - **Offensive** ("your attack is about to go wrong"): about to hit a shield, about to
   cut air. Draws things like redirect, pull into a feint, push through, abort.
 - Others might be: they fled, you lost your footing...
@@ -1276,7 +1276,8 @@ real attack too.
   reactions when you need them and fewer false alarms. High instinct can also be specific:
   "your attack will strike his shield to minimal effect".
 - **Reflexes:** how fast you act.
-- **Improvisation:** how many options you get.
+- **Improvisation:** how many options you get in a reaction. (Imagination is for the normal
+  draw.)
 - **Analysis:** a calm-moment skill, for reading rooms, foes and situations. Reading an
   opponent might make your reactions more accurate. How is open, and for another time.
 
@@ -1289,11 +1290,13 @@ can't really hurt you, because you can ignore it.
 **Fear and pain can take "let things play out" away** (Dan, 1 Dec). They're the only things
 that might, and it's mostly fear. You're doing something, then suddenly there's a reaction
 window full of flinch cards. How often it happens is open. Even without it, your reaction
-hand would mostly **still have some good options**. Only very bad luck, or a hand with very
-few cards, is likely to leave you with nothing but fear cards.
+hand would mostly **still have some good options**. Only very bad luck, or 0
+improvisation, is likely to leave you with nothing but fear cards. Pain's part in this is
+shelved for now.
 
-**Prompt frequency is a build identity.** High reflexes, improvisation and
-imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set
+**Prompt frequency is a build identity.** (*1 Dec:* the stats named here are older. See
+*What each stat does here* above; imagination is for the normal draw, not reactions.) High
+reflexes, improvisation and imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set
 those low and you get almost none; that character plays the fight *on paper*. What
 denies prompts (being locked in) also makes a plan hard to disrupt, so it happens as
 written, through the pain. Ending a fight in 3 time units instead of 3 turns is also
@@ -2171,8 +2174,8 @@ Mid-fight you know **what** is wrong but not exactly **how much**: "Broken shin 
 - lets you **adapt**: you learn to lean on the other leg, so *Run away* drops to maybe 3.
   Assess + run is roughly as fast as just running.
 - **lowers fear**, and fear lowers reflexes and improvisation, so it pays off if the
-  thing chases you (*1 Dec:* the reflexes part is out of date; fear now makes reactions
-  faster, §Fear and mind states)
+  thing chases you (*1 Dec:* the reflexes part is out of date; alertness, which
+  fear raises, now makes reactions faster, §Fear and mind states)
 
 Everything is deterministic: the injury follows from the stats of the exchange, and the
 adapted values follow from the injury.
@@ -2201,10 +2204,14 @@ is how much you take and how fast you shake it off.
 **Fear and reactions** (Dan, 1 Dec; where the discussion has got to, not a finished rule).
 Where this differs from the older notes here, this is the more recent thinking.
 
-- **Fear raises alertness, and alertness is what makes you jumpy.** They're separate, so
-  some cards could raise alertness without fear, for example.
-- **Fear makes your reactions faster but your planned moves slower.** You're afraid of what
-  committing to an attack might do, but reacting comes naturally.
+- **Fear raises alertness, and they do different things.** They're separate, so some cards
+  could raise alertness without fear, for example.
+  - **Alertness** makes your reactions faster, but also makes you jumpy. **Being alert is
+    usually good:** you want to be alert, especially stepping into a room that might be
+    trapped.
+  - **Fear itself** makes your planned moves slower, because you're afraid of what
+    committing to an attack might do. It also brings the fear cards and makes analysis
+    worse.
 - **Being jumpy doesn't raise the instinct stat.** You aren't better at noticing
   specific things. You might keep getting vague "you fear something will go wrong" windows,
   while high instinct gives you "your attack will strike his shield to minimal effect". This
@@ -2214,7 +2221,7 @@ Where this differs from the older notes here, this is the more recent thinking.
   have gone through with.
 - **Fear cards cloud your hand,** reaction hands included: *flinch*, *freeze up*, *remain
   paralysed*. Dan likes this most. Fear cards playing themselves: "probably not".
-- **Analysis takes a big hit.**
+- **Analysis takes a big hit** from fear.
 - Opening a window may be a hesitation, and fear can take "let things play out" away
   (§Reaction opportunities).
 

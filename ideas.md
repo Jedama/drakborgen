@@ -157,7 +157,8 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
 - **Alertness** (Dan): a temporary boost to reaction speed and instinct under stress or
   fear, the mind in overdrive. Gives fear a double edge: a worse hand, sharper reflexes.
   *1 Dec:* it's its own state. Fear raises it, and it makes you jumpy, but being jumpy
-  doesn't raise instinct (`design.md` §Fear and mind states).
+  doesn't raise instinct. Being alert is usually good, especially where there might be traps
+  (`design.md` §Fear and mind states).
 - **Heart rate** (Claude): a visible hub state that adrenaline, fear and exertion push up,
   and the natural home for "the mental stats are hit by adrenaline and stress, not
   exhaustion". Its pop-up *ba-dump* at the current rate is information as well as flavour.
@@ -649,12 +650,11 @@ monsters or for presentation.
     moving.
   - Because you still choose between the cards, you choose **how you panic**, so fear cards
     don't need to play themselves.
-  - **How fear and alertness split the work:** faster reactions could come from alertness
-    too, while slower plans, fear cards and worse analysis come straight from fear. Then
-    alertness without fear would be sharp but jumpy, without those costs.
-  - **Which stat stops a hand being all fear cards?** Dan said 0 imagination. Earlier that
-    day, improvisation decided how many reaction options you get, while imagination is for
-    the hand you plan with. To check.
+  - **Composure could damp both:** a calm fighter would be less afraid and less jumpy, but
+    get less of alertness's speed too. That fits §Mind states and new stat candidates.
+  - **Fear lowering improvisation** (`design.md` §Fuzzy injuries) means fewer reaction cards
+    as more of them become fear cards. It may need to be gentle, since Dan wants most
+    reaction hands to still have good options.
   - **See it through** could be the card that carries on **without** the hesitation. Fear
     cards would crowd it out when you need it most.
   - **Fear windows must sometimes be right,** or players learn to ignore them. The text can
@@ -664,6 +664,11 @@ monsters or for presentation.
     would be slower, but their real reactions faster.
   - **Freezing up could beat a feint by accident,** because you didn't react. It's like
     *flinch* in the dodge lineup, which "sometimes helps by accident".
+- **Pain in reactions, shelved** (Dan, 1 Dec: no big decisions about pain for now). Dan had
+  said pain might sometimes take "let things play out" away, though mostly it's fear.
+  Claude's ideas, not discussed: fear makes you doubt your plan, while pain makes it hard
+  for your body to carry on, so pain could bring cards like *wince* or *clutch the wound*
+  instead. *Grit teeth* beforehand could help you keep the option.
 - **Keeping hold of your weapon, shelved** (drafted by Claude, 1 Dec; Dan: "your cards were
   good", but he doesn't feel like considering this now): *hang on* (refuse to let go; can
   drag you off balance), *both hands* (add your free hand for a wider grip and better hold),
