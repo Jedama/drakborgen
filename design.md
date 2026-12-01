@@ -85,10 +85,16 @@ Layering: coarse blind guess (stance), then a detailed informed plan (sequence).
 ABC grows into XYZ-and-beyond.
 
 Possible add-on: monsters lock in some cards first, and an analysis-type stat lets the
-player read **hints**, never card names or times. For example "indicating attack,
-leaning left." Putting everything into analysis means you see it coming but may lack
-the stats to answer it. (*1 Dec:* Dan remembers wanting analysis to show some enemy attacks
-on the timeline; still to be reconciled with this, see `ideas.md`.)
+player read **hints**. For example "indicating attack, leaning left." Putting everything
+into analysis means you see it coming but may lack the stats to answer it.
+
+**How much analysis shows is undecided** (Dan, 1 Dec). This used to say "never card names or
+times". There was probably a reason, but it isn't recorded here, so treat it as a caution
+rather than a ban. Dan thinks seeing a card or some cards could be fine, but it would take
+**a lot** of analysis. He really likes **blurry, faint ideas of the enemy's plan** that
+get clearer, and cover more of it, as analysis goes up. Big attacks are easier to see, but
+not exactly when they'll finish. Plans can still change after you've read them. *Read the
+future* is the magic version (`ideas.md`).
 
 ### Openers: one card before the plan (27 Oct, the current idea)
 
@@ -539,7 +545,8 @@ sword).
 
 Cards that only make sense, or work far better, in certain situations, so drawing one
 changes how you see your hand. Dan likes these ideas overall. Names, effects and rarities
-can all change, and this isn't a full list. *Drive the end down* is a staff card; the rest
+can all change, and this isn't a full list. Dan is fine with the working names for now and
+doesn't want to spend time perfecting them. *Drive the end down* is a staff card; the rest
 are general. A **planned card's name can't assume something has already happened** (Dan):
 *Hit it again* fails on turn one, because there's no "it" yet. That's fine for reactions.
 

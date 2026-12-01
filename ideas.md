@@ -674,17 +674,21 @@ monsters or for presentation.
   drag you off balance), *both hands* (add your free hand for a wider grip and better hold),
   *catch it close* (take the blow nearer your hands, so it twists the weapon less; it lands
   nearer your fingers).
-- **Seeing enemy attacks with analysis** (Dan, 1 Dec, open): he remembers wanting analysis to
-  show **some** of the enemy's attacks on the timeline before you plan. If you can roughly
-  see where a big attack will land, *dodge → Punish overreach* becomes a very strong combo.
-  Without analysis, you can still try it, but it's riskier.
-  - The older note (`design.md` §Turn structure) only gives **hints**, "never card names or
-    times". These need reconciling. Dan thinks his version could be very strong.
-  - It fits analysis as a calm-moment skill, because you'd read them before the action.
-  - Claude's ideas, not discussed: show a blurred stretch of time instead of an exact slot,
-    and make bigger windups easier to see. More analysis would make it clearer, or show more
-    attacks. Knowledge of the creature could help too. *Read the future* would stay the only
-    way to see the whole timeline. Delays could still move an attack you've seen.
+- **Seeing enemy plans with analysis** (Dan, 1 Dec, open; he "really likes this concept").
+  The current thinking is in `design.md` §Turn structure: blurry, faint ideas that get clearer
+  with analysis. How much it shows, and at what levels, is undecided.
+  - He first remembered seeing some enemy attacks on the timeline, but may have been thinking
+    of *read the future*, which he thinks is "such a cool concept".
+  - If you can roughly see where a big attack will land, *dodge → Punish overreach* becomes a
+    very strong combo. Without analysis it still works, but it's riskier.
+  - **Who can use it:** Dan sees a trade-off, because speccing into Brain tells you more about
+    what's coming, but Brain is opposite the body you need to make use of it.
+    Claude: on the current wheel, Muscle is opposite Brain, and strength is directly opposite
+    analysis. Precision is right next to analysis, though, and footwork isn't far away. So a
+    reader could still dodge and place a precise hit, but would lack force. The wheel may
+    change.
+  - Claude's ideas, not discussed: knowledge of the creature could make it clearer too, and
+    *read the future* would stay the only way to see the whole timeline.
 - **Play dead and skeletons** (Dan, 1 Dec): it might work very well on one, because it's
   mindless. "Not moving = job's done." Claude: that would make being mindless a weakness too,
   since fear and taunts don't work on them. Smarter enemies could check or finish you off.
