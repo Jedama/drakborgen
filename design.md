@@ -265,7 +265,7 @@ to the side*). The current idea has three groups:
   instinct included, but it's quite rare and they're quite useless there.
 - **Reaction-only** cards: visible in your deck, never drawn outside reactions. *Let
   things play out* is the first (Dan's *stick to the plan* is the same card; the name is
-  open). It's always offered.
+  open). Always offered so far, but that may change (§Reaction opportunities).
 
 *Let go of weapon* is a reaction card; *throw weapon* is a normal, planned one.
 
@@ -342,11 +342,8 @@ didn't comment on every card. "Any" in the second column means any of the proble
 | Commit to the block (name open) | maybe a feint | treats the maybe-feint as real and blocks it (Dan) | the real attack finds you committed |
 | Don't bite | maybe a feint | holds your guard for the real attack (Dan) | if this one was real, you've let it through |
 | Call their bluff (name open) | maybe a feint | counterattacks while they're adjusting, because you think they won't go through with it (Dan) | if it was real, you've swung instead of blocking |
-| Snap back | you went for a feint | pulls your guard back to meet the real attack; maybe needs finesse | a poor block |
-| Hang on | losing your weapon or shield | refuses to let go | can drag you off balance |
-| Both hands | losing your weapon | adds your free hand, for a wider grip and a better hold | uses your free hand |
-| Catch it close | losing your weapon | takes the blow nearer your hands, so it twists the weapon less | it lands nearer your fingers |
-| Mind your fingers | it's heading for your fingers | takes a hand off a long shaft | a weaker grip, and you're more likely to be disarmed |
+| Shrug it off (name open; was *Snap back*) | maybe a feint | you suspect a feint but don't really care: you tank it, with your shield or otherwise, and focus on your next card, which may come faster or hit harder (Dan) | you take whatever comes; a rarer card, because reactions shouldn't usually power up your next move |
+| Mind your fingers | your fingers are at risk, or it's just a vague feeling | takes a hand off what you're blocking with, such as a shield or long shaft (Dan) | a weaker grip, and you're more likely to be disarmed; your fingers may never have been at risk |
 | Bail out | any | not one card: *Duck*, the scrambles and other dodges can come up here too (Dan) | too slow, and you have neither a block nor a dodge |
 
 *Put your shoulder behind it* was dropped: the shoulder would already be behind a shield
@@ -366,7 +363,8 @@ block (Dan).
 
 **Going on with the plan**
 
-- **Let things play out** (name open): always offered. You carry on as planned.
+- **Let things play out** (name open): you carry on as planned. Always offered so far, but
+  that may change (§Reaction opportunities).
 - **See it through** (working name): Dan's stubborn version. You go on with your own plan
   with more dedication, knowing you may be hit. It differs from *Trade blows*, where you
   make sure you land a hit while being hit, and from *Put your back into it*, which forces
@@ -1237,7 +1235,8 @@ back into one stuns you.
 A reaction opportunity is **any moment where the written plan runs out of script**, or
 (Dan, 27 Oct) **whenever something you didn't plan for is happening**, gated by
 improvisation and reflexes. You get a small special hand drawn for that kind of moment.
-**"Let things play out"** is always offered, so you can choose to do nothing.
+**"Let things play out"** is always offered, so you can choose to do nothing (*1 Dec:*
+maybe not always, see below).
 
 Dan likes reaction types. **These three are examples, not the full set**, and none of them
 is decided:
@@ -1264,9 +1263,33 @@ guarding, though it depends on what you're guarding with. Some other ways it can
 
 Any of these **could** open a reaction window; none has to.
 
-**You can't always trust the feeling.** Sometimes you'd get the feeling that an attack is a
-feint when it's real, so a suspected feint isn't always clear. What decides that is open;
-Dan thinks fear might play in (`ideas.md` §Cards and card ideas).
+**The feeling can be vague or wrong** (Dan, 1 Dec). You might only get a vague sense that
+something will go wrong, even when things are going right. The cards you draw have to be
+physically possible, but they **don't all have to make sense**. You might take your hand off
+your shield when your fingers were never at risk. So a card doesn't have to be tied to one
+exact problem, and drawing it doesn't prove that problem is real. A suspected feint may be a
+real attack too.
+
+**What each stat does here** (Dan, 1 Dec, the current shape):
+
+- **Instinct:** the sixth sense in the moment, and good against traps. It gives you more
+  reactions when you need them and fewer false alarms. High instinct can also be specific:
+  "your attack will strike his shield to minimal effect".
+- **Reflexes:** how fast you act.
+- **Improvisation:** how many options you get.
+- **Analysis:** a calm-moment skill, for reading rooms, foes and situations. Reading an
+  opponent might make your reactions more accurate. How is open, and for another time.
+
+**Opening a window may be a hesitation in itself** (Dan's idea, 1 Dec, not decided), with a
+light timing and force penalty. It may apply to every window, or especially to ones caused
+by fear. Composure might soften it. This makes good instinct important: you don't want a
+window when the best thing is to see your plan through. Without a cost, an extra window
+can't really hurt you, because you can ignore it.
+
+**"Let things play out" may not always be there** (Dan's idea, 1 Dec, not decided): maybe
+only about 90% of the time, and less when you're scared. You're doing something, then
+suddenly there's a reaction window full of flinch cards. This would replace "always
+offered".
 
 **Prompt frequency is a build identity.** High reflexes, improvisation and
 imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set
@@ -1306,8 +1329,8 @@ Against a defender who is *already* defending (mostly no reaction prompt), a fei
 **one interception**: a chain that continues the same motion with no new windup arrives
 somewhere the guard has already committed to (see Blocks). Whether they are caught also
 depends on what their *next* card assumed — a wary follow-up is still watching, a greedy
-one is not — and on **analysis** (reading the lack of weight behind it). A skeleton bites;
-a sharp knight might not.
+one is not — and on **analysis** (reading the lack of weight behind it; *1 Dec:* in the
+moment, that's now instinct). A skeleton bites; a sharp knight might not.
 
 Falling for a feint gives **wrong-way brace**: readiness went with the shield, so the real
 hit lands on a body set against the wrong place.
@@ -2147,7 +2170,8 @@ Mid-fight you know **what** is wrong but not exactly **how much**: "Broken shin 
 - lets you **adapt**: you learn to lean on the other leg, so *Run away* drops to maybe 3.
   Assess + run is roughly as fast as just running.
 - **lowers fear**, and fear lowers reflexes and improvisation, so it pays off if the
-  thing chases you
+  thing chases you (*1 Dec:* the reflexes part is out of date; fear now makes reactions
+  faster, §Fear and mind states)
 
 Everything is deterministic: the injury follows from the stats of the exchange, and the
 adapted values follow from the injury.
@@ -2172,6 +2196,24 @@ falter cards. No hard rule needed; the player sees it coming hand by hand.
 
 Intimidation vs composure: intimidation is how much fear you push into others; composure
 is how much you take and how fast you shake it off.
+
+**Fear and reactions** (Dan, 1 Dec; where the discussion has got to, not a finished rule).
+Where this differs from the older notes here, this is the more recent thinking.
+
+- **Fear makes your reactions faster but your planned moves slower.** You're afraid of what
+  committing to an attack might do, but reacting comes naturally.
+- **It makes you jumpy, but doesn't raise the instinct stat.** You aren't better at noticing
+  specific things. You might keep getting vague "you fear something will go wrong" windows,
+  while high instinct gives you "your attack will strike his shield to minimal effect". This
+  might change if instinct gets other jobs.
+- **It cuts both ways.** You might cancel your own cards because you're scared they're poor
+  ideas. It might also save you from a mistake that a committed, less alert fighter would
+  have gone through with.
+- **Fear cards cloud your hand,** reaction hands included: *flinch*, *freeze up*, *remain
+  paralysed*. Dan likes this most. Fear cards playing themselves: "probably not".
+- **Analysis takes a big hit.**
+- Opening a window may be a hesitation, and "let things play out" may be missing when you're
+  scared (§Reaction opportunities).
 
 ### Mind states
 
@@ -2600,7 +2642,9 @@ back.
 - **precision:** finding gaps and weak points
 
 **Brain:**
-- **analysis:** reading one opponent deeply (posture hints, committed or feint)
+- **analysis:** reading one opponent deeply (posture hints, committed or feint). *1 Dec:* a
+  calm-moment skill for rooms, foes and situations; noticing a feint in the moment is now
+  instinct's job (§Reaction opportunities)
 - **improvisation:** how many cards you draw at a reaction window (changing plans)
 - **imagination:** how many cards you draw at the start of combat (options)
 - **strategy:** deck shaping at creation, and planning before embarking
@@ -2609,7 +2653,8 @@ back.
 - **reflexes** (was reaction speed, moved from Sinew 27 Oct): does a reaction window open
   at all
 - **instinct:** noticing wide (flanks, a second enemy, traps; mostly out of combat,
-  sometimes grants reaction opportunities)
+  sometimes grants reaction opportunities). *1 Dec:* also the in-the-moment sixth
+  sense that something is about to go wrong (§Reaction opportunities)
 - **composure:** handles fear, and how long you can hold a wait
 - **intimidation:** high means monsters with self-preservation flee or disengage
   (charge + battlecry scares them off); low means they see an easy target and you must
