@@ -156,8 +156,8 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
   head"), and this gives that opposition a mechanical meaning.
 - **Alertness** (Dan): a temporary boost to reaction speed and instinct under stress or
   fear, the mind in overdrive. Gives fear a double edge: a worse hand, sharper reflexes.
-  *1 Dec:* fear itself now makes reactions faster, without raising instinct (`design.md`
-  §Fear and mind states). Whether alertness stays its own state is open.
+  *1 Dec:* it's its own state. Fear raises it, and it makes you jumpy, but being jumpy
+  doesn't raise instinct (`design.md` §Fear and mind states).
 - **Heart rate** (Claude): a visible hub state that adrenaline, fear and exertion push up,
   and the natural home for "the mental stats are hit by adrenaline and stress, not
   exhaustion". Its pop-up *ba-dump* at the current rate is information as well as flavour.
@@ -630,8 +630,9 @@ monsters or for presentation.
   Existing pieces that could fit: posture has a **feet** field, planted feet suit heavy
   swings, and bad posture makes a card slower and/or weaker. **Position in the room** (walls
   and obstacles) stays parked. If we get to it, losing your footing would be extra bad: you
-  might hit an obstacle or step through a hole in the floorboards (Dan). A reaction dodge can already cost you your preferred distance
-  (`design.md` §Measure), but Dan has doubts about that system. *Find your feet* could be
+  might hit an obstacle or step through a hole in the floorboards (Dan). A reaction dodge
+  can already cost you your preferred distance (`design.md` §Measure), but Dan has doubts
+  about that system. *Find your feet* could be
   the fix for unsettled feet after a miss. All open.
 - **"Your guard can't stop this" reactions, shelved** (drafted by Claude, 1 Dec; Dan: "a bit
   too specific"): *lift your leg* (save it from a low kick or sweep; on one foot for a
@@ -646,9 +647,14 @@ monsters or for presentation.
   - **It could follow the disruption rule** (early in the windup the mind, late in it the
     body): hesitation matters early in a windup, but hardly touches a swing that's already
     moving.
-  - **Keep "let things play out" certain when calm,** and let only fear take it away, so
-    losing it never feels random. You still choose between the fear cards, so you choose
-    how you panic, and fear cards don't need to play themselves.
+  - Because you still choose between the cards, you choose **how you panic**, so fear cards
+    don't need to play themselves.
+  - **How fear and alertness split the work:** faster reactions could come from alertness
+    too, while slower plans, fear cards and worse analysis come straight from fear. Then
+    alertness without fear would be sharp but jumpy, without those costs.
+  - **Which stat stops a hand being all fear cards?** Dan said 0 imagination. Earlier that
+    day, improvisation decided how many reaction options you get, while imagination is for
+    the hand you plan with. To check.
   - **See it through** could be the card that carries on **without** the hesitation. Fear
     cards would crowd it out when you need it most.
   - **Fear windows must sometimes be right,** or players learn to ignore them. The text can
@@ -658,8 +664,6 @@ monsters or for presentation.
     would be slower, but their real reactions faster.
   - **Freezing up could beat a feint by accident,** because you didn't react. It's like
     *flinch* in the dodge lineup, which "sometimes helps by accident".
-  - **Is alertness still its own state?** Fear now covers much of its job, but not its
-    instinct boost. It could still exist without fear.
 - **Keeping hold of your weapon, shelved** (drafted by Claude, 1 Dec; Dan: "your cards were
   good", but he doesn't feel like considering this now): *hang on* (refuse to let go; can
   drag you off balance), *both hands* (add your free hand for a wider grip and better hold),

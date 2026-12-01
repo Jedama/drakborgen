@@ -265,7 +265,7 @@ to the side*). The current idea has three groups:
   instinct included, but it's quite rare and they're quite useless there.
 - **Reaction-only** cards: visible in your deck, never drawn outside reactions. *Let
   things play out* is the first (Dan's *stick to the plan* is the same card; the name is
-  open). Always offered so far, but that may change (§Reaction opportunities).
+  open). Normally offered (§Reaction opportunities).
 
 *Let go of weapon* is a reaction card; *throw weapon* is a normal, planned one.
 
@@ -363,8 +363,8 @@ block (Dan).
 
 **Going on with the plan**
 
-- **Let things play out** (name open): you carry on as planned. Always offered so far, but
-  that may change (§Reaction opportunities).
+- **Let things play out** (name open): you carry on as planned. Normally offered
+  (§Reaction opportunities).
 - **See it through** (working name): Dan's stubborn version. You go on with your own plan
   with more dedication, knowing you may be hit. It differs from *Trade blows*, where you
   make sure you land a hit while being hit, and from *Put your back into it*, which forces
@@ -1235,8 +1235,8 @@ back into one stuns you.
 A reaction opportunity is **any moment where the written plan runs out of script**, or
 (Dan, 27 Oct) **whenever something you didn't plan for is happening**, gated by
 improvisation and reflexes. You get a small special hand drawn for that kind of moment.
-**"Let things play out"** is always offered, so you can choose to do nothing (*1 Dec:*
-maybe not always, see below).
+**"Let things play out"** is normally offered, so you can choose to do nothing. Only fear
+or pain might take it away (see below).
 
 Dan likes reaction types. **These three are examples, not the full set**, and none of them
 is decided:
@@ -1286,10 +1286,11 @@ by fear. Composure might soften it. This makes good instinct important: you don'
 window when the best thing is to see your plan through. Without a cost, an extra window
 can't really hurt you, because you can ignore it.
 
-**"Let things play out" may not always be there** (Dan's idea, 1 Dec, not decided): maybe
-only about 90% of the time, and less when you're scared. You're doing something, then
-suddenly there's a reaction window full of flinch cards. This would replace "always
-offered".
+**Fear and pain can take "let things play out" away** (Dan, 1 Dec). They're the only things
+that might, and it's mostly fear. You're doing something, then suddenly there's a reaction
+window full of flinch cards. How often it happens is open. Even without it, your reaction
+hand would mostly **still have some good options**. Only very bad luck, or a hand with very
+few cards, is likely to leave you with nothing but fear cards.
 
 **Prompt frequency is a build identity.** High reflexes, improvisation and
 imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set
@@ -2200,9 +2201,11 @@ is how much you take and how fast you shake it off.
 **Fear and reactions** (Dan, 1 Dec; where the discussion has got to, not a finished rule).
 Where this differs from the older notes here, this is the more recent thinking.
 
+- **Fear raises alertness, and alertness is what makes you jumpy.** They're separate, so
+  some cards could raise alertness without fear, for example.
 - **Fear makes your reactions faster but your planned moves slower.** You're afraid of what
   committing to an attack might do, but reacting comes naturally.
-- **It makes you jumpy, but doesn't raise the instinct stat.** You aren't better at noticing
+- **Being jumpy doesn't raise the instinct stat.** You aren't better at noticing
   specific things. You might keep getting vague "you fear something will go wrong" windows,
   while high instinct gives you "your attack will strike his shield to minimal effect". This
   might change if instinct gets other jobs.
@@ -2212,8 +2215,8 @@ Where this differs from the older notes here, this is the more recent thinking.
 - **Fear cards cloud your hand,** reaction hands included: *flinch*, *freeze up*, *remain
   paralysed*. Dan likes this most. Fear cards playing themselves: "probably not".
 - **Analysis takes a big hit.**
-- Opening a window may be a hesitation, and "let things play out" may be missing when you're
-  scared (§Reaction opportunities).
+- Opening a window may be a hesitation, and fear can take "let things play out" away
+  (§Reaction opportunities).
 
 ### Mind states
 
