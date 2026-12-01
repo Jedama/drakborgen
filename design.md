@@ -195,9 +195,10 @@ of them can feed the weights.
   a good player recognises where. Draw a grapple, and whatever you pick the enemy will
   likely close in; so pick defend, get a shield bash, daze him, then grapple. An awkward
   instinct hand is the puzzle, not a failure of the draw.
-- **Situational tags raise relevant cards.** Opponent prone → finishers. Closer than you'd
-  like → disengages. Frightened → flee, run away, stand paralysed, falter. The point is
-  *relevance, not correctness*. Nudges, not guarantees, or the game plays itself.
+- **Situational tags raise relevant cards.** Opponent prone → grounded cards. Opponent
+  dazed → heavy ones. Closer than you'd like → disengages. Frightened → flee, run away,
+  stand paralysed, falter. The point is *relevance, not correctness*. Nudges, not
+  guarantees, or the game plays itself.
 - **And lower irrelevant ones** (27 Oct): a punch is dead weight with a staff in both
   hands at normal distance, and exactly right when disarmed or in a clinch. Dan's worry is
   cards that bloat the hand without being worth playing; the draw should mostly bring a
@@ -213,7 +214,7 @@ of them can feed the weights.
 - **Some memory between turns** is liked but not decided: cards drawn recently are a little
   less likely for a turn or two, between reshuffling every turn and every combat.
 - "Solved" hands that are too good aren't a worry.
-- Reaction windows draw almost entirely from a reaction / very-quick pool.
+- Reaction windows draw almost entirely from cards tagged **reaction**, by hand.
 - **How tightly the hand concentrates on your stance** was decisiveness's job. Decisiveness
   is off the wheel (too weak alone) but open to coming back if it gains more to do. Berserk
   is the same dial turned all the way up.
@@ -223,8 +224,60 @@ of them can feed the weights.
 **The instinct draw is left uncorrected** (29 Oct): it's meant to be more random than the
 rest, so the puzzle stays raw and only the stance draw gets nudged.
 
-Not yet answered (Claude's suggestion): testing draw rules by simulation before the game exists ("how often does a hand have no way to move?",
+Not yet answered (Claude's suggestion): testing draw rules by simulation before the game
+exists ("how often does a hand have no way to move?",
 "how many fights before you see *Decapitate*?").
+
+### Tags and fields the draw uses (1 Dec)
+
+The set for the first card draw page. More tags rather than fewer: each one is something
+the draw can count and adjust.
+
+**Tags**
+
+- **Stance:** one or more. Reaction cards have none.
+- **What it does,** one or more: **attack**, **control** (trips, shoves, grapples,
+  disarms), **block**, **dodge**, **move** (changes your distance to the enemy, so a
+  sidestep is only a dodge), **recover**, **read** (analyse, scan), **threaten**, **glue**.
+  Stance can't stop a hand being all dodges; these can.
+- **Family:** cards that are much alike (*punch*, *thrust*, *sidestep*). Drawing one makes
+  the others a little less likely. Even *thrust* is worth counting: an attack hand of all
+  thrusts could be bad in some matchups.
+- **Situations,** which make a card more relevant: **grounded**, **heavy**, **disengage**
+  (its purpose is getting away when they're too close), **clinch**, **hurt**, **fear**,
+  **get up**.
+- **Reaction,** tagged by hand. Quickness can't stand in for it: plenty of quick cards make
+  no sense in a panic (*shift grip*).
+
+**Fields:** source (weapon, body, mind), rarity, hands and weapon needed, distances where
+it's useful, opener or not, how it arrives (drawn, or on its own like *wince*), and for now
+a rough time.
+
+**Reaction cards are authored as their own batch** of quick cards (*swat away*, *scramble
+to the side*; all names may change). There are three groups:
+
+- **Normal** cards.
+- **Reaction** cards: common in reaction windows. They can turn up in a normal draw,
+  instinct included, but it's quite rare and they're quite useless there.
+- **Reaction-only** cards (*stick to the plan*): visible in your deck, never drawn outside
+  reactions.
+
+*Let go of weapon* is a reaction card; *throw weapon* is a normal, planned one.
+
+**Heavy and grounded** replace a single "finisher" tag, because prone and helpless are
+different things.
+
+- **Heavy:** slow and devastating, so it needs an opening. Much likelier when they're
+  dazed, and a little likelier when they're prone if it can reach them there. Tagged by
+  hand: a weak fighter's slow swing isn't necessarily a heavy one.
+- **Grounded:** good against someone on the floor (*stomp*, *kick them while they're
+  down*, *kneel on their chest*, driving the staff's end straight down). Much likelier when
+  they're prone, but **still possible when they're standing**. The draw comes before
+  anything in the plan happens, so otherwise you could never trip and stomp in one turn.
+- A card can be both (*Overhead blow*). Someone prone will probably try to get up, so the
+  quick stomp may land where the big swing is too late, unless you keep them down.
+- **A payoff card changes how you see your hand.** Draw *kick them while they're down* and
+  you want to get them prone. Dan loves this kind of card.
 
 ### What a card looks like (27 Oct)
 
@@ -287,12 +340,14 @@ almost always enough. Words gathered so far, sorted by what they carry:
 - **Sound words** (crack, whack, thwack, wallop) are vivid but loose: nickname-tier
   material, like *Shin-cracker*.
 
-**Forehand and backhand are rarely the point** (29 Oct, current leaning). With both hands
-on a staff or sword, either side is about equally easy for the attacker; it matters to the
-**defender** (their shield, their guard). So the side is shown in the picture's arc rather
-than the name, and when it *is* the point, the name says it relative to the enemy:
-*shield-side*, *open-side*. A mirrored pair (*Forehand rap*, *Backhand rap*) is where the
-words would still appear.
+**Forehand and backhand matter to both sides** (corrected 1 Dec). For the attacker, the
+side is where the card **starts and ends**, which decides what it flows from and into: a
+forehand swing ends where a backhand one begins. With both hands on a staff or sword,
+neither side is much harder than the other, so it's about combos rather than difficulty.
+For the defender, it decides whether the blow meets their shield or guard. So every card
+needs a side, and the player must be able to read it. Open: whether it's in the name
+(*Backhand rap*) or only in the picture's arc. *Shield-side* and *open-side* are possible
+names for cards where reaching a particular side of the enemy is the point.
 
 The voice is plain and physical, the words a tired person in a dungeon would use: *wince*,
 *grit teeth*, *slip away*. No poetic move names, except at the top of the rarity scale.

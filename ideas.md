@@ -546,6 +546,33 @@ monsters or for presentation.
   - Gated by footwork and **coordination**, and brought in by a background: **dancer**
     (court dancer, troupe member). Tumbler and jongleur were rejected as too niche: ten
     jongleurs turned adventurer would be silly.
+- **A synergy stat** (Dan, 1 Dec: "not now", maybe in the future). Some stat, or something
+  else, raises the odds of drawing cards that **synergise with your hand, or balance it**.
+  Draw a high-rarity card and, if you specced into this, the rest of your hand is built to
+  match. Without it, finding the combo is left to luck and the player.
+  - Related: should drawing a trip make grounded cards likelier? Claude suggested not by
+    default, so finding the combo feels like your own idea. This stat would be a way to
+    earn it.
+  - Which stat is open. Claude: it might be the extra job decisiveness needs to come back,
+    or fit strategy, which already shapes the deck.
+- **Open from the tag talk (1 Dec),** all raised by Claude and not answered one by one:
+  - When both of a card's stances match, use the better match instead of adding them, so
+    two-colour cards don't come up too often.
+  - The luck correction should compare against the deck **and the chosen stance**, or it
+    works against your choice. Instinct cards are drawn uncorrected but could still count
+    towards what the stance draw balances.
+  - Reaction cards add up: the more there are, the lower each one's weight must be in
+    normal draws, or together they fill the instinct hand.
+  - Many reaction cards could be **panicked versions of planned ones**: throw / let go,
+    sidestep / scramble to the side, shaft block / swat away. Their uselessness in a plan
+    can come from timing alone, with no penalty rule.
+  - **Is *stick to the plan* the same as "let things play out"?** That one is always
+    offered, so if they're the same it shouldn't be drawn or take up a slot.
+  - Reaction windows come in types (danger, stall, offensive; `design.md` §Reaction
+    opportunities). One reaction tag may not be enough to draw the right cards for each.
+  - A card could be in more than one family (*quick jab*: thrust and jab), with the
+    narrower one counting more.
+  - None of the 13 staff cards is clearly grounded, so some need writing.
 - **Signature cards break one rule** (Claude's idea, 29 Oct; Dan: "a great idea", and
   not to be designed yet). Cards that do crazy things get proper names, and each is the
   only card allowed to break some rule everything else obeys. Dan: "something that changes
