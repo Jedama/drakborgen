@@ -230,10 +230,13 @@ exists ("how often does a hand have no way to move?",
 
 ### Tags and fields the draw uses (1 Dec)
 
-The set for the first card draw page. More tags rather than fewer: each one is something
-the draw can count and adjust.
+**A first shape, not a decided list.** This is an aid to understanding where the discussion
+has got to. None of the types, groups, tags or fields here are decided, and every name may
+change. Later discussions should feel free to add, drop, split or rename them: where they
+differ from this list, the list has simply fallen behind. What Dan does want is more tags
+rather than fewer, because each one is something the draw can count and adjust.
 
-**Tags**
+**Tag ideas so far**
 
 - **Stance:** one or more. Reaction cards have none.
 - **What it does,** one or more: **attack**, **control** (trips, shoves, grapples,
@@ -247,20 +250,22 @@ the draw can count and adjust.
   (its purpose is getting away when they're too close), **clinch**, **hurt**, **fear**,
   **get up**.
 - **Reaction,** tagged by hand. Quickness can't stand in for it: plenty of quick cards make
-  no sense in a panic (*shift grip*).
+  no sense in a panic (*shift grip*). Dan likes **reaction types**, so a card comes up in
+  the kind of moment it suits (some examples in §Reaction opportunities).
 
-**Fields:** source (weapon, body, mind), rarity, hands and weapon needed, distances where
-it's useful, opener or not, how it arrives (drawn, or on its own like *wince*), and for now
+**Field ideas so far:** source (weapon, body, mind), rarity, hands and weapon needed,
+distances where it's useful, opener or not, how it arrives (drawn, or on its own like *wince*), and for now
 a rough time.
 
 **Reaction cards are authored as their own batch** of quick cards (*swat away*, *scramble
-to the side*; all names may change). There are three groups:
+to the side*). The current idea has three groups:
 
 - **Normal** cards.
 - **Reaction** cards: common in reaction windows. They can turn up in a normal draw,
   instinct included, but it's quite rare and they're quite useless there.
-- **Reaction-only** cards (*stick to the plan*): visible in your deck, never drawn outside
-  reactions.
+- **Reaction-only** cards: visible in your deck, never drawn outside reactions. *Let
+  things play out* is the first (Dan's *stick to the plan* is the same card; the name is
+  open). It's always offered.
 
 *Let go of weapon* is a reaction card; *throw weapon* is a normal, planned one.
 
@@ -1138,6 +1143,9 @@ A reaction opportunity is **any moment where the written plan runs out of script
 improvisation and reflexes. You get a small special hand drawn for that kind of moment.
 **"Let things play out"** is always offered, so you can choose to do nothing.
 
+Dan likes reaction types. **These three are examples, not the full set**, and none of them
+is decided:
+
 - **Danger** ("you're about to get hit"): duck, backstep, parry.
   Reaction cards are in the normal deck but carry no stance tag, so you rarely hold them.
 - **Stall** ("opponent isn't doing anything"): stand your ground, disengage, flee,
@@ -1145,7 +1153,7 @@ improvisation and reflexes. You get a small special hand drawn for that kind of 
   (imagination / flexibility).
 - **Offensive** ("your attack is about to go wrong"): about to hit a shield, about to
   cut air. Draws things like redirect, pull into a feint, push through, abort.
-- More kinds later (they fled, you lost your footing...).
+- Others might be: they fled, you lost your footing...
 
 **Prompt frequency is a build identity.** High reflexes, improvisation and
 imagination might get 5–6 prompts a turn; that character plays the fight *live*. Set

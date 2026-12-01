@@ -555,7 +555,8 @@ monsters or for presentation.
     earn it.
   - Which stat is open. Claude: it might be the extra job decisiveness needs to come back,
     or fit strategy, which already shapes the deck.
-- **Open from the tag talk (1 Dec),** all raised by Claude and not answered one by one:
+- **Open from the tag talk (1 Dec),** raised by Claude and not answered one by one,
+  unless noted:
   - When both of a card's stances match, use the better match instead of adding them, so
     two-colour cards don't come up too often.
   - The luck correction should compare against the deck **and the chosen stance**, or it
@@ -566,10 +567,8 @@ monsters or for presentation.
   - Many reaction cards could be **panicked versions of planned ones**: throw / let go,
     sidestep / scramble to the side, shaft block / swat away. Their uselessness in a plan
     can come from timing alone, with no penalty rule.
-  - **Is *stick to the plan* the same as "let things play out"?** That one is always
-    offered, so if they're the same it shouldn't be drawn or take up a slot.
-  - Reaction windows come in types (danger, stall, offensive; `design.md` §Reaction
-    opportunities). One reaction tag may not be enough to draw the right cards for each.
+  - **Reaction types** (Dan likes the idea, 1 Dec): which types there are is open. Danger,
+    stall and offensive (`design.md` §Reaction opportunities) are only examples.
   - A card could be in more than one family (*quick jab*: thrust and jab), with the
     narrower one counting more.
   - None of the 13 staff cards is clearly grounded, so some need writing.

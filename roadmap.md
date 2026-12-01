@@ -47,7 +47,8 @@ different question: **does the draw make sense, and can you build a coherent pla
 hand?** It needs names, stance colours and rough lengths, not force numbers.
 
 - **Build the card draw as an HTML page** (Dan's choice, 1 Dec, over a stick-and-dummy hit
-  simulation; replaces dealing hands on paper). The first tag set is agreed. Next: tag the
+  simulation; replaces dealing hands on paper). There's a first shape for the tags, not a
+  decided list. Next: tag the
   staff draft and the general pool, write reaction and grounded cards, and pick starting
   weights. (`design.md` §Tags and fields the draw uses, §Drawing a hand)
 - The **name glossary**: a word bank and a test batch exist (29 Oct). (`design.md` §Card names)
