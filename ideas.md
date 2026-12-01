@@ -685,8 +685,9 @@ monsters or for presentation.
     what's coming, but Brain is opposite the body you need to make use of it.
     Claude: on the current wheel, Muscle is opposite Brain, and strength is directly opposite
     analysis. Precision is right next to analysis, though, and footwork isn't far away. So a
-    reader could still dodge and place a precise hit, but would lack force. The wheel may
-    change.
+    reader could still dodge and place a precise hit, but would lack force. **Don't rely on
+    those positions:** Dan expects probably 4 more stats, and things might move. Only Brain
+    being opposite-ish the body should hold (`character-creation.md`).
   - Claude's ideas, not discussed: knowledge of the creature could make it clearer too, and
     *read the future* would stay the only way to see the whole timeline.
 - **Play dead and skeletons** (Dan, 1 Dec): it might work very well on one, because it's

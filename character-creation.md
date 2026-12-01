@@ -63,8 +63,10 @@ into the hub, and celerity is folded away.
 **reflexes** and moved to Nerve (reflexes really are nerves), taking decisiveness's slot.
 **Coordination** is new, in Sinew where reaction speed was. **Decisiveness** is off the
 wheel for now: it felt weak beside cards' own commitment, and it may come back in a fifth
-group (Bone) if that exists (`ideas.md` §The wheel's groups). The wheel is malleable; Dan
-suspects it may end at around 20 stats. Every stat sits in the same position as before, so
+group (Bone) if that exists (`ideas.md` §The wheel's groups). The wheel is malleable: Dan
+expects to **probably add 4 more stats** (1 Dec), either as a Bone group or by having 5 in
+each group, and things might move around. Brain should stay **opposite-ish** the body, but
+**don't rely too much on the current shape**, including exact neighbours and opposite pairs. Every stat sits in the same position as before, so
 the notch maths and Aelfric's numbers are unchanged; only two labels moved. Footwork is how
 quick you are; coordination is how quick your *next* move is. Coordination may also take
 over part of celerity's missing job (§9).
