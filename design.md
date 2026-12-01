@@ -243,6 +243,15 @@ change. Later discussions should feel free to add, drop, split or rename them: w
 differ from this list, the list has simply fallen behind. What Dan does want is more tags
 rather than fewer, because each one is something the draw can count and adjust.
 
+**Where the cards live** (2 Dec): `cards/cards.js` is the main version of every card's name,
+description, catch and tags, and `cards/tags.js` lists the tags and stance colours. This
+document keeps the rules and the reasoning. Open `cards/collection.html` to browse, search
+and filter the cards; it also warns about typos and shows what still needs work. Dan chose
+plain **JavaScript** for the proof of concept, with cards written like JSON. Pages open with
+a double-click, so the data is in `.js` files: browsers generally won't load a `.json` file
+that way. Only what the draw needs is filled in for now; times, hands and the rest of the
+timeline's fields come later. Draw weights will live with the draw rules, not on the cards.
+
 **Tag ideas so far**
 
 - **Stance:** one or more. Reaction cards have none.
@@ -295,78 +304,30 @@ different things.
 
 A general base set to start from, not a full list. Names, effects and groups can all
 change. The headings are moments, not decided reaction types. Most came out of the
-discussion with Dan, but he hasn't reviewed the whole set. Cards marked * are Claude's
-additions, mostly from the older examples in §Reaction opportunities and §Dodges. Reactions
-are fine being mostly general (Dan). **Small variants** of nearly any of these can pad out
-the deck and make situations more unique.
+discussion with Dan, but he hasn't reviewed the whole set. Claude's additions say so in their
+notes; they're mostly from the older examples in §Reaction opportunities and §Dodges.
+**The cards themselves are now in `cards/cards.js`,** with these headings as their
+*moments*. Reactions are fine being mostly general (Dan). **Small variants** of nearly any
+of these can pad out the deck and make situations more unique.
 
-**You're about to be hit**
-
-| card | what it does | the catch |
-|---|---|---|
-| Duck * | drops your head under a high attack | chops and stomps come down on you |
-| Scramble to the side | gets you out of the way | your feet are a mess, so your next card is slower |
-| Scramble back * | gets you back in a hurry | same bad footing; an attack that follows you may still hit |
-| Scramble inside | a desperate stumble in past a long weapon | same bad footing; very bad against a short weapon |
-| Drop flat | anything high goes over you | you're prone |
-| Swat away | knocks a light attack aside with whatever you're holding | hopeless against anything heavy |
-| Throw up your guard * | gets your shield or weapon in the way | a poor block, because it's improvised |
-| Forearm block | takes the blow on your arm instead of somewhere worse | your arm pays for it |
-| Roll with it | moves with a blunt blow to soften it | edges still cut; your feet end up where you hadn't intended |
-| Brace up | gets you ready to take it, and you hope for the best | it may still maim or kill you |
-| Grab their weapon | could work on a staff or polearm, harder on an axe, bad on a blade | needs a free hand |
-| Grab their wrist | goes for the weapon arm instead, such as against a sword | needs a free hand and to be close; likely a bad idea against a polearm |
-| Trade blows | makes sure you get a hit in as you're hit | you still get hit |
+**You're about to be hit:** see `cards.js`.
 
 **Your attack is going wrong**
 
 A miss leaves you with momentum to deal with, while a shield stops your weapon, so some of
-these only fit one of the two.
-
-| card | when | what it does | the catch |
-|---|---|---|---|
-| Pull it back | either | tries to stop the attack | harder the more momentum it has |
-| Wrench it back | either | a harder, faster stop | exhausting |
-| Turn it into a feint | either | makes the failing attack a feint | early only; may be gated behind a stat (below) |
-| Redirect * | either | changes where the attack is going | early only; weaker |
-| Let go of weapon | either | frees you from the swing | you're unarmed |
-| Follow it round | miss | lets the miss spin you into your next swing; maybe rarer | your back is turned for a moment |
-| Find your feet (name open) | miss | shifts your footing to catch yourself, so missing with a heavy weapon costs slightly less recovery (Dan) | only slightly |
-| Ease off | shield | lets it land softly, so you recover faster | little force |
-| Put your back into it | shield | tries to force the attack through | longer recovery if it fails |
-| Shoulder in | shield | your weapon stops, but the rest of you doesn't | you end up very close |
+these only fit one of the two. If so, the card's description says which.
 
 **Your block (or parry) is about to go wrong**
 
 When this comes up is in §Reaction opportunities. Dan has been through these ideas, but
-didn't comment on every card. "Any" in the second column means any of the problems here.
-
-| card | when | what it does | the catch |
-|---|---|---|---|
-| Dig in | too heavy | plants your feet and puts everything into holding | you're stuck there if it doesn't hold |
-| Give a little | too heavy | lets the blow move you, using up some of its force | your feet end up where you hadn't intended |
-| Angle it off | too heavy | tilts your guard so the blow slides away; maybe needs finesse | worse than before if you get it wrong |
-| Commit to the block (name open) | maybe a feint | treats the maybe-feint as real and blocks it (Dan) | the real attack finds you committed |
-| Don't bite | maybe a feint | holds your guard for the real attack (Dan) | if this one was real, you've let it through |
-| Call their bluff (name open) | maybe a feint | counterattacks while they're adjusting, because you think they won't go through with it (Dan) | if it was real, you've swung instead of blocking |
-| Shrug it off (name open; was *Snap back*) | maybe a feint | you suspect a feint but don't really care: you tank it, with your shield or otherwise, and focus on your next card, which may come faster or hit harder (Dan) | you take whatever comes; a rarer card, because reactions shouldn't usually power up your next move |
-| Mind your fingers | your fingers are at risk, or it's just a vague feeling | takes a hand off what you're blocking with, such as a shield or long shaft (Dan) | a weaker grip, and you're more likely to be disarmed; your fingers may never have been at risk |
-| Bail out | any | not one card: *Duck*, the scrambles and other dodges can come up here too (Dan) | too slow, and you have neither a block nor a dodge |
+didn't comment on every card. **Bail out** isn't one card: *Duck*, the scrambles and other
+dodges can come up here too (Dan). It may be too slow, leaving you with neither a block nor
+a dodge.
 
 *Put your shoulder behind it* was dropped: the shoulder would already be behind a shield
 block (Dan).
 
-**Nothing is happening**
-
-| card | what it does | the catch |
-|---|---|---|
-| Hold your ground | keeps your guard up and waits | tiring |
-| Get on with it | starts your next card now | may be just what they wanted |
-| Edge closer | closes a little distance without attacking | you're nearer if they strike first |
-| Edge away * | opens a little distance | gives them room |
-| Egg them on (or *Taunt*) | tries to provoke an attack | it may work; mindless things don't care |
-| Snatch a breath * | a small recovery | you're less ready if they attack |
-| Make a run for it * | gives up the plan to get away | your back may be turned |
+**Nothing is happening:** see `cards.js`.
 
 **Going on with the plan**
 
@@ -387,8 +348,8 @@ to hit a shield. Other stats could still feed the gate too.
 
 ### What a card looks like (27 Oct)
 
-- **Black and white.** The only colour is the **stance strip** along the bottom, so a
-  glance at a hand shows its lean. Cards can carry several stance colours: mostly
+- **Black and white.** Apart from rarity, the only colour is the **stance strip** along
+  the bottom, so a glance at a hand shows its lean. Cards can carry several stance colours: mostly
   neighbours on the axis (attack/charge), rarely a pair that isn't (*bellow* is
   charge/await), maybe three.
 - **The picture is an outline render** of the weapon and the hands in the card's pose
@@ -397,6 +358,13 @@ to hit a shield. Other stats could still feed the gate too.
 - **What a player planning carefully wants from a card:** the arc (where the hands start
   and end), which hands it uses (will I have to put my off-hand weapon away?), and speed.
   Also useful: where it leaves you, drive, footwork, recovery, reach.
+- **Stance colours** (2 Dec, a first draft that can change): flee orchid, defend blue, await
+  teal, attack orange, charge wine red. They should differ from the stat colours; **orange
+  is the one to watch** (Dan). Several stances split the strip. Reactions and other cards
+  without a stance get a grey one.
+- **Rarity is the one other place colour is allowed** (2 Dec), as a metallic border: none for
+  common (Dan), silver for uncommon, pale gold for rare, and gold with a sheen for
+  legendary. The name's font still shows it too (§Card names).
 - **Hold Ctrl for more info.** The full detail is always one key away; players learn
   from it and then read cards on sight.
 - **Playing off-stance is allowed.** Stance shapes the draw, it doesn't gate play. A small
@@ -475,16 +443,11 @@ in an RPG; this isn't a game of constantly upgrading gear.
 
 ### The general pool (27 Oct)
 
-Body, footwork and mind cards that come with every character. Dan's list so far:
-
-- **Footwork:** step in, step back, sidestep left, sidestep right, roll left, roll right,
-  dive out of the way, reactive sidestep, reactive dodge, disengages (in variants), get up
-  (nearly always drawn when prone, §On the floor), slip away, hide.
-- **Body:** punches and kicks (in many variants), brace.
-- **Mind:** take a breath, calm, analyse, assess damage, apply pressure, scan
-  surroundings, bellow, grit teeth, pray (idea).
-- **Arriving on their own:** falter, back off, run away, stand paralysed (fear); wince
-  (pain).
+Body, footwork and mind cards that come with every character. The cards are in
+`cards/cards.js`. Fear cards (such as *falter*, *back off*, *flinch* and *stand paralysed*)
+and *wince* (pain) stay out of normal draws until how they come up is worked out. Dan's list
+had *run away* arriving on its own too. Claude left it in normal draws, so it can be planned
+before *slip away*; Dan hasn't checked that yet.
 
 **Guessed and reactive dodges.** *Sidestep left* is a guess made in advance, like a
 goalkeeper diving the moment the ball is kicked: fast, and right or wrong. *Reactive
@@ -510,23 +473,13 @@ defend. This is the "how long you're willing to not know" sorting in §Dodges, a
 ### Quarterstaff cards, first draft (27 Oct)
 
 The second batch, which Dan liked. The first (plain motions with no choice in them) didn't
-land; these each carry a trade-off. Lengths are rough.
+land; these each carry a trade-off. The cards are in `cards/cards.js`. Times come later, but
+the draft's rough lengths were:
 
-| card | stance | length | what it is | the choice in it |
-|---|---|---|---|---|
-| Quick high strike | attack | short | middle grip, one end snaps out at the head; little force | speed over hurt; the other end stays ready |
-| Heavy overhead swing | attack / charge | long | hands at the end, full arc; breaks shins and skulls | everything in; a miss twists you round |
-| Low sweep | attack / await | medium | at the ankles, to trip | floors them without wounding |
-| Rising strike | attack | medium | the lower end comes up from below | flows naturally after anything high |
-| Thrust | await / attack | short | end straight out, feet planted | doesn't pursue; holds them off |
-| Level the staff | await / defend | medium | point at their face; closing means walking into it | gives up initiative to own the distance |
-| Shove | charge / attack | short | both hands push with the shaft | distance and balance, not damage |
-| Shaft block | defend | short | staff across the body | the plain reliable answer |
-| Back off behind the staff | flee / defend | medium | give ground with the end levelled | an orderly exit that's hard to chase |
-| *Shin-cracker* (uncommon) | attack | medium | low heavy strike, hands at the end; a targeting card | |
-| *Knuckle-rapper* (uncommon) | attack | short | quick strike at their weapon hands; loosens grip, may disarm; a targeting card | |
-| *Two ends* (uncommon) | attack | short | one end, then the other: two blows in one card | a single dodge only escapes the first |
-| *Pinned* (rare) | attack | medium | sweep them down, plant the end on their chest | |
+- **short:** quick high strike, thrust, shove, shaft block, *Knuckle-rapper*, *Two ends*
+- **medium:** low sweep, rising strike, level the staff, back off behind the staff,
+  *Shin-cracker*, *Pinned*
+- **long:** heavy overhead swing
 
 **Glue cards.** The player doesn't manage grip as state. Instead, **shift grip** (name not
 final) is a glue card: it takes **one quarter** itself and takes **2 quarters, or 3 before a
@@ -547,28 +500,9 @@ Cards that only make sense, or work far better, in certain situations, so drawin
 changes how you see your hand. Dan likes these ideas overall. Names, effects and rarities
 can all change, and this isn't a full list. Dan is fine with the working names for now and
 doesn't want to spend time perfecting them. *Drive the end down* is a staff card; the rest
-are general. A **planned card's name can't assume something has already happened** (Dan):
-*Hit it again* fails on turn one, because there's no "it" yet. That's fine for reactions.
-
-| card | best when | what it does | the catch, or what it falls back to |
-|---|---|---|---|
-| Kick them while they're down | they're prone | the payoff card that started this | needs them on the floor |
-| Stomp | they're prone | a quick hit | still standing: maybe a much worse stomp on their foot |
-| Drive the end down (name open) | they're prone | slams the staff's end straight down into them | needs them on the floor |
-| Kick their arm away | they're getting up | knocks away the arm they're pushing up with | weak; it only buys time |
-| Don't let them up | they're prone | waits, then hits them as they start to rise | if they stay down, you just stand there |
-| Foot on their chest | they're prone | pins them and leaves your staff free | you can't go anywhere |
-| **Stand on their weapon** (Dan's standout) | their weapon is on the floor: they're prone, or they missed a big overhead that hit the ground | they have to pull it free or let go | cancelled if there's nothing to stand on |
-| Line it up | any time, but safest when they're dazed | makes your next attack much more precise | takes time, so they might hit you first |
-| Hit where it hurts | they're wounded | goes for a wound | not wounded: a pretty pathetic general attack |
-| Punish overreach | they've missed or overreached | a hard hit while they're recovering | you have to get them to miss first |
-| Send them sprawling (name open) | they've missed or overreached | shoves them the way they're already going, maybe to the floor | not moving: a weak shove |
-| Kick their weapon away | they've been disarmed | stops them simply picking it back up | needs a dropped weapon |
-| Make them flinch | they're frightened | lunges without meaning to hit, hoping they'll react | does little if they hold their nerve |
-| Leave them a way out | they're frightened | steps aside so they can run | they may stay and use the space |
-| Kick from the floor | you're prone | goes for their knees. Works after a *Dive*, or as a follow-up to a reactive dodge | you're still on the floor |
-| Play dead | you're prone, especially after a nasty hit | lures them in. Rarer, and maybe needs imagination (Dan) | if they don't believe it, you're lying there helpless |
-| Don't let them breathe | you want to end the fight soon | **Relentless**, a status for the rest of the turn: all your cards are faster (shorter windups and recoveries). Rarer | a lot of exhaustion, and maybe fatigue |
+are general. They're all in `cards/cards.js`, and *Stand on their weapon* is Dan's standout.
+A **planned card's name can't assume something has already happened** (Dan): *Hit it
+again* fails on turn one, because there's no "it" yet. That's fine for reactions.
 
 **Setups should be ordinary cards that are useful anyway** (*Low sweep*, *Shove*), so each
 payoff has plenty of ways in. The player makes the combos: *Sidestep* a big overhead → *Stand

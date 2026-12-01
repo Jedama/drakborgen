@@ -422,5 +422,7 @@ and a luck score that runs negative. Everything numeric about it is guesswork so
 - **`character-creation.md`** — the stat wheel: notches, curves, the soul hub.
 - **`ideas.md`** — the scratchpad: unsettled ideas, options left open, half-thoughts.
 - **`roadmap.md`** — what's next, roughly ranked.
+- **`cards/`** — the cards themselves (`cards.js`), their tags (`tags.js`), and
+  `collection.html` for browsing them.
 - **`attempt1/`** — the first attempt, kept as a record. The curves, the splines, the
   millisecond timeline and the prototype that ran them.

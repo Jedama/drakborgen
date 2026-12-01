@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Card Collection</title>
+<!-- Open this with a double-click. The cards are in cards.js and the tags are in tags.js. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@1,700&family=Cinzel:wght@700&family=Almendra:wght@700&display=swap">
+<link rel="stylesheet" href="card.css">
+<style>
+:root{--bg:#dededc;--panel:#ececea;--fg:#1b1b1b;--muted:#555;--rule:#b9b9b6;--focus:#1b1b1b;color-scheme:light}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1d1d1e;--panel:#29292b;--fg:#ececec;--muted:#aaa;--rule:#48484b;--focus:#fff;color-scheme:dark}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 "Alegreya Sans","Trebuchet MS",sans-serif}
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);align-items:start}
+.filters{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);
+  border-right:1px solid var(--rule);padding:20px 16px 32px}
+main{padding:20px 24px 48px;min-width:0}
+h1{font-size:1.5rem;line-height:1.1;margin:0 0 14px}
+input[type=search],select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--rule);
+  border-radius:6px;padding:6px 9px}
+input[type=search]{width:100%}
+fieldset{border:0;margin:16px 0 0;padding:0;min-width:0}
+legend{font-weight:700;padding:0;margin-bottom:6px}
+summary{font-weight:700;cursor:pointer;margin-top:16px}
+details fieldset{margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip,.plain{font:inherit;font-size:.92rem;line-height:1.2;color:var(--fg);background:transparent;
+  border:1px solid var(--rule);border-radius:6px;padding:4px 8px;cursor:pointer}
+.chip:hover,.plain:hover{border-color:var(--fg)}
+.chip b{font-weight:400;color:var(--muted);margin-left:3px;font-variant-numeric:tabular-nums}
+.chip[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip[aria-pressed=true] b{color:inherit}
+.chip i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.chip.empty:not([aria-pressed=true]){opacity:.5}
+:is(.chip,.plain,input,select,summary):focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:20px}
+.bar output{font-size:1.15rem;font-weight:700}
+.bar .hint{color:var(--muted);margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:22px 20px}
+.problems{border:2px solid currentColor;border-radius:8px;padding:12px 16px;margin-bottom:20px;background:var(--panel)}
+.problems ul{margin:6px 0 0;padding-left:20px}
+.problems:empty,.nothing[hidden]{display:none}
+dialog{width:min(540px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow-y:auto;
+  background:var(--panel);color:var(--fg);border:1px solid var(--rule);border-radius:10px;padding:22px}
+dialog::backdrop{background:rgb(0 0 0/.5)}
+dialog h2{font-size:1.5rem;line-height:1.15;margin:0 0 10px}
+dialog p{margin:0 0 10px}
+dialog .card-strip{border-radius:5px;margin:14px 0}
+dialog .card-details{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 16px;margin:0 0 16px}
+dialog dt{color:var(--muted)}
+dialog dd{margin:0}
+dialog .links{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+dialog code{font-size:.85rem;color:var(--muted)}
+dialog footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}
+@media (max-width:760px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .filters{position:static;height:auto;border-right:0;border-bottom:1px solid var(--rule);padding:16px}
+  main{padding:16px 16px 40px}
+  .bar .hint{margin-left:0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="filters" aria-label="Filters">
+    <h1>Card Collection</h1>
+    <input type="search" id="search" placeholder="Search cards" aria-label="Search cards">
+    <div id="groups"></div>
+  </aside>
+  <main>
+    <div class="problems" id="problems"></div>
+    <div class="bar">
+      <output id="count" for="search"></output>
+      <label>Sort by
+        <select id="sort">
+          <option value="file">file order</option>
+          <option value="name">name</option>
+          <option value="stance">stance</option>
+          <option value="rarity">rarity</option>
+        </select>
+      </label>
+      <button class="plain" id="reset" type="button">Reset filters</button>
+      <span class="hint">Hold Ctrl over a card for details, or click it for everything</span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="nothing" id="nothing" hidden>No cards match. Remove a filter or reset them all.</p>
+  </main>
+</div>
+<dialog id="detail" aria-labelledby="detail-name"></dialog>
+
+<script src="tags.js"></script>
+<script src="cards.js"></script>
+<script src="card.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+
+// A typo such as a missing comma stops the whole file from loading.
+const broken = [
+  typeof TAGS === "undefined" && "tags.js",
+  typeof CARDS === "undefined" && "cards.js",
+].filter(Boolean);
+
+if (broken.length) {
+  $("problems").append(
+    make("strong", "", broken.join(" and ") + " couldn't be loaded."),
+    make("p", "", "It's probably a missing comma, quote or bracket. Press F12 and open the Console to see which line."));
+} else {
+  start();
+}
+
+function start() {
+  // ---------------------------------------------------------------- Checks
+
+  const REQUIRED = ["text", "source", "weapon", "rarity", "stances", "does", "families", "situations", "reaction"];
+  const byId = new Map(CARDS.map(c => [c.id, c]));
+  // "similar" is only written on one card of each pair, but shown on both.
+  const similarTo = card => CARDS.filter(c => c !== card &&
+    ((card.similar || []).includes(c.id) || (c.similar || []).includes(card.id)));
+
+  const missing = card => {
+    if (!isActive(card)) return [];
+    const fields = REQUIRED.filter(f => card[f] === undefined);
+    if (card.reaction && card.reaction !== "no" && !card.moments?.length) fields.push("moments");
+    return fields;
+  };
+
+  function findProblems() {
+    const problems = [], seen = new Set();
+    const lists = ["stances", "does", "families", "situations", "moments"];
+    const singles = ["source", "weapon", "rarity", "reaction", "status"];
+    const known = new Set([...lists, ...singles,
+      "id", "name", "text", "catch", "note", "check", "drawn", "similar"]);
+    CARDS.forEach((card, i) => {
+      const who = card.name || card.id || "Card " + (i + 1);
+      const say = text => problems.push(who + ": " + text);
+      if (!card.id) say("has no id");
+      else if (seen.has(card.id)) say('the id "' + card.id + '" is used more than once');
+      seen.add(card.id);
+      if (!card.name) say("has no name");
+      if (!card.status) say("has no status");
+      for (const field of Object.keys(card)) {
+        if (!known.has(field)) say('unknown field "' + field + '"');
+      }
+      for (const field of lists) {
+        if (card[field] === undefined) continue;
+        if (!Array.isArray(card[field])) { say('"' + field + '" needs to be a list, like ["this"]'); continue; }
+        for (const tag of card[field]) {
+          if (!Object.hasOwn(TAGS[field], tag)) say('"' + tag + '" isn\'t in ' + field + " in tags.js");
+        }
+      }
+      for (const field of singles) {
+        const value = card[field];
+        if (value === undefined || value === null) continue;
+        if (!Object.hasOwn(TAGS[field], value)) say('"' + value + '" isn\'t in ' + field + " in tags.js");
+      }
+      for (const id of card.similar || []) {
+        if (!byId.has(id)) say('similar card "' + id + "\" doesn't exist");
+      }
+    });
+    return problems;
+  }
+
+  const problems = findProblems();
+  if (problems.length) {
+    const ul = make("ul");
+    problems.forEach(p => ul.append(make("li", "", p)));
+    $("problems").append(make("strong", "", "Problems in the card file"), ul);
+    // A field that should be a list but isn't would break the page, so treat it as untagged.
+    for (const card of CARDS) {
+      for (const field of ["stances", "does", "families", "situations", "moments"]) {
+        if (card[field] !== undefined && !Array.isArray(card[field])) delete card[field];
+      }
+    }
+  }
+
+  // ---------------------------------------------------------------- Filters
+  // Each group turns a card into the options it matches. Within a group, a card needs any of
+  // the picked options; across groups, it needs to match every group.
+
+  const listOrNone = field => card =>
+    card[field] === undefined ? ["not tagged"] : card[field].length ? card[field] : ["none"];
+
+  const listGroup = (label, field, extra = {}) => ({
+    label, get: listOrNone(field),
+    options: { ...TAGS[field], "none": "None, on purpose", "not tagged": "Not filled in yet" }, ...extra,
+  });
+
+  const GROUPS = [
+    listGroup("Stance", "stances", {
+      options: {
+        ...Object.fromEntries(Object.keys(TAGS.stances).map(s => [s, ""])),
+        "none": "None, on purpose. Reactions have no stance.", "not tagged": "Not filled in yet",
+      },
+      color: option => TAGS.stances[option]?.color || "#b9b9b9",
+    }),
+    listGroup("Does", "does"),
+    listGroup("Situation", "situations"),
+    { label: "Reaction", options: TAGS.reaction, get: c => [c.reaction] },
+    { label: "Reaction moment", options: TAGS.moments, get: c => c.moments || [] },
+    { label: "Source", options: TAGS.source, get: c => [c.source] },
+    { label: "Weapon", options: { ...TAGS.weapon, "none": "Doesn't need a weapon" }, get: c => [c.weapon || "none"] },
+    { label: "Rarity", options: TAGS.rarity, get: c => [c.rarity] },
+    { label: "Status", options: TAGS.status, get: c => [c.status], initial: ["draft", "placeholder"] },
+    { label: "Needs work",
+      options: {
+        "missing details": "Something hasn't been filled in",
+        "tags to check": "Some of the tags or the rarity are Claude's guesses",
+        "possible duplicate": "Similar to another card",
+      },
+      get: c => [
+        missing(c).length && "missing details",
+        c.check && "tags to check",
+        similarTo(c).length && "possible duplicate",
+      ].filter(Boolean) },
+    listGroup("Family", "families", { folded: true }),
+  ];
+
+  for (const group of GROUPS) {
+    group.picked = new Set(group.initial);
+    group.chips = new Map();
+    const set = make("fieldset"), chips = make("div", "chips");
+    for (const [option, help] of Object.entries(group.options)) {
+      const chip = make("button", "chip");
+      chip.type = "button";
+      if (help) chip.title = help;
+      if (group.color) {
+        const swatch = make("i");
+        swatch.style.background = group.color(option);
+        chip.append(swatch);
+      }
+      const count = make("b");
+      chip.append(option + " ", count);
+      chip.onclick = () => {
+        if (!group.picked.delete(option)) group.picked.add(option);
+        update();
+      };
+      group.chips.set(option, { chip, count });
+      chips.append(chip);
+    }
+    if (group.folded) {
+      const fold = make("details");
+      set.setAttribute("aria-label", group.label);
+      set.append(chips);
+      fold.append(make("summary", "", group.label), set);
+      $("groups").append(fold);
+    } else {
+      set.append(make("legend", "", group.label), chips);
+      $("groups").append(set);
+    }
+  }
+
+  const matchesGroup = (card, group) =>
+    !group.picked.size || group.get(card).some(option => group.picked.has(option));
+
+  const matchesSearch = card => {
+    const haystack = [card.name, card.text, card.catch, card.note].join(" ").toLowerCase();
+    return $("search").value.toLowerCase().split(/\s+/).every(word => haystack.includes(word));
+  };
+
+  // ---------------------------------------------------------------- Sorting
+
+  const byName = (a, b) => (a.name || "").localeCompare(b.name || "");
+  const stanceOrder = Object.keys(TAGS.stances), rarityOrder = Object.keys(TAGS.rarity);
+  // First stance on the axis, then the second. Cards without a stance go last.
+  const stanceKey = card => {
+    const at = stancesOf(card).map(s => stanceOrder.indexOf(s));
+    return at.length ? at[0] * 10 + (at[1] ?? 0) : 999;
+  };
+  const SORTS = {
+    file: () => 0,
+    name: byName,
+    stance: (a, b) => stanceKey(a) - stanceKey(b) || byName(a, b),
+    rarity: (a, b) => rarityOrder.indexOf(b.rarity) - rarityOrder.indexOf(a.rarity) || byName(a, b),
+  };
+
+  // ---------------------------------------------------------------- Showing the cards
+
+  const elements = new Map(CARDS.map(card => {
+    const el = makeCard(card);
+    el.onclick = () => { location.hash = card.id; };
+    return [card, el];
+  }));
+
+  function update() {
+    const found = CARDS.filter(matchesSearch);
+    const shown = found.filter(card => GROUPS.every(g => matchesGroup(card, g)))
+      .sort(SORTS[$("sort").value]);
+    $("grid").replaceChildren(...shown.map(card => elements.get(card)));
+    $("count").textContent = shown.length + (shown.length === 1 ? " card" : " cards");
+    $("nothing").hidden = shown.length > 0;
+
+    // Each number is how many cards that option matches with every OTHER group's filters on.
+    // Counting a group's own filter too would just turn its unpicked options to 0.
+    for (const group of GROUPS) {
+      const pool = found.filter(card => GROUPS.every(g => g === group || matchesGroup(card, g)));
+      for (const [option, { chip, count }] of group.chips) {
+        const n = pool.filter(card => group.get(card).includes(option)).length;
+        count.textContent = n;
+        chip.classList.toggle("empty", n === 0);
+        chip.setAttribute("aria-pressed", group.picked.has(option));
+      }
+    }
+  }
+
+  $("search").oninput = $("sort").onchange = update;
+  $("reset").onclick = () => {
+    $("search").value = "";
+    for (const group of GROUPS) group.picked = new Set(group.initial);
+    update();
+  };
+
+  // ---------------------------------------------------------------- One card in full
+  // collection.html#stomp opens Stomp, so other pages can link straight to a card.
+
+  function showFromHash() {
+    const card = byId.get(decodeURIComponent(location.hash.slice(1)));
+    const box = $("detail");
+    if (!card) { if (box.open) box.close(); return; }
+
+    const name = make("h2", "", card.name);
+    name.id = "detail-name";
+    box.replaceChildren(name, make("p", "", card.text || ""));
+    const line = (label, text) => {
+      const p = make("p");
+      p.append(make("strong", "", label + ": "), text);
+      box.append(p);
+    };
+    if (card.catch) line("The catch", card.catch);
+    if (card.note) line("Note", card.note);
+    box.append(stanceStrip(card), detailList(card));
+    if (missing(card).length) line("Missing", missing(card).join(", "));
+    if (card.check) line("To check", "some of the tags or the rarity are Claude's guesses");
+
+    const similar = similarTo(card);
+    if (similar.length) {
+      const links = make("div", "links");
+      links.append(make("strong", "", "Possible duplicates:"));
+      for (const other of similar) {
+        const link = make("button", "plain", other.name);
+        link.type = "button";
+        link.onclick = () => { location.hash = other.id; };
+        links.append(link);
+      }
+      box.append(links);
+    }
+
+    const foot = make("footer"), close = make("button", "plain", "Close");
+    close.type = "button";
+    close.onclick = () => box.close();
+    foot.append(make("code", "", card.id), close);
+    box.append(foot);
+    if (!box.open) box.showModal();
+    box.scrollTop = 0;
+  }
+
+  $("detail").addEventListener("close", () =>
+    history.replaceState(null, "", location.pathname + location.search));
+  $("detail").addEventListener("click", e => { // a click outside the pop-up
+    if (e.target !== $("detail")) return;
+    const r = $("detail").getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) $("detail").close();
+  });
+  addEventListener("hashchange", showFromHash);
+
+  update();
+  showFromHash();
+}
+</script>
+</body>
+</html>

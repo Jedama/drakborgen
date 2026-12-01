@@ -577,6 +577,26 @@ monsters or for presentation.
   - A card could be in more than one family (*quick jab*: thrust and jab), with the
     narrower one counting more.
   - None of the 13 staff cards is clearly grounded, so some need writing.
+- **What tagging the cards turned up** (Claude, 2 Dec, not discussed). Nearly all the tags are
+  Claude's first guesses, marked `"check": true` in `cards/cards.js`.
+  - **Missing situations:** *they're wounded* (*Hit where it hurts*), *they've missed*
+    (*Punish overreach*, *Send them sprawling* and part of *Stand on their weapon*),
+    *they're disarmed* (*Kick their weapon away*) and *they're frightened* (*Make them
+    flinch*, *Leave them a way out*). *Fear* only covers **you** being frightened. Without
+    these tags, the draw can't make those cards likelier when they're useful.
+  - **Missing "does" tags:** something for changing an attack that's already moving (*Pull it
+    back*, *Redirect*), something for taking a hit (*Brace*, *Brace up*, *Roll with it*), and
+    maybe something for powering up later cards (*Line it up*, *Don't let them breathe*).
+  - **Stance-less cards that aren't reactions** (*Shift grip*, *Get up*) can't come from a
+    stance's pool, so the draw needs another way to bring them.
+  - **The set is mostly general cards, and charge has the fewest.** That's the opposite of
+    Dan's mostly-weapon hands, so the draw needs more staff cards, strong weights, or both.
+  - **Possible duplicates** are linked with `"similar"` for Dan to look at. *Reactive
+    sidestep* and *Reactive dodge* are one pair: how they differ isn't written down.
+  - Left out of the collection: the older dodge lineup's extra cards, such as *slip*, *void
+    the limb* and *jump* (`design.md` §The lineup), and the glossary's test names.
+  - Loose ideas that were never added to the set use the status *idea*, so they aren't mixed
+    up with cards Dan deliberately shelved.
 - **Shelved reaction cards** (drafted by Claude, 1 Dec). Dan shelved these moments to limit
   the scope, not because the ideas are bad. He's also unsure he wants the opening ones.
   Names are open, and the headings are moments, not decided reaction types.

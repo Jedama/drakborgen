@@ -44,14 +44,17 @@ Last reshuffled: 17 Oct 2026.
 
 Separate from the hit simulation above, and not yet ranked against it. It answers a
 different question: **does the draw make sense, and can you build a coherent plan from a
-hand?** It needs names, stance colours and rough lengths, not force numbers.
+hand?** The draw needs names, stances and tags, not force numbers. Times can wait until the
+timeline.
 
+- **The card collection is built** (2 Dec): open `cards/collection.html`. Next: go through the
+  cards there, check the guessed tags, and fill the gaps that tagging turned up, especially
+  staff cards. The reaction set still needs a review as a whole. (`ideas.md` §Cards;
+  `design.md` §Tags and fields the draw uses)
 - **Build the card draw as an HTML page** (Dan's choice, 1 Dec, over a stick-and-dummy hit
-  simulation; replaces dealing hands on paper). There's a first shape for the tags, not a
-  decided list. A base set of reaction cards is drafted but not reviewed as a whole.
-  Cards to build a plan around, including grounded ones, are drafted too. Next: tag all the
-  drafted cards and pick starting weights. (`design.md` §Tags and fields the draw uses,
-  §Reaction cards, §Cards to build a plan around, §Drawing a hand)
+  simulation; replaces dealing hands on paper). It will share the collection's cards, tags
+  and card design, and the two pages will link to each other. Next: pick starting weights.
+  Not every tag has to be checked first. (`design.md` §Drawing a hand)
 - The **name glossary**: a word bank and a test batch exist (29 Oct). (`design.md` §Card names)
 - **Signature cards** break one rule each; parked until the ordinary rules work. (`ideas.md` §Cards)
 - More decks: Aelfric's morningstar, a monster's cards (the skeleton).
