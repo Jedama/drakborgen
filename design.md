@@ -284,6 +284,78 @@ different things.
 - **A payoff card changes how you see your hand.** Draw *kick them while they're down* and
   you want to get them prone. Dan loves this kind of card.
 
+### Reaction cards, first draft of a base set (1 Dec)
+
+A general base set to start from, not a full list. Names, effects and groups can all
+change. The headings are moments, not decided reaction types. Most came out of the
+discussion with Dan, but he hasn't reviewed the whole set. Cards marked * are Claude's
+additions, mostly from the older examples in §Reaction opportunities and §Dodges. Reactions
+are fine being mostly general (Dan). **Small variants** of nearly any of these can pad out
+the deck and make situations more unique.
+
+**You're about to be hit**
+
+| card | what it does | the catch |
+|---|---|---|
+| Duck * | drops your head under a high attack | chops and stomps come down on you |
+| Scramble to the side | gets you out of the way | your feet are a mess, so your next card is slower |
+| Scramble back * | gives ground in a hurry | same bad footing; an attack that follows you may still hit |
+| Scramble inside | a desperate stumble in past a long weapon | same bad footing; very bad against a short weapon |
+| Drop flat | anything high goes over you | you're prone |
+| Swat away | knocks a light attack aside with whatever you're holding | hopeless against anything heavy |
+| Throw up your guard * | gets your shield or weapon in the way | a poor block, because it's improvised |
+| Forearm block | takes the blow on your arm instead of somewhere worse | your arm pays for it |
+| Roll with it | moves with a blunt blow to soften it | edges still cut; you lose ground |
+| Brace up | gets you ready to take it, and you hope for the best | it may still maim or kill you |
+| Grab their weapon | could work on a staff or polearm, harder on an axe, bad on a blade | needs a free hand |
+| Grab their wrist | goes for the weapon arm instead, such as against a sword | needs a free hand and to be close; likely a bad idea against a polearm |
+| Trade blows | makes sure you get a hit in as you're hit | you still get hit |
+
+**Your attack is going wrong**
+
+A miss leaves you with momentum to deal with, while a shield stops your weapon, so some of
+these only fit one of the two.
+
+| card | when | what it does | the catch |
+|---|---|---|---|
+| Pull it back | either | tries to stop the attack | harder the more momentum it has |
+| Wrench it back | either | a harder, faster stop | exhausting |
+| Turn it into a feint | either | makes the failing attack a feint | early only; may be gated behind a stat (below) |
+| Redirect * | either | changes where the attack is going | early only; weaker |
+| Let go of weapon | either | frees you from the swing | you're unarmed |
+| Follow it round | miss | lets the miss spin you into your next swing; maybe rarer | your back is turned for a moment |
+| Ease off | shield | lets it land softly, so you recover faster | little force |
+| Put your back into it | shield | tries to force the attack through | longer recovery if it fails |
+| Shoulder in | shield | your weapon stops, but the rest of you doesn't | you end up very close |
+
+**Nothing is happening**
+
+| card | what it does | the catch |
+|---|---|---|
+| Hold your ground | keeps your guard up and waits | tiring |
+| Get on with it | starts your next card now | may be just what they wanted |
+| Edge closer | closes a little distance without attacking | you're nearer if they strike first |
+| Edge away * | opens a little distance | gives them room |
+| Egg them on (or *Taunt*) | tries to provoke an attack | it may work; mindless things don't care |
+| Snatch a breath * | a small recovery | you're less ready if they attack |
+| Make a run for it * | gives up the plan to get away | your back may be turned |
+
+**Going on with the plan**
+
+- **Let things play out** (name open): always offered. You carry on as planned.
+- **See it through** (working name): Dan's stubborn version. You go on with your own plan
+  with more dedication, knowing you may be hit. It differs from *Trade blows*, where you
+  make sure you land a hit while being hit, and from *Put your back into it*, which forces
+  one failing attack through. Open: exactly what the dedication does, and whether it covers
+  only the next card or the rest of the plan. Commitment is the rule it could build on:
+  quicker and harder, but less flexible.
+
+**Gating *Turn it into a feint*:** Dan suggested it could sit behind celerity, or whatever
+it's called now. Celerity isn't on the wheel. The closest match is Dan's earlier idea of
+**finesse**, which would cover adjustability and feinting; it isn't a stat yet either
+(`ideas.md` §The wheel's groups, revisited). **Coordination** is about chaining moves. Which
+stats feed the gate is open.
+
 ### What a card looks like (27 Oct)
 
 - **Black and white.** The only colour is the **stance strip** along the bottom, so a

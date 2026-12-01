@@ -48,9 +48,9 @@ hand?** It needs names, stance colours and rough lengths, not force numbers.
 
 - **Build the card draw as an HTML page** (Dan's choice, 1 Dec, over a stick-and-dummy hit
   simulation; replaces dealing hands on paper). There's a first shape for the tags, not a
-  decided list. Next: tag the
-  staff draft and the general pool, write reaction and grounded cards, and pick starting
-  weights. (`design.md` §Tags and fields the draw uses, §Drawing a hand)
+  decided list. A base set of reaction cards is drafted but not reviewed as a whole.
+  Next: tag the staff draft and the general pool, write grounded cards, and pick starting
+  weights. (`design.md` §Tags and fields the draw uses, §Reaction cards, §Drawing a hand)
 - The **name glossary**: a word bank and a test batch exist (29 Oct). (`design.md` §Card names)
 - **Signature cards** break one rule each; parked until the ordinary rules work. (`ideas.md` §Cards)
 - More decks: Aelfric's morningstar, a monster's cards (the skeleton).

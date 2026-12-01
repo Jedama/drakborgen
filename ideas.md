@@ -199,7 +199,8 @@ Ideas from the pop-up discussion. The wheel is open to new stats and categories 
   maybe to Bone if that group happens.*
 - **Coordination vs celerity / finesse.** Dan, 27 Oct: "maybe this is just celerity? I never
   liked that name." Coordination covers chaining; finesse (adjustability, feinting) is
-  still a separate idea.
+  still a separate idea. *1 Dec:* Dan suggested turning a failing attack into
+  a feint could be stat-gated; this is the closest match (`design.md` §Reaction cards).
 - **What the fifth group is.** Dan wants it anatomical, so not "soul". Dan: organs are still
   unused, "but... eh"; bone feels better; luck could live in bones; breath and a guardian
   spirit are both worse than soul. Claude's candidates, with roots: **heart** (the Egyptian
@@ -572,6 +573,47 @@ monsters or for presentation.
   - A card could be in more than one family (*quick jab*: thrust and jab), with the
     narrower one counting more.
   - None of the 13 staff cards is clearly grounded, so some need writing.
+- **Shelved reaction cards** (drafted by Claude, 1 Dec). Dan shelved these moments to limit
+  the scope, not because the ideas are bad. He's also unsure he wants the opening ones.
+  Names are open, and the headings are moments, not decided reaction types.
+  - **They've left an opening:** *cheap shot* (a quick kick or punch: little damage, little
+    cost); *stick a foot out* (trip them as they rush past, which can set up a grounded card
+    already in your plan); *pounce* (drop the rest of the plan and go for them).
+  - **You're losing your footing:** *catch yourself* (a hand goes down and is busy for a
+    moment); *grab onto them* (they keep you up, or you both go down); *go with the fall*
+    (still prone, but up faster). For the staff: *plant the staff* (jam an end into the
+    ground to stay up).
+  - **They're backing off:** *don't let them go* (chase, maybe into a lure); *let them go*
+    (catch your breath, but they rest too).
+- **Quarterstaff reactions, shelved** (drafted by Claude, 1 Dec). Dan shelved them because
+  they're quite specific, and how they'd be used needs some thought. The general set comes
+  first (`design.md` §Reaction cards). Names are open, and the headings are moments, not
+  decided types.
+  - **Mind your fingers** (Dan "really loves" it): take a hand off the shaft before it gets
+    hit. Your fingers are safe, but your grip is weaker, and (Dan) **you're more likely to
+    be disarmed**. The parry model may already give us that: holding = strength × grip span,
+    and one hand has far less span than two on a staff.
+    - When does it come up? Dan wondered about **"you're about to block an enemy attack"**.
+      Claude: a block going to plan may not open a reaction window, but one that's **about
+      to go wrong** could (it's heading for your fingers, it's too heavy, or it's a feint).
+      That would be the defensive twin of "your attack is about to go wrong". Open.
+  - **About to be hit:** *jam it between you* (a panicked *Shaft block*; fingers at risk);
+    *slope the staff* (a blow from above slides off; little help from the side); *brush it
+    aside* (sweep the shaft across a thrust; might need less accuracy than meeting the
+    point, which would be new to the parry rule); *prod them off* (can stop an early
+    windup; late momentum or a monster that feels no pain makes it much harder).
+  - **About to miss:** *let it run long* (the staff slides through your hands for reach;
+    weaker hit and grip; a reaction version of *Slip thrust*); *draw it back through your
+    hands* (a staff *Pull it back*, good for thrusts; leaves you holding it short).
+  - **About to hit a shield:** *bring the back end round* (pivot on the stopped end; needs
+    your hands near the middle); *dip under* (drop the attack below the shield; early only,
+    weaker); *drive the shaft in* (step in and shove; the staff's *Shoulder in*).
+  - **Nothing is happening:** Dan finds *twirl* and *lean* fun.
+    - *Lean on it*: a lesser taunt **and** a small recovery, which Dan calls "a fantastic
+      variant". Your guard is down.
+    - *Twirl the staff*: showing off; you're in trouble if they attack mid-twirl.
+    - *Tap their weapon*: knock it to see what they do. Makes sense if you're in range (Dan).
+    - *Shift grip*: gets your hands ready for the next card. Could be fun (Dan).
 - **Signature cards break one rule** (Claude's idea, 29 Oct; Dan: "a great idea", and
   not to be designed yet). Cards that do crazy things get proper names, and each is the
   only card allowed to break some rule everything else obeys. Dan: "something that changes
