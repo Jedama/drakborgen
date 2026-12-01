@@ -87,7 +87,8 @@ ABC grows into XYZ-and-beyond.
 Possible add-on: monsters lock in some cards first, and an analysis-type stat lets the
 player read **hints**, never card names or times. For example "indicating attack,
 leaning left." Putting everything into analysis means you see it coming but may lack
-the stats to answer it.
+the stats to answer it. (*1 Dec:* Dan remembers wanting analysis to show some enemy attacks
+on the timeline; still to be reconciled with this, see `ideas.md`.)
 
 ### Openers: one card before the plan (27 Oct, the current idea)
 
@@ -248,7 +249,7 @@ rather than fewer, because each one is something the draw can count and adjust.
   thrusts could be bad in some matchups.
 - **Situations,** which make a card more relevant: **grounded**, **heavy**, **disengage**
   (its purpose is getting away when they're too close), **clinch**, **hurt**, **fear**,
-  **get up**.
+  **get up**, and maybe **floored** (for when you're the one on the floor).
 - **Reaction,** tagged by hand. Quickness can't stand in for it: plenty of quick cards make
   no sense in a panic (*shift grip*). Dan likes **reaction types**, so a card comes up in
   the kind of moment it suits (some examples in §Reaction opportunities).
@@ -472,7 +473,7 @@ Body, footwork and mind cards that come with every character. Dan's list so far:
 
 - **Footwork:** step in, step back, sidestep left, sidestep right, roll left, roll right,
   dive out of the way, reactive sidestep, reactive dodge, disengages (in variants), get up
-  (auto-drawn when prone), slip away, hide.
+  (nearly always drawn when prone, §On the floor), slip away, hide.
 - **Body:** punches and kicks (in many variants), brace.
 - **Mind:** take a breath, calm, analyse, assess damage, apply pressure, scan
   surroundings, bellow, grit teeth, pray (idea).
@@ -533,6 +534,87 @@ sword).
 
 **No cuts on a blunt weapon.** "Cut" signals an edge. A controlled blunt card is a
 *strike* (maybe *rap*).
+
+### Cards to build a plan around, first draft (1 Dec)
+
+Cards that only make sense, or work far better, in certain situations, so drawing one
+changes how you see your hand. Dan likes these ideas overall. Names, effects and rarities
+can all change, and this isn't a full list. *Drive the end down* is a staff card; the rest
+are general. A **planned card's name can't assume something has already happened** (Dan):
+*Hit it again* fails on turn one, because there's no "it" yet. That's fine for reactions.
+
+| card | best when | what it does | the catch, or what it falls back to |
+|---|---|---|---|
+| Kick them while they're down | they're prone | the payoff card that started this | needs them on the floor |
+| Stomp | they're prone | a quick hit | still standing: maybe a much worse stomp on their foot |
+| Drive the end down (name open) | they're prone | slams the staff's end straight down into them | needs them on the floor |
+| Kick their arm away | they're getting up | knocks away the arm they're pushing up with | weak; it only buys time |
+| Don't let them up | they're prone | waits, then hits them as they start to rise | if they stay down, you just stand there |
+| Foot on their chest | they're prone | pins them and leaves your staff free | you can't go anywhere |
+| **Stand on their weapon** (Dan's standout) | their weapon is on the floor: they're prone, or they missed a big overhead that hit the ground | they have to pull it free or let go | cancelled if there's nothing to stand on |
+| Line it up | any time, but safest when they're dazed | makes your next attack much more precise | takes time, so they might hit you first |
+| Hit where it hurts | they're wounded | goes for a wound | not wounded: a pretty pathetic general attack |
+| Punish overreach | they've missed or overreached | a hard hit while they're recovering | you have to get them to miss first |
+| Send them sprawling (name open) | they've missed or overreached | shoves them the way they're already going, maybe to the floor | not moving: a weak shove |
+| Kick their weapon away | they've been disarmed | stops them simply picking it back up | needs a dropped weapon |
+| Make them flinch | they're frightened | lunges without meaning to hit, hoping they'll react | does little if they hold their nerve |
+| Leave them a way out | they're frightened | steps aside so they can run | they may stay and use the space |
+| Kick from the floor | you're prone | goes for their knees. Works after a *Dive*, or as a follow-up to a reactive dodge | you're still on the floor |
+| Play dead | you're prone, especially after a nasty hit | lures them in. Rarer, and maybe needs imagination (Dan) | if they don't believe it, you're lying there helpless |
+| Don't let them breathe | you want to end the fight soon | **Relentless**, a status for the rest of the turn: all your cards are faster (shorter windups and recoveries). Rarer | a lot of exhaustion, and maybe fatigue |
+
+**Setups should be ordinary cards that are useful anyway** (*Low sweep*, *Shove*), so each
+payoff has plenty of ways in. The player makes the combos: *Sidestep* a big overhead → *Stand
+on their weapon*, or *Send them sprawling* → *Foot on their chest* → *Overhead blow*.
+
+**Pins** (Claude's suggestion, open): like near distance, a pin could last as long as your
+next card keeps it going. The body parts it uses decide what else you can do. Your foot
+leaves your staff free, while a staff pin (*Pinned*) leaves your feet free to kick. Full
+grappling is still parked.
+
+### On the floor (1 Dec)
+
+Generally, knocking someone prone is **very good**: it gives you a big advantage, and the
+person on the floor is in a bad position (Dan). How long getting up takes is open, and
+depends on the situation.
+
+- **Knocked down mid-turn:** the natural instinct is to get up. If nobody follows up
+  immediately, you get up and carry on with your turn. You lose time, but don't need a card.
+  If what knocked you down was too devastating, you may not manage it.
+- **"You're on the floor" can be a reaction,** where getting up is one option. It's hard to
+  miss that you're on the floor, so even an on-paper fighter could get it.
+- **Starting a turn prone:** assume you pretty much always draw at least one way to get up. A
+  lot of pain, or something else, might stop you; that's left open. Roughly **40%** of your
+  hand would be cards for being on the floor, and the rest would assume you'll try to get up.
+- **A card that needs you standing makes you get up first,** but slower and worse than a get
+  up card would, so you're more likely to be interrupted. This is bad posture making a card
+  slower or weaker.
+- **Getting up comes in variants:** block and get up, roll away and then get up, roll onto
+  your feet.
+- **The mindgame:** everyone expects you to get up straight away, so it might be smart to
+  block first while you're still down. *Don't let them up* punishes getting up, and *Kick
+  from the floor* is another option. There shouldn't be one right answer.
+- **Get up** is usually poor in an instinct hand if you're standing, unless you plan to end
+  up on the floor.
+
+*Grounded* means **they're** down. Cards for when **you're** down need their own tag,
+perhaps *floored*. That's separate from the older idea of *floored* as an imposed stance
+(`ideas.md`).
+
+### Cards that can't be done (1 Dec)
+
+**You can put any card in your plan.** Whether it's possible is checked when its turn comes.
+
+- **Bad posture** still only makes a card slower or weaker, never impossible.
+- **If it has a sensible weaker version, that happens instead** (*Hit where it hurts* with
+  no wound to hit).
+- **If there's no way to do it, it's cancelled** (Dan). Playing *Stand on their weapon* in
+  the opening standoff does nothing, because there's no weapon on the floor.
+
+What happens after a cancelled card depends on the situation (Dan). It's a good reason for a
+reaction window, but doesn't guarantee one. You might just move on to your next card. For
+some cards, you might wait until it becomes possible, though that doesn't fit *Stand on
+their weapon*. Claude suggested a short hesitation before moving on; that's open.
 
 ---
 
@@ -644,7 +726,8 @@ doesn't care about feet.
 
 **Everything is always playable.** Bad posture makes a card slower and/or weaker, never
 unplayable. You can raise a shield from the ground; it just covers less or takes force
-worse.
+worse. (*1 Dec:* this is about posture. A card with nothing to act on can be
+cancelled; see §Cards that can't be done.)
 
 Posture is also what an opponent's read shows ("leaning left, blade high").
 
@@ -2208,7 +2291,9 @@ Where this differs from the older notes here, this is the more recent thinking.
   could raise alertness without fear, for example.
   - **Alertness** makes your reactions faster, but also makes you jumpy. **Being alert is
     usually good:** you want to be alert, especially stepping into a room that might be
-    trapped.
+    trapped. Instinct is what senses the trap; alertness helps you move in time once
+    something happens. Someone alert with low instinct might jump at every creaking
+    floorboard and still miss the real trap, but react faster if it goes off.
   - **Fear itself** makes your planned moves slower, because you're afraid of what
     committing to an attack might do. It also brings the fear cards and makes analysis
     worse.

@@ -674,6 +674,29 @@ monsters or for presentation.
   drag you off balance), *both hands* (add your free hand for a wider grip and better hold),
   *catch it close* (take the blow nearer your hands, so it twists the weapon less; it lands
   nearer your fingers).
+- **Seeing enemy attacks with analysis** (Dan, 1 Dec, open): he remembers wanting analysis to
+  show **some** of the enemy's attacks on the timeline before you plan. If you can roughly
+  see where a big attack will land, *dodge → Punish overreach* becomes a very strong combo.
+  Without analysis, you can still try it, but it's riskier.
+  - The older note (`design.md` §Turn structure) only gives **hints**, "never card names or
+    times". These need reconciling. Dan thinks his version could be very strong.
+  - It fits analysis as a calm-moment skill, because you'd read them before the action.
+  - Claude's ideas, not discussed: show a blurred stretch of time instead of an exact slot,
+    and make bigger windups easier to see. More analysis would make it clearer, or show more
+    attacks. Knowledge of the creature could help too. *Read the future* would stay the only
+    way to see the whole timeline. Delays could still move an attack you've seen.
+- **Play dead and skeletons** (Dan, 1 Dec): it might work very well on one, because it's
+  mindless. "Not moving = job's done." Claude: that would make being mindless a weakness too,
+  since fear and taunts don't work on them. Smarter enemies could check or finish you off.
+- **Imagination and unusual ideas** (1 Dec): Dan suggested maybe gating *Play dead* behind
+  it. Claude: other odd cards could use it too, so imagination would affect how unusual your
+  ideas are as well as how many you get.
+- **Mercy, out of scope** (Dan, 1 Dec, thinking aloud). He does intend you to be able to fight
+  other adventurers: the other default characters, and maybe some random ones. You knock one
+  down, a new turn starts, and you draw *Offer them a hand*. *Don't let them up* could also
+  be mercy, if they stay down and you just stand there. Whether mercy would ever help is
+  open. Claude: it could be another way to earn a hero's medal (`vision.md`).
+- *Make them chase you* was dropped: it's just backing off (Dan).
 - **Signature cards break one rule** (Claude's idea, 29 Oct; Dan: "a great idea", and
   not to be designed yet). Cards that do crazy things get proper names, and each is the
   only card allowed to break some rule everything else obeys. Dan: "something that changes
