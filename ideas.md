@@ -597,6 +597,8 @@ monsters or for presentation.
     await and flee). **Still to talk through** (Dan wants to): staff cards for close range
     (*Half-staff slam* and *Back-end rap* passed the glossary test but aren't cards), the
     staff's share of the deck, and cards with a side (forehand or backhand).
+    *3 Dec:* a first batch of 21 staff attacks covers all three. Staff cards are now 50 of
+    the 115 cards you can draw normally.
   - **Possible duplicates** are linked with `"similar"` for Dan to look at. *Reactive
     sidestep* and *Reactive dodge* are one pair: how they differ isn't written down.
   - Left out of the collection: the older dodge lineup's extra cards, such as *slip*, *void

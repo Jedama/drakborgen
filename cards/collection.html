@@ -131,7 +131,7 @@ function start() {
   function findProblems() {
     const problems = [], seen = new Set();
     const lists = ["stances", "does", "families", "situations", "moments"];
-    const singles = ["source", "weapon", "rarity", "reaction", "status"];
+    const singles = ["source", "weapon", "rarity", "reaction", "status", "grip", "height", "side"];
     const known = new Set([...lists, ...singles,
       "id", "name", "text", "catch", "note", "check", "drawn", "similar"]);
     CARDS.forEach((card, i) => {
@@ -217,6 +217,9 @@ function start() {
         similarTo(c).length && "possible duplicate",
       ].filter(Boolean) },
     listGroup("Family", "families", { folded: true }),
+    ...[["Grip", "grip"], ["Height", "height"], ["Side", "side"]].map(([label, field]) => ({
+      label, folded: true, options: { ...TAGS[field], "none": "Not set" }, get: c => [c[field] || "none"],
+    })),
   ];
 
   for (const group of GROUPS) {

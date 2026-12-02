@@ -532,6 +532,19 @@ sword).
 middle grip are swifter, with less momentum, but very quick if you string them together
 well. Cards holding one end have the momentum.
 
+**Staff attacks, a first batch** (3 Dec). Dan wants plenty of basic-ish attacks, named from
+the glossary and written one by one rather than generated. They're in `cards/cards.js`:
+quick middle-grip raps and jabs, heavier end-grip swings and blows, and half-staff cards
+for close range.
+
+- **Only the backhand is named** (agreed 3 Dec), like in tennis: *Swing* is forehand,
+  *Backhand swing* its mirror. Every card still has a side, shown on the card and in its
+  tags. Thrusts and overheads go straight, so they have none.
+- **Grip, height and side are tags** (`cards/tags.js`), for now only on weapon attacks, so
+  the draw can avoid a hand of four low swings or only backhands.
+- What makes a basic attack worth picking is mostly **position**: it flows from your last
+  card and into the next, and meets their guard from one side or the other.
+
 **No cuts on a blunt weapon.** "Cut" signals an edge. A controlled blunt card is a
 *strike* (maybe *rap*).
 

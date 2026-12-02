@@ -48,9 +48,8 @@ hand?** The draw needs names, stances and tags, not force numbers. Times can wai
 timeline.
 
 - **The card collection is built** (2 Dec): open `cards/collection.html`. Charge, defend,
-  await and flee have been filled out. Next: the remaining gaps (close-range staff cards,
-  the staff's share of the deck, cards with a side), then go through the cards and check the
-  guessed tags. The reaction set still needs a review as a whole. (`ideas.md` §Cards;
+  await and flee have been filled out. Staff attacks have a first batch (3 Dec).
+  Next: go through the cards and check the guessed tags. The reaction set still needs a review as a whole. (`ideas.md` §Cards;
   `design.md` §Tags and fields the draw uses)
 - **Build the card draw as an HTML page** (Dan's choice, 1 Dec, over a stick-and-dummy hit
   simulation; replaces dealing hands on paper). It will share the collection's cards, tags

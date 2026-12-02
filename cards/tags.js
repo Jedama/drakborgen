@@ -34,6 +34,7 @@ const TAGS = {
     "roll": "", "scramble": "", "dive": "", "retreat": "", "get up": "", "brace": "",
     "breather": "", "scan": "", "taunt": "", "pull back": "", "fear": "",
     "rush": "Rush cards: the action, as opposed to the charge stance", "slam": "", "parry": "",
+    "rap": "", "chop": "",
   },
 
   "situations": {
@@ -74,6 +75,28 @@ const TAGS = {
   "weapon": {
     "staff": "Part of the quarterstaff's deck",
     "any":   "A general card, but you need to be holding a weapon",
+  },
+
+  // Grip, height and side are optional, for now only on weapon attacks. They let the draw
+  // avoid a hand of four low swings or nothing but backhands.
+  "grip": {
+    "middle": "Balanced middle grip: swift, less momentum, quick when strung together",
+    "end":    "Holding one end: the momentum",
+    "half":   "Half-staff, choked up for close range",
+  },
+
+  "height": {
+    "high": "", "level": "", "low": "",
+    "rising":   "Comes up from below",
+    "falling":  "Starts above the shoulder, slightly diagonal",
+    "overhead": "Starts fully behind the head and comes straight down",
+  },
+
+  // Only the backhand is named on a card ("Backhand swing"). Forehand is the default.
+  "side": {
+    "forehand": "",
+    "backhand": "Comes from the other side",
+    "straight": "Goes straight in or straight down, so the side doesn't matter",
   },
 
   // In order, most common first. Working names: Dan wants the tiers to have their own.
