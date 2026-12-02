@@ -81,8 +81,8 @@ const CARDS = [
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "back-off-behind-the-staff", "name": "Back off behind the staff",
-    "text": "Give ground with the end levelled at them.",
-    "catch": "An orderly exit that's hard to chase.",
+    "text": "Backs away holding the end levelled at them. If they charge into it, your next card is very quick, even automatic.",
+    "catch": "The slowest way to back off, and your footing is less solid, because you're focused on holding the staff.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["flee", "defend"],
     "does": ["move", "threaten"], "families": ["retreat"], "situations": ["disengage"],
     "reaction": "no", "status": "draft", "check": true },
@@ -513,7 +513,7 @@ const CARDS = [
     "text": "Lures them in while you're prone, especially after a nasty hit.",
     "catch": "If they don't believe it, you're lying there helpless.",
     "note": "Rarer (Dan), but which rarity is open. Maybe needs imagination. Might work very well on skeletons.",
-    "source": "mind", "weapon": null, "rarity": "uncommon", "stances": ["await"],
+    "source": "mind", "weapon": null, "rarity": "uncommon", "stances": ["await", "flee"],
     "does": [], "families": [], "situations": ["floored"],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -628,6 +628,131 @@ const CARDS = [
     "text": "A heavy overhead swing with a run-up.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge"],
     "does": ["attack", "move"], "families": ["swing", "rush"], "situations": ["heavy"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  // ---------------------------------------------------------------- Filling defend, await and flee (2 Dec)
+
+  // Defend: meeting their weapon
+
+  { "id": "high-block", "name": "High block",
+    "text": "Staff raised across, covering your head.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend"],
+    "does": ["block"], "families": ["block"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "low-block", "name": "Low block",
+    "text": "Staff dropped low, covering your legs.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend"],
+    "does": ["block"], "families": ["block"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "beat-aside", "name": "Beat aside",
+    "text": "Knocks their weapon off its line.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend", "await"],
+    "does": ["block"], "families": ["parry"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "deflect", "name": "Deflect",
+    "text": "Lets their blow slide off the shaft instead of meeting it.",
+    "catch": "Takes less force than a block, but needs good timing.",
+    "note": "Angle it off is the panicked reaction version. Turn it aside would also work as a name.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend"],
+    "does": ["block"], "families": ["parry"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "bind", "name": "Bind",
+    "text": "Catches their weapon on the shaft and holds it there.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend", "await"],
+    "does": ["block", "control"], "families": ["parry"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "block-and-counter", "name": "Block and counter",
+    "text": "Blocks with one end, then hits straight back with the other.",
+    "catch": "If the block doesn't land cleanly, there's no counter.",
+    "note": "Dan's idea. Working name; Block and butt or Catch and counter were suggested.",
+    "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["defend"],
+    "does": ["block", "attack"], "families": ["block"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  // Defend: making space
+
+  { "id": "kick-away", "name": "Kick away",
+    "text": "A push kick that drives them back.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["defend"],
+    "does": ["control", "move"], "families": ["kick"], "situations": ["disengage", "clinch"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "shove-away", "name": "Shove away",
+    "text": "Shoves them off you.",
+    "note": "Staff shove is the staff version.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["defend"],
+    "does": ["control", "move"], "families": ["shove"], "situations": ["disengage", "clinch"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "keep-them-at-bay", "name": "Keep them at bay",
+    "text": "Swings your weapon wildly, so there's a space they can't step into.",
+    "catch": "Tiring, and it doesn't really hit anything.",
+    "source": "body", "weapon": "any", "rarity": "common", "stances": ["defend", "flee"],
+    "does": ["threaten"], "families": [], "situations": ["disengage"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "wide-sweep", "name": "Wide sweep",
+    "text": "A wide swing that makes space as you back away.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend", "flee"],
+    "does": ["threaten", "move"], "families": ["swing"], "situations": ["disengage"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  // Flee: three ways of backing off, plus Back off behind the staff (with the staff cards)
+
+  { "id": "give-ground", "name": "Give ground",
+    "text": "Backs off quickly, with good footwork.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["flee", "defend"],
+    "does": ["move"], "families": ["retreat"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "back-away", "name": "Back away",
+    "text": "Backs off ready for them, so your next card comes quicker if they come in. The mirror of Walk them down.",
+    "catch": "Slower than Give ground, though your footwork is still good.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["flee", "defend"],
+    "does": ["move"], "families": ["retreat"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "prod-as-you-go", "name": "Prod as you go",
+    "text": "Backs off, jabbing at them as they follow.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["flee", "defend"],
+    "does": ["move", "threaten", "attack"], "families": ["thrust", "retreat"], "situations": ["disengage"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "beg-for-mercy", "name": "Beg for mercy",
+    "text": "Throws yourself on their mercy.",
+    "catch": "Mindless things ignore it, and most monsters won't care. Might help against a compassionate orc or another adventurer.",
+    "note": "Dan's idea. Could also be a fear card. How mercy would work at all is open.",
+    "source": "mind", "weapon": null, "rarity": "common", "stances": ["flee"],
+    "does": [], "families": ["fear"], "situations": ["fear"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  // Await: waiting for their attack, then answering it. It can waste time, but it saves stamina.
+
+  { "id": "ready-guard", "name": "Ready guard",
+    "text": "Waits for their attack, then blocks it wherever it comes.",
+    "catch": "Slower to commit, but always in the right place. Wasted time if they don't attack.",
+    "source": "body", "weapon": "any", "rarity": "common", "stances": ["await", "defend"],
+    "does": ["block"], "families": ["block"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "wait-for-it", "name": "Wait for it",
+    "text": "Waits for their attack, then counters into the opening it leaves.",
+    "catch": "Wasted time if they don't attack.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["await"],
+    "does": ["attack"], "families": [], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "stop-thrust", "name": "Stop-thrust",
+    "text": "Catches them with the end as they step in. Especially good against rush cards.",
+    "catch": "Wasted time if they don't come.",
+    "note": "Set the staff (an idea) is the bigger version.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["await"],
+    "does": ["attack", "threaten"], "families": ["thrust"], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
   // ---------------------------------------------------------------- Reactions: about to be hit (1 Dec)

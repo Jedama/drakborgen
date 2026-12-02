@@ -545,6 +545,32 @@ next card keeps it going. The body parts it uses decide what else you can do. Yo
 leaves your staff free, while a staff pin (*Pinned*) leaves your feet free to kick. Full
 grappling is still parked.
 
+### Filling defend, await and flee (2 Dec)
+
+Counting the cards showed defend had almost no blocks, await had no cards that wait for an
+attack, and flee had only 11 cards. Dan's view of what each of these stances covers, now
+filled out with new cards in `cards/cards.js`:
+
+- **Defend** is meeting their weapon (*High block*, *Low block*, *Beat aside*, *Deflect*,
+  *Bind*, and Dan's *Block and counter*: block with one end, hit back with the other) and
+  **making space**: *Kick away*, *Shove away*, *Keep them at bay* (swinging wildly so they
+  can't step in) and *Wide sweep*. The staff is especially good for backing away, so many
+  of these are defend/flee.
+- **Await** is answering what they do. **Reactive cards** (*Reactive sidestep*, *Ready
+  guard*, *Wait for it*, *Stop-thrust*) wait for the attack and time themselves. The cost is
+  time wasted if nothing comes. Calmly answering only what comes is also a way to **save
+  stamina**. Openers are mostly await too (§Openers).
+- **Flee** has three ways of backing off (Dan):
+  - *Give ground:* quick, with good footwork.
+  - *Back away:* slower, with good footwork still, and your next card comes quicker if they
+    come in. The mirror of *Walk them down*.
+  - *Back off behind the staff:* slowest, and your footing is less solid because you're
+    focused on holding the staff. If they charge into the end, your next card is very
+    quick, even automatic.
+
+  *Prod as you go* jabs while backing off. *Play dead* is await/flee. *Beg for mercy* is
+  Dan's flee card, and could also be a fear card; how mercy would work at all is open.
+
 ### On the floor (1 Dec)
 
 Generally, knocking someone prone is **very good**: it gives you a big advantage, and the

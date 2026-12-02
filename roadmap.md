@@ -47,9 +47,10 @@ different question: **does the draw make sense, and can you build a coherent pla
 hand?** The draw needs names, stances and tags, not force numbers. Times can wait until the
 timeline.
 
-- **The card collection is built** (2 Dec): open `cards/collection.html`. Next: go through the
-  cards there, check the guessed tags, and fill the gaps that tagging turned up, especially
-  staff cards. The reaction set still needs a review as a whole. (`ideas.md` §Cards;
+- **The card collection is built** (2 Dec): open `cards/collection.html`. Charge, defend,
+  await and flee have been filled out. Next: the remaining gaps (close-range staff cards,
+  the staff's share of the deck, cards with a side), then go through the cards and check the
+  guessed tags. The reaction set still needs a review as a whole. (`ideas.md` §Cards;
   `design.md` §Tags and fields the draw uses)
 - **Build the card draw as an HTML page** (Dan's choice, 1 Dec, over a stick-and-dummy hit
   simulation; replaces dealing hands on paper). It will share the collection's cards, tags

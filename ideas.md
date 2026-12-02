@@ -592,7 +592,11 @@ monsters or for presentation.
     stance's pool, so the draw needs another way to bring them.
   - **The set is mostly general cards, and charge has the fewest.** That's the opposite of
     Dan's mostly-weapon hands, so the draw needs more staff cards, strong weights, or both.
-    *2 Dec:* charge now has rush cards and four staff cards.
+    *2 Dec:* charge now has rush cards and four staff cards. Defend, await and flee got
+    16 more cards later the same day, 10 of them staff cards (`design.md` §Filling defend,
+    await and flee). **Still to talk through** (Dan wants to): staff cards for close range
+    (*Half-staff slam* and *Back-end rap* passed the glossary test but aren't cards), the
+    staff's share of the deck, and cards with a side (forehand or backhand).
   - **Possible duplicates** are linked with `"similar"` for Dan to look at. *Reactive
     sidestep* and *Reactive dodge* are one pair: how they differ isn't written down.
   - Left out of the collection: the older dodge lineup's extra cards, such as *slip*, *void
@@ -740,7 +744,8 @@ monsters or for presentation.
   other adventurers: the other default characters, and maybe some random ones. You knock one
   down, a new turn starts, and you draw *Offer them a hand*. *Don't let them up* could also
   be mercy, if they stay down and you just stand there. Whether mercy would ever help is
-  open. Claude: it could be another way to earn a hero's medal (`vision.md`).
+  open. Claude: it could be another way to earn a hero's medal (`vision.md`). *2 Dec:* Dan
+  added *Beg for mercy* as a flee card, but isn't sure yet how mercy would work at all.
 - *Make them chase you* was dropped: it's just backing off (Dan).
 - **Signature cards break one rule** (Claude's idea, 29 Oct; Dan: "a great idea", and
   not to be designed yet). Cards that do crazy things get proper names, and each is the

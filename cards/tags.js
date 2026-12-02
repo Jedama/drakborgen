@@ -33,7 +33,7 @@ const TAGS = {
     "pin": "", "grab": "", "block": "", "step": "", "sidestep": "", "reactive dodge": "",
     "roll": "", "scramble": "", "dive": "", "retreat": "", "get up": "", "brace": "",
     "breather": "", "scan": "", "taunt": "", "pull back": "", "fear": "",
-    "rush": "Rush cards: the action, as opposed to the charge stance", "slam": "",
+    "rush": "Rush cards: the action, as opposed to the charge stance", "slam": "", "parry": "",
   },
 
   "situations": {
