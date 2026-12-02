@@ -121,9 +121,13 @@ change; in `cards/cards.js` with the status *idea*):
 
 - **Get creative:** draw one or two more cards, depending on imagination, with a higher
   chance of rarer ones.
-- **Think again:** redraw your hand, with one or two fewer cards than before.
+- **Think again:** redraw your hand, with one or two fewer cards than before. You keep your
+  stance and redraw from its pool.
+- **Change your stance** (placeholder name; rarer): like *Think again*, but you also switch
+  stance. It works as a bluff, or as a way to adapt.
 - **Build a plan:** keep one or two cards, depending on imagination, discard the rest, and
-  draw new ones that vaguely go with them, one or two fewer than before.
+  draw new ones that vaguely go with them, one or two fewer than before. What "go with"
+  means will be defined later.
 
 Their cost needs no rule of its own: like every opener, they take time while the
 opponent's plan runs, so they're safe against await and risky against a charge.
@@ -1136,7 +1140,7 @@ Rushing doesn't give them that time.
   pointed weapon could have it.
 - **Body slam** leaves you on your feet, though a miss might topple you. **Tackle** means to
   go down with them and end up on top.
-- *Battlecry rush* is *Bellow* and a rush in one card: slightly worse than either, but
+- *Battlecry charge* is *Bellow* and *Charge* in one card: slightly worse than either, but
   quicker than playing both.
 
 The cards are in `cards/cards.js`, in the rush family.

@@ -574,16 +574,10 @@ const CARDS = [
     "does": ["move", "dodge"], "families": ["rush"], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
-  { "id": "yelling-rush", "name": "Yelling rush",
-    "text": "Closes the gap with some intimidation. Your next card plays as soon as you reach them.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
-    "does": ["move", "threaten", "glue"], "families": ["rush"], "situations": [],
-    "reaction": "no", "status": "draft", "check": true,
-    "similar": ["battlecry-rush"] },
-
-  { "id": "battlecry-rush", "name": "Battlecry rush",
-    "text": "Bellow and rush in one card: more intimidation, and it raises your adrenaline.",
+  { "id": "battlecry-rush", "name": "Battlecry charge",
+    "text": "A charge and a bellow in one: closes the distance and attacks, intimidates them, and raises your adrenaline.",
     "catch": "Slightly worse than either on its own, but quicker than playing both. Too busy screaming to aim, so your next card is less accurate.",
+    "note": "Merged with Yelling rush, which said much the same.",
     "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
     "does": ["move", "threaten", "glue"], "families": ["rush", "taunt"], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
@@ -1065,14 +1059,21 @@ const CARDS = [
   { "id": "think-again", "name": "Think again",
     "text": "Redraws your hand, with one or two fewer cards than before.",
     "catch": "Costs a quarter or two, like any opener's time.",
-    "note": "An opener. Dan's idea. Probably keeps your stance, which everyone has seen (not yet discussed).",
+    "note": "An opener. Dan's idea. Keeps your stance, and redraws from its pool.",
     "source": "mind", "weapon": null, "rarity": "common", "stances": ["await"],
     "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
 
   { "id": "build-a-plan", "name": "Build a plan",
     "text": "Keep one or two cards, depending on imagination, and discard the rest. Draw new ones that vaguely go with them, one or two fewer than before.",
-    "note": "An opener. Dan's idea. A playable version of the synergy stat idea.",
+    "note": "An opener. Dan's idea. A playable version of the synergy stat idea. What \"go with\" means will be defined later.",
     "source": "mind", "weapon": null, "rarity": "common", "stances": ["await"],
+    "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
+
+  { "id": "change-your-stance", "name": "Change your stance",
+    "text": "Like Think again, but you also switch to a new stance and redraw from its pool.",
+    "catch": "Costs time, like any opener.",
+    "note": "An opener. Dan's idea; the name is a placeholder. A bluff, or a way to adapt. Rarer than Think again.",
+    "source": "mind", "weapon": null, "rarity": "uncommon", "stances": ["await"],
     "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
 
   // ---------------------------------------------------------------- Magic ideas

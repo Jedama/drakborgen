@@ -600,11 +600,12 @@ monsters or for presentation.
   - Loose ideas that were never added to the set use the status *idea*, so they aren't mixed
     up with cards Dan deliberately shelved.
 - **Opener and rush cards, open** (2 Dec):
-  - **Think again:** Claude assumed you keep your stance and redraw from its pool, since
-    everyone has seen it. Not answered.
   - **Build a plan:** "vaguely go with them" would need working out from tags, not written
-    for each pair of cards (Claude). Claude also suggested strategy as its gate instead of
-    imagination, because strategy is "fewer options, better options". Not answered.
+    for each pair of cards (Claude). Dan: synergy needs defining, but not yet. Claude also
+    suggested strategy as its gate, but Dan doesn't want to consider strategy right now.
+  - **Change your stance** (Claude, not discussed): monsters lock their plan when you pick
+    your stance, so switching afterwards would catch them planning against the wrong one.
+    Open: whether they see the new stance at once, and how strong that makes the bluff.
   - **Get creative** uses up a card itself, so drawing one card only replaces it (Claude).
     Its real payoff may be the chance of rarer cards.
   - **Cut off their escape** (Claude): approach from an angle that blocks their way out.
