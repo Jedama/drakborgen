@@ -66,7 +66,7 @@ const CARDS = [
     "does": ["threaten"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
-  { "id": "shove", "name": "Shove",
+  { "id": "shove", "name": "Staff shove",
     "text": "Both hands push with the shaft.",
     "catch": "For distance and balance, not damage.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge", "attack"],
@@ -525,6 +525,117 @@ const CARDS = [
     "does": [], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
+  // ---------------------------------------------------------------- Rush cards (2 Dec)
+  // Charge is the stance; rush cards are the action. Crossing happens anyway, but a rush card
+  // does it faster, so they get no time for an opener. Most work like glue: the payoff is
+  // your next card. In melee they add a little momentum to it, at the cost of their own time,
+  // and make bailing out harder.
+
+  { "id": "rush-in", "name": "Rush in",
+    "text": "Closes the distance fast, then your next card starts.",
+    "catch": "Adds only a little momentum to your next card. You can still pull up short.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["move", "glue"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "charge", "name": "Charge",
+    "text": "Closes the distance and attacks in one: your next card plays during the run, with its momentum behind it.",
+    "catch": "Once you're running, you can't stop, so a set polearm or a braced shield punishes you.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["move", "glue"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "walk-them-down", "name": "Walk them down",
+    "text": "A relentless advance. Still fairly fast, and a bit intimidating.",
+    "catch": "Slower than rushing, but you stay balanced.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge", "attack"],
+    "does": ["move", "threaten"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "barrel-in", "name": "Barrel in",
+    "text": "Crashes in, putting huge momentum into your next card.",
+    "catch": "Your next card is much less accurate. Great with cards that don't need aim, like Body slam, Staff shove or Thrust.",
+    "note": "A rushing thrust is fairly easy to dodge, but devastating if it lands, even if it isn't aimed at anything.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["move", "glue"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "leap-in", "name": "Leap in",
+    "text": "Jumps across the last of the distance.",
+    "catch": "In the air, you can't change direction.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["move", "glue"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "weave-in", "name": "Weave in",
+    "text": "An approach that's harder to hit with a thrust or a bolt.",
+    "catch": "Slower.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge", "attack"],
+    "does": ["move", "dodge"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "yelling-rush", "name": "Yelling rush",
+    "text": "Closes the gap with some intimidation. Your next card plays as soon as you reach them.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["move", "threaten", "glue"], "families": ["rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true,
+    "similar": ["battlecry-rush"] },
+
+  { "id": "battlecry-rush", "name": "Battlecry rush",
+    "text": "Bellow and rush in one card: more intimidation, and it raises your adrenaline.",
+    "catch": "Slightly worse than either on its own, but quicker than playing both. Too busy screaming to aim, so your next card is less accurate.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["move", "threaten", "glue"], "families": ["rush", "taunt"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "body-slam", "name": "Body slam",
+    "text": "Hits them with your whole body. You stay on your feet.",
+    "catch": "If you miss, you might topple over.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["attack", "control"], "families": ["slam"], "situations": ["clinch"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "tackle", "name": "Tackle",
+    "text": "Takes them to the floor, meaning to end up on top.",
+    "catch": "You're on the floor too.",
+    "note": "Sets up grounded cards. Full grappling is still parked.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge"],
+    "does": ["control"], "families": ["slam"], "situations": ["clinch"],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "drive-them-back", "name": "Drive them back",
+    "text": "Keeps stepping in so they have to keep retreating.",
+    "note": "Losing ground doesn't mean anything yet, so for now it's mostly pressure.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge", "attack"],
+    "does": ["move", "control"], "families": [], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "staff-ram", "name": "Staff ram",
+    "text": "End first, with your weight behind it. Pushes them back.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge", "attack"],
+    "does": ["attack", "control"], "families": ["thrust"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "lunging-thrust", "name": "Lunging thrust",
+    "text": "A thrust with one big step behind it.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "charge"],
+    "does": ["attack", "move"], "families": ["thrust"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "running-thrust", "name": "Running thrust",
+    "text": "Point forward, almost like a joust, with the whole run behind it.",
+    "catch": "Fairly easy to dodge, but devastating if it lands.",
+    "note": "Any vaguely pointed weapon could have one. Barrel in and Thrust together make something similar.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge"],
+    "does": ["attack", "move"], "families": ["thrust", "rush"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "running-overhead", "name": "Running overhead",
+    "text": "A heavy overhead swing with a run-up.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge"],
+    "does": ["attack", "move"], "families": ["swing", "rush"], "situations": ["heavy"],
+    "reaction": "no", "status": "draft", "check": true },
+
   // ---------------------------------------------------------------- Reactions: about to be hit (1 Dec)
   // The set hasn't been reviewed as a whole. Any dodge here can also come up when your guard
   // is going wrong (Bail out was never its own card).
@@ -941,6 +1052,28 @@ const CARDS = [
     "catch": "Nearly impossible to bail out of.",
     "note": "Claude's idea, not reviewed. Acrobatic.",
     "source": "weapon", "weapon": "staff", "rarity": "rare", "reaction": "no", "status": "idea", "check": true },
+
+  // ---------------------------------------------------------------- Opener ideas (Dan, 2 Dec)
+  // Openers are played before you lock your plan (design.md, Openers). Names may change.
+
+  { "id": "get-creative", "name": "Get creative",
+    "text": "Draws one or two more cards, depending on imagination, with a higher chance of rarer ones.",
+    "note": "An opener. Dan's idea.",
+    "source": "mind", "weapon": null, "rarity": "common", "stances": ["await"],
+    "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
+
+  { "id": "think-again", "name": "Think again",
+    "text": "Redraws your hand, with one or two fewer cards than before.",
+    "catch": "Costs a quarter or two, like any opener's time.",
+    "note": "An opener. Dan's idea. Probably keeps your stance, which everyone has seen (not yet discussed).",
+    "source": "mind", "weapon": null, "rarity": "common", "stances": ["await"],
+    "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
+
+  { "id": "build-a-plan", "name": "Build a plan",
+    "text": "Keep one or two cards, depending on imagination, and discard the rest. Draw new ones that vaguely go with them, one or two fewer than before.",
+    "note": "An opener. Dan's idea. A playable version of the synergy stat idea.",
+    "source": "mind", "weapon": null, "rarity": "common", "stances": ["await"],
+    "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
 
   // ---------------------------------------------------------------- Magic ideas
 

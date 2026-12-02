@@ -115,6 +115,19 @@ picked charge, you don't take a breath, and it's a dead card in your hand; if yo
 anyway, you get charged. Against await or defend it's safe, but there's less to see. A long
 opener (*read the future*) is more exposed than a short one.
 
+**Openers are mostly await cards** (Dan, 2 Dec): await is about building your plan from
+what the opponent does. Defend fits a little. Dan's ideas for new openers (names may
+change; in `cards/cards.js` with the status *idea*):
+
+- **Get creative:** draw one or two more cards, depending on imagination, with a higher
+  chance of rarer ones.
+- **Think again:** redraw your hand, with one or two fewer cards than before.
+- **Build a plan:** keep one or two cards, depending on imagination, discard the rest, and
+  draw new ones that vaguely go with them, one or two fewer than before.
+
+Their cost needs no rule of its own: like every opener, they take time while the
+opponent's plan runs, so they're safe against await and risky against a charge.
+
 Played anywhere else in a sequence, the same cards just set up next turn (shield up, then
 take a breath: calmer next turn, no planning bonus now). That's fine too.
 
@@ -227,6 +240,18 @@ of them can feed the weights.
   is the same dial turned all the way up.
 - The deck is always inspectable. In development, the weights should be too ("why was
   *falter* three times as likely as *lunge*?").
+
+**A stance concentrates the hand on purpose** (Dan, 2 Dec). Pick charge and you get only
+charge, charge/attack and attack cards, even if some are a bit useless. If your whole plan is
+to attack, that's a lot of attack variety. Pick attack and you might also get some
+attack/await cards, or even one or two pure await cards. **Whether they're backing off
+doesn't change the draw:** if you expect them to flee, or just want to keep up your momentum,
+you pick charge, even in melee. Then their revealed stance tells you what to play: against
+flee, your rush cards pay off big; against attack, your other attack cards.
+
+**Distance does change the draw** (Dan, 2 Dec): far away, move cards are likelier. Pick
+charge far away and you might get 2–4 rush cards, depending on imagination; in melee,
+only 1–2. These numbers are examples, not decided.
 
 **The instinct draw is left uncorrected** (29 Oct): it's meant to be more random than the
 rest, so the puzzle stays raw and only the stance draw gets nudged.
@@ -504,7 +529,7 @@ are general. They're all in `cards/cards.js`, and *Stand on their weapon* is Dan
 A **planned card's name can't assume something has already happened** (Dan): *Hit it
 again* fails on turn one, because there's no "it" yet. That's fine for reactions.
 
-**Setups should be ordinary cards that are useful anyway** (*Low sweep*, *Shove*), so each
+**Setups should be ordinary cards that are useful anyway** (*Low sweep*, *Staff shove*), so each
 payoff has plenty of ways in. The player makes the combos: *Sidestep* a big overhead → *Stand
 on their weapon*, or *Send them sprawling* → *Foot on their chest* → *Overhead blow*.
 
@@ -1089,6 +1114,32 @@ set your spear, loose a bolt.
 **Ranged gets its one honest window** here — a thrown rock, a bolt, Bardhor's whole reason to
 exist. A crossbow is slow to reload, so it's one shot and then melee, or turns spent cranking
 while something walks at you.
+
+### Rush cards (2 Dec)
+
+**Charge is the stance; rush cards are the action** (Dan). Crossing happens on its own,
+but rush cards do it better, the same way getting up happens on its own but get up cards
+do it better (§On the floor). Starting a fight by just playing an attack means moving up
+and then attacking, which can give the enemy time for an opener such as *take a breath*.
+Rushing doesn't give them that time.
+
+- **Rush in** closes the distance, **then** your next card starts. You can still pull up.
+- **Charge** closes the distance **and** attacks: your next card plays during the run, with
+  all its momentum. You might be overcommitting into a set polearm or a shield.
+- **In melee they're worth less,** except when the enemy backs off or runs. Even then,
+  a rush before an attack adds a little momentum, at the cost of the rush card's own time
+  (a quarter or two). It also makes bailing out harder.
+- **Barrel in** puts huge momentum into a card that doesn't care about accuracy: *Body slam*,
+  *Staff shove*, even a thrust. A rushing thrust is fairly easy to dodge, but devastating if
+  it lands, even if it isn't aimed at anything. **The player can build their own running
+  thrust** from *Barrel in* and *Thrust*, though *Running thrust* is a card too. Any vaguely
+  pointed weapon could have it.
+- **Body slam** leaves you on your feet, though a miss might topple you. **Tackle** means to
+  go down with them and end up on top.
+- *Battlecry rush* is *Bellow* and a rush in one card: slightly worse than either, but
+  quicker than playing both.
+
+The cards are in `cards/cards.js`, in the rush family.
 
 ### Charging onto a set weapon
 

@@ -551,7 +551,8 @@ monsters or for presentation.
   - Gated by footwork and **coordination**, and brought in by a background: **dancer**
     (court dancer, troupe member). Tumbler and jongleur were rejected as too niche: ten
     jongleurs turned adventurer would be silly.
-- **A synergy stat** (Dan, 1 Dec: "not now", maybe in the future). Some stat, or something
+- **A synergy stat** (Dan, 1 Dec: "not now", maybe in the future). *2 Dec:* Dan's opener idea *Build a
+  plan* is a playable version (`design.md` §Openers). Some stat, or something
   else, raises the odds of drawing cards that **synergise with your hand, or balance it**.
   Draw a high-rarity card and, if you specced into this, the rest of your hand is built to
   match. Without it, finding the combo is left to luck and the player.
@@ -591,12 +592,29 @@ monsters or for presentation.
     stance's pool, so the draw needs another way to bring them.
   - **The set is mostly general cards, and charge has the fewest.** That's the opposite of
     Dan's mostly-weapon hands, so the draw needs more staff cards, strong weights, or both.
+    *2 Dec:* charge now has rush cards and four staff cards.
   - **Possible duplicates** are linked with `"similar"` for Dan to look at. *Reactive
     sidestep* and *Reactive dodge* are one pair: how they differ isn't written down.
   - Left out of the collection: the older dodge lineup's extra cards, such as *slip*, *void
     the limb* and *jump* (`design.md` §The lineup), and the glossary's test names.
   - Loose ideas that were never added to the set use the status *idea*, so they aren't mixed
     up with cards Dan deliberately shelved.
+- **Opener and rush cards, open** (2 Dec):
+  - **Think again:** Claude assumed you keep your stance and redraw from its pool, since
+    everyone has seen it. Not answered.
+  - **Build a plan:** "vaguely go with them" would need working out from tags, not written
+    for each pair of cards (Claude). Claude also suggested strategy as its gate instead of
+    imagination, because strategy is "fewer options, better options". Not answered.
+  - **Get creative** uses up a card itself, so drawing one card only replaces it (Claude).
+    Its real payoff may be the chance of rarer cards.
+  - **Cut off their escape** (Claude): approach from an angle that blocks their way out.
+    Dan: interesting, but the escape is usually behind them; if it isn't, it's a cool card.
+    Probably needs position in the room, which is parked.
+  - **Couched staff** was Claude's alternative name for *Running thrust*; Dan chose the
+    latter.
+  - Most rush cards are general. Whether more of them need staff versions wasn't answered.
+  - **A general rule?** (Claude) A few basic actions happen anyway, slowly and badly
+    (crossing, getting up), and cards do them better.
 - **Shelved reaction cards** (drafted by Claude, 1 Dec). Dan shelved these moments to limit
   the scope, not because the ideas are bad. He's also unsure he wants the opening ones.
   Names are open, and the headings are moments, not decided reaction types.
@@ -609,6 +627,10 @@ monsters or for presentation.
     ground to stay up).
   - **They're backing off:** *don't let them go* (chase, maybe into a lure); *let them go*
     (catch your breath, but they rest too).
+    *2 Dec:* Dan explained what this moment is for. It's for when **you're not pressing**:
+    your shield is up and you're waiting, but they run away instead. That's usually good,
+    but you may want to chase them. If you're already charging or attacking, you just carry
+    on.
 - **Quarterstaff reactions, shelved** (drafted by Claude, 1 Dec). Dan shelved them because
   they're quite specific, and how they'd be used needs some thought. The general set comes
   first (`design.md` §Reaction cards). Names are open, and the headings are moments, not
