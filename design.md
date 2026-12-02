@@ -124,13 +124,16 @@ change; in `cards/cards.js` with the status *idea*):
 - **Think again:** redraw your hand, with one or two fewer cards than before. You keep your
   stance and redraw from its pool.
 - **Change your stance** (placeholder name; rarer): like *Think again*, but you also switch
-  stance. It works as a bluff, or as a way to adapt.
+  stance. It works as a bluff, or as a way to adapt. The opponent has already locked their plan,
+  so it's built on a faulty premise. The price is the time spent, and a new hand with fewer
+  options than the first.
 - **Build a plan:** keep one or two cards, depending on imagination, discard the rest, and
   draw new ones that vaguely go with them, one or two fewer than before. What "go with"
   means will be defined later.
 
 Their cost needs no rule of its own: like every opener, they take time while the
 opponent's plan runs, so they're safe against await and risky against a charge.
+**Monsters and other foes can't play openers** (Dan, 2 Dec).
 
 Played anywhere else in a sequence, the same cards just set up next turn (shield up, then
 take a breath: calmer next turn, no planning bonus now). That's fine too.

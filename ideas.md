@@ -602,10 +602,7 @@ monsters or for presentation.
 - **Opener and rush cards, open** (2 Dec):
   - **Build a plan:** "vaguely go with them" would need working out from tags, not written
     for each pair of cards (Claude). Dan: synergy needs defining, but not yet. Claude also
-    suggested strategy as its gate, but Dan doesn't want to consider strategy right now.
-  - **Change your stance** (Claude, not discussed): monsters lock their plan when you pick
-    your stance, so switching afterwards would catch them planning against the wrong one.
-    Open: whether they see the new stance at once, and how strong that makes the bluff.
+    suggested strategy as its gate. Not discussed yet.
   - **Get creative** uses up a card itself, so drawing one card only replaces it (Claude).
     Its real payoff may be the chance of rarer cards.
   - **Cut off their escape** (Claude): approach from an angle that blocks their way out.

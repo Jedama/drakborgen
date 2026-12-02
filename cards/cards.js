@@ -1072,7 +1072,7 @@ const CARDS = [
   { "id": "change-your-stance", "name": "Change your stance",
     "text": "Like Think again, but you also switch to a new stance and redraw from its pool.",
     "catch": "Costs time, like any opener.",
-    "note": "An opener. Dan's idea; the name is a placeholder. A bluff, or a way to adapt. Rarer than Think again.",
+    "note": "An opener. Dan's idea; the name is a placeholder. A bluff, or a way to adapt: their plan is already locked against your old stance. Rarer than Think again.",
     "source": "mind", "weapon": null, "rarity": "uncommon", "stances": ["await"],
     "does": ["glue"], "reaction": "no", "status": "idea", "check": true },
 
