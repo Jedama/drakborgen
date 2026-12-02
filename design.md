@@ -260,6 +260,11 @@ flee, your rush cards pay off big; against attack, your other attack cards.
 charge far away and you might get 2–4 rush cards, depending on imagination; in melee,
 only 1–2. These numbers are examples, not decided.
 
+**Dan's first idea for how to draw** (2 Dec, a first attempt that may turn out badly): draw
+the instinct cards and the first one or two stance cards at random. After that, make cards
+whose tags the hand already has **enough of** less likely, so the hand varies that way. This
+is also how adding, say, 40 attack cards shouldn't skew the hand too much.
+
 **The instinct draw is left uncorrected** (29 Oct): it's meant to be more random than the
 rest, so the puzzle stays raw and only the stance draw gets nudged.
 
@@ -523,6 +528,10 @@ flow when one card ends where the next begins), so it's a quick, deliberate fix 
 position rather than a new system. Other weapons could have their own (half-swording on a
 sword).
 
+**Middle grip and end grip should feel different** (Dan, 2 Dec). Cards with a balanced
+middle grip are swifter, with less momentum, but very quick if you string them together
+well. Cards holding one end have the momentum.
+
 **No cuts on a blunt weapon.** "Cut" signals an edge. A controlled blunt card is a
 *strike* (maybe *rap*).
 
@@ -570,6 +579,18 @@ filled out with new cards in `cards/cards.js`:
 
   *Prod as you go* jabs while backing off. *Play dead* is await/flee. *Beg for mercy* is
   Dan's flee card, and could also be a fear card; how mercy would work at all is open.
+
+**Payoff cards are uncommon** (Dan, 2 Dec). Cards to build a plan around aren't ones you
+want in every hand, so they're all uncommon. Because situations make them likelier, they
+still turn up when they're useful.
+
+**Passive cards** (Dan, 2 Dec, new and not thought through yet). *Keep your guard up* raises
+the staff defensively for the whole turn: attacks get longer windups, defensive cards
+shorter ones, and normal defensive cards can show up in reaction windows. A passive card
+lasts the whole turn, unless you play another one.
+
+**Doing it explicitly is better than letting it happen** (Dan, 2 Dec). That's why there's a
+plain *Approach* card, even though crossing happens on its own.
 
 ### On the floor (1 Dec)
 

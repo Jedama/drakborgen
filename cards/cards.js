@@ -398,14 +398,14 @@ const CARDS = [
   { "id": "kick-them-while-theyre-down", "name": "Kick them while they're down",
     "text": "Best when they're prone. The payoff card that started this group.",
     "catch": "Needs them on the floor.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack"], "families": ["kick"], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "stomp", "name": "Stomp",
     "text": "A quick hit, best when they're prone.",
     "catch": "If they're still standing, maybe a much worse stomp on their foot.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack"], "families": ["kick"], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -413,28 +413,29 @@ const CARDS = [
     "text": "Slams the staff's end straight down into someone prone.",
     "catch": "Needs them on the floor.",
     "note": "Name open.",
-    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
+    "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack"], "families": ["thrust"], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
-  { "id": "kick-their-arm-away", "name": "Kick their arm away",
-    "text": "As they get up, knocks away the arm they're pushing up with.",
+  { "id": "kick-their-arm-away", "name": "Kick their arm out from under them",
+    "text": "As they get up, kicks away the arm they're pushing up with.",
+    "note": "Was Kick their arm away, which made little sense unless they were prone.",
     "catch": "Weak. It only buys time.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["attack"],
     "does": ["control"], "families": ["kick"], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "dont-let-them-up", "name": "Don't let them up",
     "text": "Waits by someone prone, then hits them as they start to rise.",
     "catch": "If they stay down, you just stand there.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["await"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["await"],
     "does": ["attack"], "families": [], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "foot-on-their-chest", "name": "Foot on their chest",
     "text": "Pins someone prone and leaves your staff free.",
     "catch": "You can't go anywhere.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["attack"],
     "does": ["control"], "families": ["pin"], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -442,7 +443,7 @@ const CARDS = [
     "text": "When their weapon is on the floor, they have to pull it free or let go. Works if they're prone, or after a big overhead misses and hits the ground.",
     "catch": "Cancelled if there's nothing to stand on.",
     "note": "Dan's standout. Grounded only covers part of it: a missed overhead has no tag.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["await", "attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["await", "attack"],
     "does": ["control"], "families": [], "situations": ["grounded"],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -450,7 +451,7 @@ const CARDS = [
     "text": "Makes your next attack much more precise. Safest when they're dazed.",
     "catch": "Takes time, so they might hit you first.",
     "note": "None of the \"does\" tags fit well. Glue is the closest.",
-    "source": "mind", "weapon": null, "rarity": "common", "stances": ["await", "attack"],
+    "source": "mind", "weapon": null, "rarity": "uncommon", "stances": ["await", "attack"],
     "does": ["glue"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -458,7 +459,7 @@ const CARDS = [
     "text": "Goes for a wound.",
     "catch": "If they're not wounded, it's a pretty pathetic general attack.",
     "note": "There's no tag for \"they're wounded\".",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -466,7 +467,7 @@ const CARDS = [
     "text": "A hard hit while they're recovering from a miss or overreach.",
     "catch": "You have to get them to miss first.",
     "note": "There's no tag for \"they've missed\".",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["await", "attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["await", "attack"],
     "does": ["attack"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -474,7 +475,7 @@ const CARDS = [
     "text": "After a miss or overreach, shoves them the way they're already going, maybe to the floor.",
     "catch": "If they're not moving, it's a weak shove.",
     "note": "Name open. There's no tag for \"they've missed\".",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["await", "attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["await", "attack"],
     "does": ["control"], "families": ["shove"], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -482,7 +483,7 @@ const CARDS = [
     "text": "Stops a disarmed enemy simply picking their weapon back up.",
     "catch": "Needs a dropped weapon.",
     "note": "There's no tag for \"they're disarmed\".",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["attack"],
     "does": ["control"], "families": ["kick"], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -490,7 +491,7 @@ const CARDS = [
     "text": "Lunges at a frightened enemy without meaning to hit, hoping they'll react.",
     "catch": "Does little if they hold their nerve.",
     "note": "There's no tag for \"they're frightened\".",
-    "source": "mind", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "source": "mind", "weapon": null, "rarity": "uncommon", "stances": ["attack", "await"],
     "does": ["threaten"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -498,14 +499,14 @@ const CARDS = [
     "text": "Steps aside so a frightened enemy can run.",
     "catch": "They may stay and use the space.",
     "note": "There's no tag for \"they're frightened\".",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["await", "defend"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["await", "defend"],
     "does": ["move"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "kick-from-the-floor", "name": "Kick from the floor",
     "text": "Goes for their knees while you're prone. Works after a dive, or as a follow-up to a reactive dodge.",
     "catch": "You're still on the floor.",
-    "source": "body", "weapon": null, "rarity": "common", "stances": ["defend", "attack"],
+    "source": "body", "weapon": null, "rarity": "uncommon", "stances": ["defend", "attack"],
     "does": ["attack"], "families": ["kick"], "situations": ["floored"],
     "reaction": "no", "status": "draft", "check": true },
 
@@ -530,6 +531,13 @@ const CARDS = [
   // does it faster, so they get no time for an opener. Most work like glue: the payoff is
   // your next card. In melee they add a little momentum to it, at the cost of their own time,
   // and make bailing out harder.
+
+  { "id": "approach", "name": "Approach",
+    "text": "Walks up to them, with no special flair.",
+    "note": "Dan: doing it explicitly is always better than letting it happen on its own.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["charge", "attack"],
+    "does": ["move"], "families": ["step"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
 
   { "id": "rush-in", "name": "Rush in",
     "text": "Closes the distance fast, then your next card starts.",
@@ -672,6 +680,14 @@ const CARDS = [
     "note": "Dan's idea. Working name; Block and butt or Catch and counter were suggested.",
     "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["defend"],
     "does": ["block", "attack"], "families": ["block"], "situations": [],
+    "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "keep-your-guard-up", "name": "Keep your guard up",
+    "text": "Raises the staff defensively for the rest of the turn. Defensive cards get shorter windups, and normal defensive cards can show up in reaction windows.",
+    "catch": "All your attacks get longer windups.",
+    "note": "Dan's idea. Working name. A passive card: it lasts the whole turn, unless you play another passive card. How it changes reaction windows hasn't been thought through.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend"],
+    "does": ["block"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
 
   // Defend: making space
