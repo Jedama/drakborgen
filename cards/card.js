@@ -28,7 +28,7 @@ function cardDetails(card) {
     ["Reaction", card.reaction || "not tagged yet"],
   ];
   if (card.reaction && card.reaction !== "no") rows.push(["Moments", list(card.moments)]);
-  const motion = [card.grip && card.grip + " grip", card.height, card.side].filter(Boolean);
+  const motion = [card.grip && card.grip + " grip", card.part, card.height, card.side].filter(Boolean);
   if (motion.length) rows.push(["Motion", motion.join(", ")]);
   rows.push(
     ["Source", (card.source || "not tagged yet") + (card.weapon ? " (" + card.weapon + ")" : "")],

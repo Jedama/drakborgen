@@ -77,12 +77,20 @@ const TAGS = {
     "any":   "A general card, but you need to be holding a weapon",
   },
 
-  // Grip, height and side are optional, for now only on weapon attacks. They let the draw
-  // avoid a hand of four low swings or nothing but backhands.
+  // Grip, part, height and side are optional, for now only on weapon attacks. They let the
+  // draw avoid a hand of four low swings or nothing but backhands.
+  // Two distinct grips are a quirk of the quarterstaff: swings from the end grip; shoves,
+  // raps and half-staff cards from the middle.
   "grip": {
     "middle": "Balanced middle grip: swift, less momentum, quick when strung together",
     "end":    "Holding one end: the momentum",
-    "half":   "Half-staff, choked up for close range",
+  },
+
+  // Which part of the weapon hits.
+  "part": {
+    "lead end": "The end nearest them: quick",
+    "back end": "The end behind you, brought round or driven back",
+    "shaft":    "The middle of the weapon",
   },
 
   "height": {

@@ -13,7 +13,7 @@
 //   check       true: some of the tags or the rarity are Claude's guesses, not yet checked
 //   drawn       false: stays out of normal draws for now. Leave it out otherwise.
 //   similar     optional: ids of cards that may be duplicates. One card of the pair is enough.
-//   grip, height, side   optional, for weapon attacks for now (see tags.js)
+//   grip, part, height, side   optional, for weapon attacks for now (see tags.js)
 //
 // [] means "none, on purpose". LEAVING A LIST OUT means "not tagged yet", and the card shows
 // up under "needs work" (unless it's an idea or shelved).
@@ -30,7 +30,7 @@ const CARDS = [
     "catch": "Speed over hurt. The other end stays ready.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["strike"], "situations": [],
-    "grip": "middle", "height": "high", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "high", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "heavy-overhead-swing", "name": "Heavy overhead swing",
@@ -38,7 +38,7 @@ const CARDS = [
     "catch": "Everything goes in. A miss twists you round.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "charge"],
     "does": ["attack"], "families": ["swing"], "situations": ["heavy"],
-    "grip": "end", "height": "overhead", "side": "straight",
+    "grip": "end", "part": "lead end", "height": "overhead", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "low-sweep", "name": "Low sweep",
@@ -46,7 +46,7 @@ const CARDS = [
     "catch": "Floors them without wounding.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "await"],
     "does": ["control"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "low", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "low", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "rising-strike", "name": "Rising strike",
@@ -54,7 +54,7 @@ const CARDS = [
     "catch": "Flows naturally after anything high.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["strike"], "situations": [],
-    "grip": "middle", "height": "rising", "side": "forehand",
+    "grip": "middle", "part": "back end", "height": "rising", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "thrust", "name": "Thrust",
@@ -62,7 +62,7 @@ const CARDS = [
     "catch": "Doesn't pursue. It holds them off.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["await", "attack"],
     "does": ["attack", "threaten"], "families": ["thrust"], "situations": [],
-    "grip": "middle", "height": "level", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "level-the-staff", "name": "Level the staff",
@@ -98,7 +98,7 @@ const CARDS = [
     "note": "A targeting card.",
     "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack"], "families": ["strike"], "situations": [],
-    "grip": "end", "height": "low", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "low", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "knuckle-rapper", "name": "Knuckle-rapper",
@@ -106,7 +106,7 @@ const CARDS = [
     "note": "A targeting card.",
     "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack", "control"], "families": ["strike"], "situations": [],
-    "grip": "middle", "height": "level", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "two-ends", "name": "Two ends",
@@ -122,7 +122,7 @@ const CARDS = [
     "note": "Unlike Foot on their chest, it knocks them down itself, and it uses the staff rather than your foot.",
     "source": "weapon", "weapon": "staff", "rarity": "rare", "stances": ["attack"],
     "does": ["control"], "families": ["pin"], "situations": [],
-    "grip": "end", "height": "low", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "low", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true,
     "similar": ["foot-on-their-chest"] },
 
@@ -133,6 +133,15 @@ const CARDS = [
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": [],
     "does": ["glue"], "families": [], "situations": [],
     "reaction": "no", "status": "draft", "check": true },
+
+  { "id": "grip-shift-twirl", "name": "Grip-shift twirl",
+    "text": "A little flourish that spins the staff into your other grip.",
+    "catch": "A bit more tiring than Shift grip, but with other upsides.",
+    "note": "Dan's idea. Working name. Which upsides is open; maybe a little intimidation. Maybe gated behind whichever stat covers acrobatics, perhaps coordination.",
+    "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": [],
+    "does": ["glue"], "families": [], "situations": [],
+    "reaction": "no", "status": "draft", "check": true,
+    "similar": ["shift-grip", "twirl-the-staff"] },
 
   // ---------------------------------------------------------------- Quarterstaff attacks (3 Dec)
   // Basic attacks, written one by one. Middle-grip cards are swift and string together;
@@ -145,7 +154,7 @@ const CARDS = [
     "catch": "Little force, but it leaves you ready for almost anything.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["rap"], "situations": [],
-    "grip": "middle", "height": "high", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "high", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "backhand-rap", "name": "Backhand rap",
@@ -153,7 +162,7 @@ const CARDS = [
     "catch": "Little force.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["rap"], "situations": [],
-    "grip": "middle", "height": "high", "side": "backhand",
+    "grip": "middle", "part": "lead end", "height": "high", "side": "backhand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "follow-up-rap", "name": "Follow-up rap",
@@ -170,7 +179,7 @@ const CARDS = [
     "catch": "Only quick if the last card left the back end forward.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["rap"], "situations": [],
-    "grip": "middle", "height": "level", "side": "backhand",
+    "grip": "middle", "part": "back end", "height": "level", "side": "backhand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "low-rap", "name": "Low rap",
@@ -178,7 +187,7 @@ const CARDS = [
     "catch": "Stings more than it breaks. Shin-cracker is the heavy version.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["rap"], "situations": [],
-    "grip": "middle", "height": "low", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "low", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "stepping-rap", "name": "Stepping rap",
@@ -186,7 +195,7 @@ const CARDS = [
     "catch": "Lighter than a planted rap, but you're no longer where they aimed.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "await"],
     "does": ["attack", "dodge"], "families": ["rap"], "situations": [],
-    "grip": "middle", "height": "high", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "high", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "quick-jab", "name": "Quick jab",
@@ -194,7 +203,7 @@ const CARDS = [
     "catch": "Hardly hurts.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "await"],
     "does": ["attack", "read"], "families": ["thrust"], "situations": [],
-    "grip": "middle", "height": "level", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "batter", "name": "Batter",
@@ -211,7 +220,7 @@ const CARDS = [
     "catch": "Slower than a plain rap. If the beat misses, so does the rap.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack", "control"], "families": ["rap", "parry"], "situations": [],
-    "grip": "middle", "height": "high", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "high", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   // End grip
@@ -221,7 +230,7 @@ const CARDS = [
     "catch": "Hits hard. A miss carries you round and costs recovery.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "level", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "level", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "backhand-swing", "name": "Backhand swing",
@@ -229,7 +238,7 @@ const CARDS = [
     "catch": "Hits hard. A miss carries you round and costs recovery.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "level", "side": "backhand",
+    "grip": "end", "part": "lead end", "height": "level", "side": "backhand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "low-swing", "name": "Low swing",
@@ -237,7 +246,7 @@ const CARDS = [
     "catch": "Hard to block low, but it leaves your head open.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "low", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "low", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "falling-blow", "name": "Falling blow",
@@ -245,7 +254,7 @@ const CARDS = [
     "catch": "Quicker and less committed than an overhead, so it hits less hard.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "falling", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "falling", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "rising-swing", "name": "Rising swing",
@@ -253,7 +262,7 @@ const CARDS = [
     "catch": "Hard to see coming, but there's less power going upwards.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "rising", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "rising", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "slam", "name": "Slam",
@@ -261,7 +270,7 @@ const CARDS = [
     "catch": "More push than hurt. It staggers them rather than breaks anything.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "charge"],
     "does": ["attack", "control"], "families": ["slam"], "situations": [],
-    "grip": "end", "height": "level", "side": "forehand",
+    "grip": "end", "part": "shaft", "height": "level", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "staggering-blow", "name": "Staggering blow",
@@ -269,7 +278,7 @@ const CARDS = [
     "catch": "Doesn't do much harm itself. It sets up what comes next.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["control"], "families": ["swing"], "situations": [],
-    "grip": "end", "height": "level", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "level", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "hammer-down", "name": "Hammer down",
@@ -277,7 +286,7 @@ const CARDS = [
     "catch": "Wears down a shield or a tired arm, but it's tiring for you too.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "charge"],
     "does": ["attack"], "families": ["chop"], "situations": [],
-    "grip": "end", "height": "falling", "side": "straight",
+    "grip": "end", "part": "lead end", "height": "falling", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "long-thrust", "name": "Long thrust",
@@ -285,17 +294,17 @@ const CARDS = [
     "catch": "Slow to bring back, and easy to grab.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "await"],
     "does": ["attack", "threaten"], "families": ["thrust"], "situations": [],
-    "grip": "end", "height": "level", "side": "straight",
+    "grip": "end", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
-  // Half-staff, for close range
+  // Half-staff cards, for close range (middle grip)
 
   { "id": "half-staff-slam", "name": "Half-staff slam",
     "text": "Choked up, the shaft slams into them at close range.",
     "catch": "Short, so little momentum.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack", "control"], "families": ["slam"], "situations": ["clinch"],
-    "grip": "half", "height": "level", "side": "forehand",
+    "grip": "middle", "part": "shaft", "height": "level", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "butt-strike", "name": "Butt strike",
@@ -303,7 +312,7 @@ const CARDS = [
     "catch": "Short and brutal, but it hardly reaches.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "defend"],
     "does": ["attack"], "families": ["thrust"], "situations": ["clinch"],
-    "grip": "half", "height": "level", "side": "straight",
+    "grip": "middle", "part": "back end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "short-chop", "name": "Short chop",
@@ -311,7 +320,7 @@ const CARDS = [
     "catch": "Works where a full swing can't, but hits far less hard.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["chop"], "situations": ["clinch"],
-    "grip": "half", "height": "falling", "side": "forehand",
+    "grip": "middle", "part": "lead end", "height": "falling", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "shaft-press", "name": "Shaft press",
@@ -319,7 +328,7 @@ const CARDS = [
     "catch": "Controls them, but hurts little, and they may grab the staff.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "defend"],
     "does": ["control"], "families": ["shove"], "situations": ["clinch", "disengage"],
-    "grip": "half", "height": "high", "side": "straight",
+    "grip": "middle", "part": "shaft", "height": "high", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   // ---------------------------------------------------------------- General: footwork (27 Oct)
@@ -621,7 +630,7 @@ const CARDS = [
     "note": "Name open.",
     "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["attack"],
     "does": ["attack"], "families": ["thrust"], "situations": ["grounded"],
-    "grip": "middle", "height": "low", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "low", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "kick-their-arm-away", "name": "Kick their arm out from under them",
@@ -823,14 +832,14 @@ const CARDS = [
     "text": "End first, with your weight behind it. Pushes them back.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge", "attack"],
     "does": ["attack", "control"], "families": ["thrust"], "situations": [],
-    "grip": "middle", "height": "level", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "lunging-thrust", "name": "Lunging thrust",
     "text": "A thrust with one big step behind it.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack", "charge"],
     "does": ["attack", "move"], "families": ["thrust"], "situations": [],
-    "grip": "middle", "height": "level", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "running-thrust", "name": "Running thrust",
@@ -839,14 +848,14 @@ const CARDS = [
     "note": "Any vaguely pointed weapon could have one. Barrel in and Thrust together make something similar.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge"],
     "does": ["attack", "move"], "families": ["thrust", "rush"], "situations": [],
-    "grip": "end", "height": "level", "side": "straight",
+    "grip": "end", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "running-overhead", "name": "Running overhead",
     "text": "A heavy overhead swing with a run-up.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["charge"],
     "does": ["attack", "move"], "families": ["swing", "rush"], "situations": ["heavy"],
-    "grip": "end", "height": "overhead", "side": "straight",
+    "grip": "end", "part": "lead end", "height": "overhead", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   // ---------------------------------------------------------------- Filling defend, await and flee (2 Dec)
@@ -891,7 +900,7 @@ const CARDS = [
     "note": "Dan's idea. Working name; Block and butt or Catch and counter were suggested.",
     "source": "weapon", "weapon": "staff", "rarity": "uncommon", "stances": ["defend"],
     "does": ["block", "attack"], "families": ["block"], "situations": [],
-    "grip": "middle", "height": "level", "side": "backhand",
+    "grip": "middle", "part": "back end", "height": "level", "side": "backhand",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "keep-your-guard-up", "name": "Keep your guard up",
@@ -928,7 +937,7 @@ const CARDS = [
     "text": "A wide swing that makes space as you back away.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["defend", "flee"],
     "does": ["threaten", "move"], "families": ["swing"], "situations": ["disengage"],
-    "grip": "end", "height": "level", "side": "forehand",
+    "grip": "end", "part": "lead end", "height": "level", "side": "forehand",
     "reaction": "no", "status": "draft", "check": true },
 
   // Flee: three ways of backing off, plus Back off behind the staff (with the staff cards)
@@ -950,7 +959,7 @@ const CARDS = [
     "text": "Backs off, jabbing at them as they follow.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["flee", "defend"],
     "does": ["move", "threaten", "attack"], "families": ["thrust", "retreat"], "situations": ["disengage"],
-    "grip": "middle", "height": "level", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   { "id": "beg-for-mercy", "name": "Beg for mercy",
@@ -983,7 +992,7 @@ const CARDS = [
     "note": "Set the staff (an idea) is the bigger version.",
     "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["await"],
     "does": ["attack", "threaten"], "families": ["thrust"], "situations": [],
-    "grip": "middle", "height": "level", "side": "straight",
+    "grip": "middle", "part": "lead end", "height": "level", "side": "straight",
     "reaction": "no", "status": "draft", "check": true },
 
   // ---------------------------------------------------------------- Reactions: about to be hit (1 Dec)

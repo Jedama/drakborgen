@@ -540,8 +540,20 @@ for close range.
 - **Only the backhand is named** (agreed 3 Dec), like in tennis: *Swing* is forehand,
   *Backhand swing* its mirror. Every card still has a side, shown on the card and in its
   tags. Thrusts and overheads go straight, so they have none.
-- **Grip, height and side are tags** (`cards/tags.js`), for now only on weapon attacks, so
-  the draw can avoid a hand of four low swings or only backhands.
+- **Grip, part, height and side are tags** (`cards/tags.js`), for now only on weapon attacks,
+  so the draw can avoid a hand of four low swings or only backhands. *Part* says what hits:
+  the lead end, the back end or the shaft (Dan agreed, 3 Dec, for the staff and anything
+  similar). It also explains the difference between *Backhand rap* (the lead end coming
+  back) and *Back-end rap* (the back end coming round).
+- **The staff has two distinct grips** (Dan, 3 Dec), a quirk of the quarterstaff. All
+  sorts of swings come from the end grip; shoves, raps and half-staff cards come from the
+  middle grip. Half-staff isn't a grip of its own: it's the middle grip used at close
+  range, which the *clinch* tag covers. Dan likes a **grip-shift twirl**: a little flourish
+  that changes grip, a bit more tiring than *Shift grip* but with other upsides, maybe gated
+  behind whichever stat covers acrobatics (perhaps coordination).
+- **Punches** will need which hand they use and which side they come from, but they're
+  waiting for now (Dan). Lead and rear hand didn't fit them the way lead and back end fit
+  the staff.
 - **Follow-up cards** (Dan, 3 Dec) continue from whatever came before. *Follow-up punch*
   hits with the other hand after either hook; *Follow-up rap* comes back the way the last
   card went. *Backhand rap* is different: it flows only from a forehand. So in *Backhand rap
