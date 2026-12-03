@@ -542,6 +542,11 @@ for close range.
   tags. Thrusts and overheads go straight, so they have none.
 - **Grip, height and side are tags** (`cards/tags.js`), for now only on weapon attacks, so
   the draw can avoid a hand of four low swings or only backhands.
+- **Follow-up cards** (Dan, 3 Dec) continue from whatever came before. *Follow-up punch*
+  hits with the other hand after either hook; *Follow-up rap* comes back the way the last
+  card went. *Backhand rap* is different: it flows only from a forehand. So in *Backhand rap
+  → Follow-up rap → Back-end rap*, the follow-up takes the forehand's place. The same idea
+  can apply to other weapons, though not every weapon may have an equivalent.
 - What makes a basic attack worth picking is mostly **position**: it flows from your last
   card and into the next, and meets their guard from one side or the other.
 

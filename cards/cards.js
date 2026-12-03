@@ -156,6 +156,15 @@ const CARDS = [
     "grip": "middle", "height": "high", "side": "backhand",
     "reaction": "no", "status": "draft", "check": true },
 
+  { "id": "follow-up-rap", "name": "Follow-up rap",
+    "text": "A rap that continues from whatever came before, coming back the way your last card went.",
+    "catch": "Little force. Backhand rap only flows from a forehand, but this flows from anything.",
+    "note": "Dan's idea. Backhand rap, then Follow-up rap, then Back-end rap: the follow-up takes the place of the forehand.",
+    "source": "weapon", "weapon": "staff", "rarity": "common", "stances": ["attack"],
+    "does": ["attack"], "families": ["rap"], "situations": [],
+    "grip": "middle", "height": "high",
+    "reaction": "no", "status": "draft", "check": true },
+
   { "id": "back-end-rap", "name": "Back-end rap",
     "text": "The back end whips round after the front one has struck.",
     "catch": "Only quick if the last card left the back end forward.",
@@ -444,6 +453,14 @@ const CARDS = [
     "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
     "does": ["attack"], "families": ["punch"], "situations": ["clinch"],
     "reaction": "no", "status": "placeholder", "check": true },
+
+  { "id": "follow-up-punch", "name": "Follow-up punch",
+    "text": "Hits with the other hand, straight after your last punch. A natural continuation to either hand.",
+    "catch": "If your last card used both hands, it's just a punch with whichever hand is free.",
+    "note": "Dan's idea.",
+    "source": "body", "weapon": null, "rarity": "common", "stances": ["attack"],
+    "does": ["attack"], "families": ["punch"], "situations": ["clinch"],
+    "reaction": "no", "status": "draft", "check": true },
 
   { "id": "kick", "name": "Kick",
     "text": "A basic kick.",
